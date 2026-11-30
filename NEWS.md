@@ -1,3 +1,7 @@
+### Version 1.8.6 (2026-11-30)
+
+- Upgrade Gradle wrapper to 8.14.4 and Kotlin plugin to 2.2.20 for Flutter 3.50 builds
+
 ### Version 1.8.5 (2026-11-30)
 
 - Added DPD tracking via the DPD app's SOAP service (latest status only, no account required)
