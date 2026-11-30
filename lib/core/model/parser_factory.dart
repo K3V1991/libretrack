@@ -18,8 +18,6 @@
 
 import 'package:injectable/injectable.dart';
 import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/model/tracking_service/postnord/postnord_parser.dart';
-
 import '../date_time_provider.dart';
 import 'parser.dart';
 import 'tracking_service/tracking_service.dart';
@@ -45,6 +43,8 @@ class ParserFactoryImpl implements ParserFactory {
         return USPSParser(_dateTimeProvider);
       case TrackingServiceType.postNord:
         return PostNordParser();
+      case TrackingServiceType.dhl:
+        return DhlParser();
     }
   }
 }

@@ -102,6 +102,19 @@ class TrackingServiceMetadataMapper {
             )
           },
         );
+      case TrackingServiceType.dhl:
+        return TrackingServiceMetadata(
+          type: TrackingServiceType.dhl,
+          localizedName: S.of(context).dhl,
+          iconData: ServiceLogoIconsData.dhl,
+          postalServices: {
+            PostalServiceMetadata(
+              type: PostalServiceType.dhl,
+              localizedName: S.of(context).dhl,
+              iconData: ServiceLogoIconsData.dhl,
+            )
+          },
+        );
     }
   }
 }
@@ -135,6 +148,12 @@ class PostalServiceMetadataMapper {
           type: PostalServiceType.postNord,
           localizedName: S.of(context).postNord,
           iconData: ServiceLogoIconsData.postNord,
+        );
+      case PostalServiceType.dhl:
+        return PostalServiceMetadata(
+          type: PostalServiceType.dhl,
+          localizedName: S.of(context).dhl,
+          iconData: ServiceLogoIconsData.dhl,
         );
     }
   }

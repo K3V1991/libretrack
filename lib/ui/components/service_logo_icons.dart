@@ -41,4 +41,9 @@ class ServiceLogoIconsData {
     icon: Image.asset('assets/service_logo/postnord.png'),
     backgroundColor: const Color(0xff0498ba),
   );
+
+  static RRectIconData dhl = RRectIconData.widget(
+    icon: Image.asset('assets/service_logo/dhl.png'),
+    backgroundColor: const Color(0xffd40511),
+  );
 }

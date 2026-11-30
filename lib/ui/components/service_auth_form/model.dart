@@ -19,7 +19,6 @@
 import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/model/tracking_service/postnord/postnord_service_info.dart';
 import 'package:libretrack/core/model/tracking_service/tracking_service.dart';
 
 import '../../../locale.dart';
@@ -86,6 +85,8 @@ AuthData buildModelAuthData(
       return PostNordAuthData(
               apiKey: controllers[PostNordFormFieldId.apiKey]!.text)
           .toAuthData();
+    case TrackingServiceType.dhl:
+      return const AuthData.empty();
   }
 }
 
@@ -162,6 +163,9 @@ List<AuthFormField> buildFormField({
           secured: false,
         ),
       ];
+    case TrackingServiceType.dhl:
+      // DHL's web tracking needs no account or API key.
+      return const [];
   }
 }
 
@@ -178,5 +182,7 @@ String buildHelperDescriptionText(
       return S.of(context).uspsAddAccountDescription;
     case TrackingServiceType.postNord:
       return S.of(context).postNordAddAccountDescription;
+    case TrackingServiceType.dhl:
+      return S.of(context).dhlAddAccountDescription;
   }
 }

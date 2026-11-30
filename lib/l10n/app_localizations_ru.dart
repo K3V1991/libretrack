@@ -910,6 +910,13 @@ class AppLocalizationsRu extends AppLocalizations {
       'Для авторизации необходим API-ключ. Его можно получить несколькими способами. Возьмите существующий (например, найдите пакет с именем «postnord» на https://www.npmjs.com/ и поищите в исходном коде), или зарегистрируйте его (как юридическое лицо):\n\n1. Зарегистрируйтесь как клиент или партнер на https://developer.postnord.com/\n2. Скопируйте API-ключ с этой страницы: https://atdeveloper.postnord.com/admin/applications. Если ключа нет, нажмите кнопку «Create new application».';
 
   @override
+  String get dhl => 'DHL';
+
+  @override
+  String get dhlAddAccountDescription =>
+      'DHL tracking reads the public tracking page at dhl.de. No account or API key is needed. Tracking may stop working if DHL changes its website.';
+
+  @override
   String get barcodeGeneratorShowQrCode => 'Показать QR';
 
   @override

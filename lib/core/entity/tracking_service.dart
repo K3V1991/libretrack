@@ -32,6 +32,8 @@ enum TrackingServiceType {
   usps,
   @JsonValue('postNord')
   postNord,
+  @JsonValue('dhl')
+  dhl,
 }
 
 extension PostalServiceTypeMapper on TrackingServiceType {
@@ -45,6 +47,8 @@ extension PostalServiceTypeMapper on TrackingServiceType {
         return {PostalServiceType.usps};
       case TrackingServiceType.postNord:
         return {PostalServiceType.postNord};
+      case TrackingServiceType.dhl:
+        return {PostalServiceType.dhl};
     }
   }
 }

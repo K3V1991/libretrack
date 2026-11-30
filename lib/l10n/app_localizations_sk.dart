@@ -908,6 +908,13 @@ class AppLocalizationsSk extends AppLocalizations {
       'API key is required for authorization. It can be obtained in several ways. Take an existing one (for example, find the package named «postnord» on https://www.npmjs.com/ and search in the source code), or register it (as a legal person):\n\n1. Register as a customer or partner on https://developer.postnord.com/\n2. Copy API key from this page: https://atdeveloper.postnord.com/admin/applications. If there is no key, click the «Create new application» button.';
 
   @override
+  String get dhl => 'DHL';
+
+  @override
+  String get dhlAddAccountDescription =>
+      'DHL tracking reads the public tracking page at dhl.de. No account or API key is needed. Tracking may stop working if DHL changes its website.';
+
+  @override
   String get barcodeGeneratorShowQrCode => 'Show QR';
 
   @override

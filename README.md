@@ -47,6 +47,9 @@ Track postal items directly on your device using accounts of postal services. Th
 [![Russian Post](assets/service_logo/russian_post.png)](https://www.pochta.ru/)
 [![USPS](assets/service_logo/usps.png)](https://www.usps.com/)
 [![PostNord](art/postnord.png)](https://www.postnord.se/en/)
+[![DHL](assets/service_logo/dhl.png)](https://www.dhl.de)
+
+DHL tracking reads the public tracking page at dhl.de, so no account or API key is needed. It may stop working if DHL changes its website.
 
 ## 📋 Features
 

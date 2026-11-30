@@ -16,6 +16,11 @@
 // You should have received a copy of the GNU General Public License
 // along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
 
+export 'dhl/dhl_parser.dart';
+export 'dhl/dhl_request_builder.dart';
+export 'postnord/postnord_parser.dart';
+export 'postnord/postnord_request_builder.dart';
+export 'postnord/postnord_service_info.dart';
 export 'russian_post/russian_post_parser.dart';
 export 'russian_post/russian_post_request_builder.dart';
 export 'russian_post/russian_post_service_info.dart';

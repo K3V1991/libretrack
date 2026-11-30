@@ -887,6 +887,13 @@ class AppLocalizationsZh extends AppLocalizations {
       '需要 API 密钥才能授权。可以通过多种方式获取。选择现有的（例如，在 https://www.npmjs.com/ 上找到名为 «postnord» 并在源代码中搜索），或者注册（以法人名义）:\n\n1. 注册成为客户或合作伙伴 https://developer.postnord.com/\n2. 从此页面复制 API 密钥: https://atdeveloper.postnord.com/admin/applications. 如果没有密钥，请单击«Create new application»按钮。';
 
   @override
+  String get dhl => 'DHL';
+
+  @override
+  String get dhlAddAccountDescription =>
+      'DHL tracking reads the public tracking page at dhl.de. No account or API key is needed. Tracking may stop working if DHL changes its website.';
+
+  @override
   String get barcodeGeneratorShowQrCode => '显示二维码';
 
   @override

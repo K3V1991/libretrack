@@ -64,6 +64,7 @@ void main() {
             TrackingServiceType.russianPost,
             TrackingServiceType.usps,
             TrackingServiceType.postNord,
+            TrackingServiceType.dhl,
           ],
           isAuthStorageSecured: true,
         ),

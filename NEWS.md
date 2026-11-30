@@ -1,3 +1,7 @@
+### Version 1.8.0 (2026-11-30)
+
+- Added DHL tracking via the public dhl.de tracking endpoint (no account or API key required)
+
 ### Version 1.7.0 (2024-12-30)
 
 - "I'm receiver" and "I'm shipper" categories added

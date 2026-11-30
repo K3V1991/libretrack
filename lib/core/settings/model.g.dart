@@ -178,6 +178,7 @@ const _$PostalServiceTypeEnumMap = {
   PostalServiceType.russianPost: 'russianPost',
   PostalServiceType.usps: 'usps',
   PostalServiceType.postNord: 'postNord',
+  PostalServiceType.dhl: 'dhl',
 };
 
 _$AppThemeTypeLightImpl _$$AppThemeTypeLightImplFromJson(
