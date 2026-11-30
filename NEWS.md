@@ -1,3 +1,7 @@
+### Version 1.8.8 (2026-11-30)
+
+- Upgrade dependencies within existing constraints (88 packages)
+
 ### Version 1.8.7 (2026-11-30)
 
 - Update Android toolchain to Gradle 9.9.3, AGP 9.5.3 and Kotlin 2.4.21
