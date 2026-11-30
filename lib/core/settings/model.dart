@@ -78,6 +78,8 @@ abstract class AppThemeType with _$AppThemeType {
   const factory AppThemeType.light() = AppThemeTypeLight;
   const factory AppThemeType.dark() = AppThemeTypeDark;
   const factory AppThemeType.system() = AppThemeTypeSystem;
+  const factory AppThemeType.amoled() = AppThemeTypeAmoled;
+  const factory AppThemeType.material3() = AppThemeTypeMaterial3;
 
   factory AppThemeType.fromJson(Map<String, dynamic> json) =>
       _$AppThemeTypeFromJson(json);

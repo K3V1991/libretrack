@@ -21,46 +21,35 @@ import 'package:flutter/services.dart';
 
 // ignore: avoid_classes_with_only_static_members
 class AppTheme {
-  static final _lightThemeData = ThemeData(
-    useMaterial3: false,
-    visualDensity: VisualDensity.adaptivePlatformDensity,
-    brightness: Brightness.light,
-    primarySwatch: paletteLight.primarySwatch,
-    primaryColor: paletteLight.primary,
-    primaryColorDark: paletteLight.primaryDark,
-    primaryColorLight: paletteLight.primaryLight,
-    inputDecorationTheme: inputTheme,
-    cardTheme: CardThemeData(),
-    snackBarTheme: snackBarTheme,
-    outlinedButtonTheme: OutlinedButtonThemeData(
-      style: OutlinedButton.styleFrom(
-        shape: outlinedButtonShape,
+  static ThemeData _baseTheme({
+    required bool dark,
+    required bool material3,
+  }) {
+    final palette = dark ? paletteDark : paletteLight;
+    return ThemeData(
+      useMaterial3: material3,
+      visualDensity: VisualDensity.adaptivePlatformDensity,
+      brightness: dark ? Brightness.dark : Brightness.light,
+      applyElevationOverlayColor: dark,
+      primarySwatch: palette.primarySwatch,
+      primaryColor: palette.primary,
+      primaryColorDark: palette.primaryDark,
+      primaryColorLight: palette.primaryLight,
+      inputDecorationTheme: inputTheme,
+      cardTheme: CardThemeData(),
+      snackBarTheme: snackBarTheme,
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          shape: outlinedButtonShape,
+        ),
       ),
-    ),
-    elevatedButtonTheme: elevatedButtonThemeData,
-    appBarTheme: appBarTheme,
-  );
+      elevatedButtonTheme: elevatedButtonThemeData,
+      appBarTheme: appBarTheme,
+    );
+  }
 
-  static final _darkThemeData = ThemeData(
-    useMaterial3: false,
-    visualDensity: VisualDensity.adaptivePlatformDensity,
-    brightness: Brightness.dark,
-    applyElevationOverlayColor: true,
-    primarySwatch: paletteDark.primarySwatch,
-    primaryColor: paletteDark.primary,
-    primaryColorDark: paletteDark.primaryDark,
-    primaryColorLight: paletteDark.primaryLight,
-    inputDecorationTheme: inputTheme,
-    cardTheme: CardThemeData(),
-    snackBarTheme: snackBarTheme,
-    outlinedButtonTheme: OutlinedButtonThemeData(
-      style: OutlinedButton.styleFrom(
-        shape: outlinedButtonShape,
-      ),
-    ),
-    elevatedButtonTheme: elevatedButtonThemeData,
-    appBarTheme: appBarTheme,
-  );
+  static final _lightThemeData = _baseTheme(dark: false, material3: false);
+  static final _darkThemeData = _baseTheme(dark: true, material3: false);
 
   static const inputTheme = InputDecorationTheme(
     border: OutlineInputBorder(
@@ -90,24 +79,50 @@ class AppTheme {
           ? Colors.white
           : Colors.black;
 
-  static ThemeData getThemeData({bool dark = false}) {
-    if (dark) {
-      return _darkThemeData.copyWith(
-        colorScheme: _darkThemeData.colorScheme.copyWith(
-          secondary: paletteDark.secondary,
-          secondaryContainer: paletteDark.secondaryDark,
-          onSecondary: _onSecondaryDark,
+  static ThemeData getThemeData({
+    bool dark = false,
+    bool amoled = false,
+    bool material3 = false,
+  }) {
+    final palette = dark ? paletteDark : paletteLight;
+    final base = material3
+        ? _baseTheme(dark: dark, material3: true)
+        : dark
+            ? _darkThemeData
+            : _lightThemeData;
+    final onSecondary = dark ? _onSecondaryDark : _onSecondaryLight;
+
+    final colorScheme = material3
+        ? ColorScheme.fromSeed(
+            seedColor: palette.primary,
+            brightness: dark ? Brightness.dark : Brightness.light,
+          )
+        : base.colorScheme;
+
+    var theme = base.copyWith(
+      colorScheme: colorScheme.copyWith(
+        secondary: palette.secondary,
+        secondaryContainer: palette.secondaryDark,
+        onSecondary: onSecondary,
+      ),
+    );
+
+    if (amoled) {
+      theme = theme.copyWith(
+        scaffoldBackgroundColor: Colors.black,
+        cardTheme: cardTheme.copyWith(color: Colors.black),
+        appBarTheme: appBarTheme.copyWith(
+          backgroundColor: Colors.black,
+          surfaceTintColor: Colors.black,
         ),
-      );
-    } else {
-      return _lightThemeData.copyWith(
-        colorScheme: _lightThemeData.colorScheme.copyWith(
-          secondary: paletteLight.secondary,
-          secondaryContainer: paletteLight.secondaryDark,
-          onSecondary: _onSecondaryLight,
+        colorScheme: theme.colorScheme.copyWith(
+          surface: Colors.black,
+          onSurface: Colors.white,
         ),
       );
     }
+
+    return theme;
   }
 
   static final outlinedButtonShape = RoundedRectangleBorder(

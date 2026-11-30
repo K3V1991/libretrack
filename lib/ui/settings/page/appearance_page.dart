@@ -270,6 +270,8 @@ class _ThemeListState extends State<_ThemeList> {
     AppThemeType.system(),
     AppThemeType.light(),
     AppThemeType.dark(),
+    AppThemeType.amoled(),
+    AppThemeType.material3(),
   ];
 
   late AppThemeType _currentTheme;

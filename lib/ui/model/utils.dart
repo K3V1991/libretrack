@@ -186,6 +186,8 @@ extension AppThemeTypeExtension on AppThemeType {
       light: () => S.of(context).settingsThemeLight,
       dark: () => S.of(context).settingsThemeDark,
       system: () => S.of(context).settingsThemeSystem,
+      amoled: () => S.of(context).settingsThemeAmoled,
+      material3: () => S.of(context).settingsThemeMaterial3,
     );
   }
 }

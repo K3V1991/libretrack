@@ -708,6 +708,12 @@ class AppLocalizationsFr extends AppLocalizations {
   String get settingsThemeDark => 'Sombre';
 
   @override
+  String get settingsThemeAmoled => 'AMOLED (black)';
+
+  @override
+  String get settingsThemeMaterial3 => 'Material 3 (system)';
+
+  @override
   String get settingsNotificationsSection => 'Paramètres des notifications';
 
   @override

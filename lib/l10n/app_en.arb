@@ -196,6 +196,8 @@
   "settingsThemeSystem": "System",
   "settingsThemeLight": "Light",
   "settingsThemeDark": "Dark",
+  "settingsThemeAmoled": "AMOLED (black)",
+  "settingsThemeMaterial3": "Material 3 (system)",
   "settingsNotificationsSection": "Notifications settings",
   "settingsTrackingNotifications": "Package tracking notifications",
   "settingsLanguage": "Language",

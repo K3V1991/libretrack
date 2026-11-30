@@ -687,6 +687,12 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsThemeDark => '深色';
 
   @override
+  String get settingsThemeAmoled => 'AMOLED (black)';
+
+  @override
+  String get settingsThemeMaterial3 => 'Material 3 (system)';
+
+  @override
   String get settingsNotificationsSection => '通知设定';
 
   @override

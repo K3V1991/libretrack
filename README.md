@@ -65,7 +65,7 @@ DHL tracking reads the public tracking page at dhl.de, so no account or API key 
 - Barcode generator
 - Archiving tracking numbers
 - Material Design 2.0
-- Night theme
+- Night theme, AMOLED (pure black) and Material 3 themes
 - Responsive UI for different devices form factors
 - [Linux]: System tray support. Note: for support in GNOME, please install [gnome-shell-extension-appindicator](https://extensions.gnome.org/extension/615/appindicator-support/) or similar extension.
 

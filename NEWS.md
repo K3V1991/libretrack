@@ -1,3 +1,7 @@
+### Version 1.8.13 (2026-11-30)
+
+- Add AMOLED (pure black) and Material 3 theme options
+
 ### Version 1.8.12 (2026-11-30)
 
 - Remove PostNord, Russian Post and USPS; keep UPS, DHL, GLS, Hermes and DPD

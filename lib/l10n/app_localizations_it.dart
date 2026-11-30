@@ -713,6 +713,12 @@ class AppLocalizationsIt extends AppLocalizations {
   String get settingsThemeDark => 'Scuro';
 
   @override
+  String get settingsThemeAmoled => 'AMOLED (black)';
+
+  @override
+  String get settingsThemeMaterial3 => 'Material 3 (system)';
+
+  @override
   String get settingsNotificationsSection => 'Impostazioni delle notifiche';
 
   @override

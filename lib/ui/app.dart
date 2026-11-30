@@ -202,11 +202,17 @@ class _AppState extends State<App> {
             return const _Loading();
           case AppStateLoaded(locale: var sLocale, theme: final sTheme) ||
                 AppStateChanged(locale: var sLocale, theme: final sTheme):
+            final material3 = sTheme is AppThemeTypeMaterial3;
+            final amoled = sTheme is AppThemeTypeAmoled;
             return MaterialApp.router(
               title: 'LibreTrack',
               themeMode: themeMode ?? _mapThemeMode(sTheme),
-              theme: AppTheme.getThemeData(),
-              darkTheme: AppTheme.getThemeData(dark: true),
+              theme: AppTheme.getThemeData(material3: material3),
+              darkTheme: AppTheme.getThemeData(
+                dark: true,
+                amoled: amoled,
+                material3: material3,
+              ),
               localizationsDelegates: AppLocalizations.localizationsDelegates,
               supportedLocales: AppLocalizations.supportedLocales,
               locale: locale ?? _mapLocale(sLocale),
@@ -228,6 +234,8 @@ class _AppState extends State<App> {
       light: () => ThemeMode.light,
       dark: () => ThemeMode.dark,
       system: () => ThemeMode.system,
+      amoled: () => ThemeMode.dark,
+      material3: () => ThemeMode.system,
     );
   }
 

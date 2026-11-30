@@ -176,6 +176,20 @@ AppThemeTypeSystem _$AppThemeTypeSystemFromJson(Map<String, dynamic> json) =>
 Map<String, dynamic> _$AppThemeTypeSystemToJson(AppThemeTypeSystem instance) =>
     <String, dynamic>{'runtimeType': instance.$type};
 
+AppThemeTypeAmoled _$AppThemeTypeAmoledFromJson(Map<String, dynamic> json) =>
+    AppThemeTypeAmoled($type: json['runtimeType'] as String?);
+
+Map<String, dynamic> _$AppThemeTypeAmoledToJson(AppThemeTypeAmoled instance) =>
+    <String, dynamic>{'runtimeType': instance.$type};
+
+AppThemeTypeMaterial3 _$AppThemeTypeMaterial3FromJson(
+  Map<String, dynamic> json,
+) => AppThemeTypeMaterial3($type: json['runtimeType'] as String?);
+
+Map<String, dynamic> _$AppThemeTypeMaterial3ToJson(
+  AppThemeTypeMaterial3 instance,
+) => <String, dynamic>{'runtimeType': instance.$type};
+
 AppLocaleTypeSystem _$AppLocaleTypeSystemFromJson(Map<String, dynamic> json) =>
     AppLocaleTypeSystem($type: json['runtimeType'] as String?);
 

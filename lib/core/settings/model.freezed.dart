@@ -1127,6 +1127,14 @@ AppThemeType _$AppThemeTypeFromJson(
           return AppThemeTypeSystem.fromJson(
             json
           );
+                case 'amoled':
+          return AppThemeTypeAmoled.fromJson(
+            json
+          );
+                case 'material3':
+          return AppThemeTypeMaterial3.fromJson(
+            json
+          );
         
           default:
             throw CheckedFromJsonException(
@@ -1185,13 +1193,15 @@ extension AppThemeTypePatterns on AppThemeType {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( AppThemeTypeLight value)?  light,TResult Function( AppThemeTypeDark value)?  dark,TResult Function( AppThemeTypeSystem value)?  system,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( AppThemeTypeLight value)?  light,TResult Function( AppThemeTypeDark value)?  dark,TResult Function( AppThemeTypeSystem value)?  system,TResult Function( AppThemeTypeAmoled value)?  amoled,TResult Function( AppThemeTypeMaterial3 value)?  material3,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case AppThemeTypeLight() when light != null:
 return light(_that);case AppThemeTypeDark() when dark != null:
 return dark(_that);case AppThemeTypeSystem() when system != null:
-return system(_that);case _:
+return system(_that);case AppThemeTypeAmoled() when amoled != null:
+return amoled(_that);case AppThemeTypeMaterial3() when material3 != null:
+return material3(_that);case _:
   return orElse();
 
 }
@@ -1209,13 +1219,15 @@ return system(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( AppThemeTypeLight value)  light,required TResult Function( AppThemeTypeDark value)  dark,required TResult Function( AppThemeTypeSystem value)  system,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( AppThemeTypeLight value)  light,required TResult Function( AppThemeTypeDark value)  dark,required TResult Function( AppThemeTypeSystem value)  system,required TResult Function( AppThemeTypeAmoled value)  amoled,required TResult Function( AppThemeTypeMaterial3 value)  material3,}){
 final _that = this;
 switch (_that) {
 case AppThemeTypeLight():
 return light(_that);case AppThemeTypeDark():
 return dark(_that);case AppThemeTypeSystem():
-return system(_that);case _:
+return system(_that);case AppThemeTypeAmoled():
+return amoled(_that);case AppThemeTypeMaterial3():
+return material3(_that);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -1232,13 +1244,15 @@ return system(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( AppThemeTypeLight value)?  light,TResult? Function( AppThemeTypeDark value)?  dark,TResult? Function( AppThemeTypeSystem value)?  system,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( AppThemeTypeLight value)?  light,TResult? Function( AppThemeTypeDark value)?  dark,TResult? Function( AppThemeTypeSystem value)?  system,TResult? Function( AppThemeTypeAmoled value)?  amoled,TResult? Function( AppThemeTypeMaterial3 value)?  material3,}){
 final _that = this;
 switch (_that) {
 case AppThemeTypeLight() when light != null:
 return light(_that);case AppThemeTypeDark() when dark != null:
 return dark(_that);case AppThemeTypeSystem() when system != null:
-return system(_that);case _:
+return system(_that);case AppThemeTypeAmoled() when amoled != null:
+return amoled(_that);case AppThemeTypeMaterial3() when material3 != null:
+return material3(_that);case _:
   return null;
 
 }
@@ -1255,12 +1269,14 @@ return system(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  light,TResult Function()?  dark,TResult Function()?  system,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  light,TResult Function()?  dark,TResult Function()?  system,TResult Function()?  amoled,TResult Function()?  material3,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case AppThemeTypeLight() when light != null:
 return light();case AppThemeTypeDark() when dark != null:
 return dark();case AppThemeTypeSystem() when system != null:
-return system();case _:
+return system();case AppThemeTypeAmoled() when amoled != null:
+return amoled();case AppThemeTypeMaterial3() when material3 != null:
+return material3();case _:
   return orElse();
 
 }
@@ -1278,12 +1294,14 @@ return system();case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  light,required TResult Function()  dark,required TResult Function()  system,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  light,required TResult Function()  dark,required TResult Function()  system,required TResult Function()  amoled,required TResult Function()  material3,}) {final _that = this;
 switch (_that) {
 case AppThemeTypeLight():
 return light();case AppThemeTypeDark():
 return dark();case AppThemeTypeSystem():
-return system();case _:
+return system();case AppThemeTypeAmoled():
+return amoled();case AppThemeTypeMaterial3():
+return material3();case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -1300,12 +1318,14 @@ return system();case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  light,TResult? Function()?  dark,TResult? Function()?  system,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  light,TResult? Function()?  dark,TResult? Function()?  system,TResult? Function()?  amoled,TResult? Function()?  material3,}) {final _that = this;
 switch (_that) {
 case AppThemeTypeLight() when light != null:
 return light();case AppThemeTypeDark() when dark != null:
 return dark();case AppThemeTypeSystem() when system != null:
-return system();case _:
+return system();case AppThemeTypeAmoled() when amoled != null:
+return amoled();case AppThemeTypeMaterial3() when material3 != null:
+return material3();case _:
   return null;
 
 }
@@ -1422,6 +1442,84 @@ int get hashCode => runtimeType.hashCode;
 @override
 String toString() {
     return 'AppThemeType.system()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+@JsonSerializable()
+
+class AppThemeTypeAmoled implements AppThemeType {
+  const AppThemeTypeAmoled({ String? $type}): $type = $type ?? 'amoled';
+  factory AppThemeTypeAmoled.fromJson(Map<String, dynamic> json) => _$AppThemeTypeAmoledFromJson(json);
+
+
+
+@JsonKey(name: 'runtimeType')
+final String $type;
+
+
+
+@override
+Map<String, dynamic> toJson() {
+  return _$AppThemeTypeAmoledToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AppThemeTypeAmoled);
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+    return 'AppThemeType.amoled()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+@JsonSerializable()
+
+class AppThemeTypeMaterial3 implements AppThemeType {
+  const AppThemeTypeMaterial3({ String? $type}): $type = $type ?? 'material3';
+  factory AppThemeTypeMaterial3.fromJson(Map<String, dynamic> json) => _$AppThemeTypeMaterial3FromJson(json);
+
+
+
+@JsonKey(name: 'runtimeType')
+final String $type;
+
+
+
+@override
+Map<String, dynamic> toJson() {
+  return _$AppThemeTypeMaterial3ToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AppThemeTypeMaterial3);
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+    return 'AppThemeType.material3()';
 }
 
 

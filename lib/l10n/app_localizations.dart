@@ -1266,6 +1266,18 @@ abstract class AppLocalizations {
   /// **'Dark'**
   String get settingsThemeDark;
 
+  /// No description provided for @settingsThemeAmoled.
+  ///
+  /// In en, this message translates to:
+  /// **'AMOLED (black)'**
+  String get settingsThemeAmoled;
+
+  /// No description provided for @settingsThemeMaterial3.
+  ///
+  /// In en, this message translates to:
+  /// **'Material 3 (system)'**
+  String get settingsThemeMaterial3;
+
   /// No description provided for @settingsNotificationsSection.
   ///
   /// In en, this message translates to:
