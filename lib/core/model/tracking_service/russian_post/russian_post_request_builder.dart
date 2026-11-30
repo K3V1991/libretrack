@@ -27,10 +27,10 @@ import 'russian_post_service_info.dart';
 class RussianPostRequestBuilder implements RequestBuilder {
   static final _requestUrl = Uri.parse('https://tracking.russianpost.ru/rtm34');
   static const _namespaces = {
-    'http://www.w3.org/2003/05/soap-envelope': 'soap',
-    'http://russianpost.org/operationhistory': 'oper',
-    'http://russianpost.org/operationhistory/data': 'data',
-    'http://schemas.xmlsoap.org/soap/envelope': 'soapenv',
+    'soap': 'http://www.w3.org/2003/05/soap-envelope',
+    'oper': 'http://russianpost.org/operationhistory',
+    'data': 'http://russianpost.org/operationhistory/data',
+    'soapenv': 'http://schemas.xmlsoap.org/soap/envelope',
   };
   static const _headers = {
     'Content-Type': 'application/soap+xml; charset=utf-8',
@@ -50,7 +50,7 @@ class RussianPostRequestBuilder implements RequestBuilder {
 
     final builder = XmlBuilder();
     builder.processing('xml', 'version="1.0" encoding="UTF-8"');
-    builder.element('soap:Envelope', namespaces: _namespaces, nest: () {
+    builder.element('soap:Envelope', namespaceUris: _namespaces, nest: () {
       builder.element('soap:Header');
       builder.element('soap:Body', nest: () {
         builder.element('oper:getOperationHistory', nest: () {

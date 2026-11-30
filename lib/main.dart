@@ -54,7 +54,6 @@ Future<void> _main() async {
         getIt<AppSettings>(),
       ),
       child: App(
-        enableDevicePreview: false,
         navigatorKey: navigatorKey,
       ),
     ),

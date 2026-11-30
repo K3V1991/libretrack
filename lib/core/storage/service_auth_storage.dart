@@ -224,11 +224,11 @@ class TestFlutterSecureStorage implements FlutterSecureStorage {
   @override
   Future<bool> containsKey(
       {required String key,
-      IOSOptions? iOptions,
+      AppleOptions? iOptions,
       AndroidOptions? aOptions,
       LinuxOptions? lOptions,
       WebOptions? webOptions,
-      MacOsOptions? mOptions,
+      AppleOptions? mOptions,
       WindowsOptions? wOptions}) async {
     return _keyValueMap.containsKey(key);
   }
@@ -236,22 +236,22 @@ class TestFlutterSecureStorage implements FlutterSecureStorage {
   @override
   Future<void> delete(
       {required String key,
-      IOSOptions? iOptions,
+      AppleOptions? iOptions,
       AndroidOptions? aOptions,
       LinuxOptions? lOptions,
       WebOptions? webOptions,
-      MacOsOptions? mOptions,
+      AppleOptions? mOptions,
       WindowsOptions? wOptions}) async {
     _keyValueMap.remove(key);
   }
 
   @override
   Future<void> deleteAll(
-      {IOSOptions? iOptions,
+      {AppleOptions? iOptions,
       AndroidOptions? aOptions,
       LinuxOptions? lOptions,
       WebOptions? webOptions,
-      MacOsOptions? mOptions,
+      AppleOptions? mOptions,
       WindowsOptions? wOptions}) async {
     _keyValueMap.clear();
   }
@@ -268,7 +268,7 @@ class TestFlutterSecureStorage implements FlutterSecureStorage {
   LinuxOptions get lOptions => LinuxOptions.defaultOptions;
 
   @override
-  MacOsOptions get mOptions => MacOsOptions.defaultOptions;
+  AppleOptions get mOptions => MacOsOptions.defaultOptions;
 
   @override
   Stream<bool>? get onCupertinoProtectedDataAvailabilityChanged =>
@@ -277,22 +277,22 @@ class TestFlutterSecureStorage implements FlutterSecureStorage {
   @override
   Future<String?> read(
       {required String key,
-      IOSOptions? iOptions,
+      AppleOptions? iOptions,
       AndroidOptions? aOptions,
       LinuxOptions? lOptions,
       WebOptions? webOptions,
-      MacOsOptions? mOptions,
+      AppleOptions? mOptions,
       WindowsOptions? wOptions}) async {
     return _keyValueMap[key];
   }
 
   @override
   Future<Map<String, String>> readAll(
-      {IOSOptions? iOptions,
+      {AppleOptions? iOptions,
       AndroidOptions? aOptions,
       LinuxOptions? lOptions,
       WebOptions? webOptions,
-      MacOsOptions? mOptions,
+      AppleOptions? mOptions,
       WindowsOptions? wOptions}) async {
     return Map.from(_keyValueMap);
   }
@@ -326,6 +326,21 @@ class TestFlutterSecureStorage implements FlutterSecureStorage {
   }
 
   @override
+  Future<SecureStorageUpgradeStatus> checkUpgradeStatus({
+    AppleOptions? iOptions,
+    AndroidOptions? aOptions,
+    LinuxOptions? lOptions,
+    WebOptions? webOptions,
+    AppleOptions? mOptions,
+    WindowsOptions? wOptions,
+  }) async =>
+      SecureStorageUpgradeStatus.unsupported;
+
+  @override
+  Map<String, List<ValueChanged<String?>>> get getListeners =>
+      const {};
+
+  @override
   WindowsOptions get wOptions => WindowsOptions.defaultOptions;
 
   @override
@@ -335,11 +350,11 @@ class TestFlutterSecureStorage implements FlutterSecureStorage {
   Future<void> write(
       {required String key,
       required String? value,
-      IOSOptions? iOptions,
+      AppleOptions? iOptions,
       AndroidOptions? aOptions,
       LinuxOptions? lOptions,
       WebOptions? webOptions,
-      MacOsOptions? mOptions,
+      AppleOptions? mOptions,
       WindowsOptions? wOptions}) async {
     _keyValueMap[key] = value;
   }

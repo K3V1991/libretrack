@@ -21,8 +21,6 @@
 import 'dart:async';
 
 import 'package:collection/collection.dart';
-import 'package:device_preview/device_preview.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:libretrack/core/crash_report/crash_report_manager.dart';
@@ -41,12 +39,10 @@ import 'routes/app_router.dart';
 import 'theme.dart';
 
 class App extends StatefulWidget {
-  final bool enableDevicePreview;
   final GlobalKey<NavigatorState> navigatorKey;
 
   const App({
     super.key,
-    required this.enableDevicePreview,
     required this.navigatorKey,
   });
 
@@ -190,23 +186,7 @@ class _AppState extends State<App> {
 
   @override
   Widget build(BuildContext context) {
-    return widget.enableDevicePreview && kDebugMode
-        ? _buildDevicePreview()
-        : _buildApp(context);
-  }
-
-  Widget _buildDevicePreview() {
-    return DevicePreview(
-      availableLocales: AppLocalizations.supportedLocales,
-      builder: (context) => _buildApp(
-        context,
-        locale: DevicePreview.locale(context),
-        builder: DevicePreview.appBuilder,
-        themeMode: MediaQuery.of(context).platformBrightness == Brightness.dark
-            ? ThemeMode.dark
-            : ThemeMode.light,
-      ),
-    );
+    return _buildApp(context);
   }
 
   Widget _buildApp(

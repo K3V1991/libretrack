@@ -1,3 +1,8 @@
+### Version 1.8.11 (2026-11-30)
+
+- Upgrade remaining plugins (secure storage 11, notifications 23, device info 13, package info 10, share 13, connectivity 7, device preview 3, XML 7) and raise compileSdk to 37
+- Adapt notification and secure-storage APIs; remove the obsolete device-preview wrapper
+
 ### Version 1.8.10 (2026-11-30)
 
 - Upgrade fluttertoast to 10.x and workmanager to 0.10.x

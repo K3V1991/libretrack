@@ -140,7 +140,7 @@ class NotificationManagerImpl implements NotificationManager {
     );
 
     await _notifyPlugin.initialize(
-      initSettings,
+      settings: initSettings,
       onDidReceiveNotificationResponse: (response) async {
         final action = _parsePayload(response.payload);
         if (action != null) {
@@ -226,10 +226,10 @@ class NotificationManagerImpl implements NotificationManager {
         );
         final actionJson = e.action?.toJson();
         return _notifyPlugin.show(
-          e.id,
-          e.title,
-          _platformInfo.isLinux ? e.body.join('\n') : e.body.first,
-          details,
+          id: e.id,
+          title: e.title,
+          body: _platformInfo.isLinux ? e.body.join('\n') : e.body.first,
+          notificationDetails: details,
           payload: actionJson == null ? null : jsonEncode(actionJson),
         );
       }),
@@ -263,10 +263,10 @@ class NotificationManagerImpl implements NotificationManager {
         android: androidInboxDetails,
       );
       await _notifyPlugin.show(
-        contentList.hashCode,
-        locale.parcelsTrackingNotifyInboxStyleTitle,
-        locale.parcelsTrackingNotifyInboxStyleDescription,
-        detailsInbox,
+        id: contentList.hashCode,
+        title: locale.parcelsTrackingNotifyInboxStyleTitle,
+        body: locale.parcelsTrackingNotifyInboxStyleDescription,
+        notificationDetails: detailsInbox,
         payload: jsonEncode(const NotificationAction.openParcelsList()),
       );
     }
@@ -377,10 +377,10 @@ class NotificationManagerImpl implements NotificationManager {
         );
         final actionJson = e.action?.toJson();
         return _notifyPlugin.show(
-          e.id,
-          e.title,
-          _platformInfo.isLinux ? e.body.join('\n') : e.body.first,
-          details,
+          id: e.id,
+          title: e.title,
+          body: _platformInfo.isLinux ? e.body.join('\n') : e.body.first,
+          notificationDetails: details,
           payload: actionJson == null ? null : jsonEncode(actionJson),
         );
       }),
@@ -410,10 +410,10 @@ class NotificationManagerImpl implements NotificationManager {
         android: androidInboxDetails,
       );
       await _notifyPlugin.show(
-        trackInfoList.hashCode,
-        locale.parcelsTrackingNotifyInboxStyleTitle,
-        locale.parcelsTrackingNotifyInboxStyleDescription,
-        detailsInbox,
+        id: trackInfoList.hashCode,
+        title: locale.parcelsTrackingNotifyInboxStyleTitle,
+        body: locale.parcelsTrackingNotifyInboxStyleDescription,
+        notificationDetails: detailsInbox,
         payload: jsonEncode(const NotificationAction.openParcelsList()),
       );
     }
@@ -486,7 +486,12 @@ class NotificationManagerImpl implements NotificationManager {
       iOS: iosDetails,
       linux: linuxDetails,
     );
-    await _notifyPlugin.show(id, title, body.join('\n'), details);
+    await _notifyPlugin.show(
+      id: id,
+      title: title,
+      body: body.join('\n'),
+      notificationDetails: details,
+    );
   }
 
   @override
@@ -511,10 +516,10 @@ class NotificationManagerImpl implements NotificationManager {
       linux: linuxDetails,
     );
     await _notifyPlugin.show(
-      info.hashCode,
-      title,
-      body,
-      details,
+      id: info.hashCode,
+      title: title,
+      body: body,
+      notificationDetails: details,
       payload: jsonEncode(
         NotificationAction.reportCrash(info: info),
       ),
@@ -542,10 +547,10 @@ class NotificationManagerImpl implements NotificationManager {
       android: androidDetails,
     );
     await _notifyPlugin.show(
-      info.hashCode,
-      title,
-      body,
-      details,
+      id: info.hashCode,
+      title: title,
+      body: body,
+      notificationDetails: details,
     );
   }
 }
