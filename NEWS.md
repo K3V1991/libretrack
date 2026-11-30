@@ -1,3 +1,7 @@
+### Version 1.8.10 (2026-11-30)
+
+- Upgrade fluttertoast to 10.x and workmanager to 0.10.x
+
 ### Version 1.8.9 (2026-11-30)
 
 - Upgrade equatable to 3.x and get_it to 9.x
