@@ -1,3 +1,8 @@
+### Version 1.8.5 (2026-11-30)
+
+- Added DPD tracking via the DPD app's SOAP service (latest status only, no account required)
+- Fetcher now supports a follow-up request after the initial response
+
 ### Version 1.8.4 (2026-11-30)
 
 - Added GLS and Hermes tracking via their public web endpoints (no account or API key required)

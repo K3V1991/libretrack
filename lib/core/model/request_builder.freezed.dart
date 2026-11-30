@@ -15,7 +15,9 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$ServiceRequest implements DiagnosticableTreeMixin {
 
- TransactionId get transactionId; Uri get url; RequestMethod get method; String? get body; Map<String, String> get headers;
+ TransactionId get transactionId; Uri get url; RequestMethod get method; String? get body; Map<String, String> get headers;/// Optional second request that depends on this one's response body.
+/// Used by services that need a session token before the real lookup.
+ ServiceRequest? Function(String body)? get next;
 /// Create a copy of ServiceRequest
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -28,26 +30,26 @@ void debugFillProperties(DiagnosticPropertiesBuilder properties) {
   final _this = this as ServiceRequest;
   properties
     ..add(DiagnosticsProperty('type', 'ServiceRequest'))
-    ..add(DiagnosticsProperty('transactionId', _this.transactionId))..add(DiagnosticsProperty('url', _this.url))..add(DiagnosticsProperty('method', _this.method))..add(DiagnosticsProperty('body', _this.body))..add(DiagnosticsProperty('headers', _this.headers));
+    ..add(DiagnosticsProperty('transactionId', _this.transactionId))..add(DiagnosticsProperty('url', _this.url))..add(DiagnosticsProperty('method', _this.method))..add(DiagnosticsProperty('body', _this.body))..add(DiagnosticsProperty('headers', _this.headers))..add(DiagnosticsProperty('next', _this.next));
 }
 
 @override
 bool operator ==(Object other) {
   final _this = this as ServiceRequest;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceRequest&&(identical(other.transactionId, _this.transactionId) || other.transactionId == _this.transactionId)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.method, _this.method) || other.method == _this.method)&&(identical(other.body, _this.body) || other.body == _this.body)&&const DeepCollectionEquality().equals(other.headers, _this.headers));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceRequest&&(identical(other.transactionId, _this.transactionId) || other.transactionId == _this.transactionId)&&(identical(other.url, _this.url) || other.url == _this.url)&&(identical(other.method, _this.method) || other.method == _this.method)&&(identical(other.body, _this.body) || other.body == _this.body)&&const DeepCollectionEquality().equals(other.headers, _this.headers)&&(identical(other.next, _this.next) || other.next == _this.next));
 }
 
 
 @override
 int get hashCode {
   final _this = this as ServiceRequest;
-  return Object.hash(runtimeType,_this.transactionId,_this.url,_this.method,_this.body,const DeepCollectionEquality().hash(_this.headers));
+  return Object.hash(runtimeType,_this.transactionId,_this.url,_this.method,_this.body,const DeepCollectionEquality().hash(_this.headers),_this.next);
 }
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
   final _this = this as ServiceRequest;
-  return 'ServiceRequest(transactionId: ${_this.transactionId}, url: ${_this.url}, method: ${_this.method}, body: ${_this.body}, headers: ${_this.headers})';
+  return 'ServiceRequest(transactionId: ${_this.transactionId}, url: ${_this.url}, method: ${_this.method}, body: ${_this.body}, headers: ${_this.headers}, next: ${_this.next})';
 }
 
 
@@ -58,7 +60,7 @@ abstract mixin class $ServiceRequestCopyWith<$Res>  {
   factory $ServiceRequestCopyWith(ServiceRequest value, $Res Function(ServiceRequest) _then) = _$ServiceRequestCopyWithImpl;
 @useResult
 $Res call({
- TransactionId transactionId, Uri url, RequestMethod method, String? body, Map<String, String> headers
+ TransactionId transactionId, Uri url, RequestMethod method, String? body, Map<String, String> headers, ServiceRequest? Function(String body)? next
 });
 
 
@@ -75,14 +77,15 @@ class _$ServiceRequestCopyWithImpl<$Res>
 
 /// Create a copy of ServiceRequest
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? transactionId = null,Object? url = null,Object? method = null,Object? body = freezed,Object? headers = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? transactionId = null,Object? url = null,Object? method = null,Object? body = freezed,Object? headers = null,Object? next = freezed,}) {
   return _then(ServiceRequest(
 transactionId: null == transactionId ? _self.transactionId : transactionId // ignore: cast_nullable_to_non_nullable
 as TransactionId,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as Uri,method: null == method ? _self.method : method // ignore: cast_nullable_to_non_nullable
 as RequestMethod,body: freezed == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
 as String?,headers: null == headers ? _self.headers : headers // ignore: cast_nullable_to_non_nullable
-as Map<String, String>,
+as Map<String, String>,next: freezed == next ? _self.next : next // ignore: cast_nullable_to_non_nullable
+as ServiceRequest? Function(String body)?,
   ));
 }
 
@@ -167,10 +170,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( TransactionId transactionId,  Uri url,  RequestMethod method,  String? body,  Map<String, String> headers)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( TransactionId transactionId,  Uri url,  RequestMethod method,  String? body,  Map<String, String> headers,  ServiceRequest? Function(String body)? next)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _ServiceRequest() when $default != null:
-return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.headers);case _:
+return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.headers,_that.next);case _:
   return orElse();
 
 }
@@ -188,10 +191,10 @@ return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.head
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( TransactionId transactionId,  Uri url,  RequestMethod method,  String? body,  Map<String, String> headers)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( TransactionId transactionId,  Uri url,  RequestMethod method,  String? body,  Map<String, String> headers,  ServiceRequest? Function(String body)? next)  $default,) {final _that = this;
 switch (_that) {
 case _ServiceRequest():
-return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.headers);case _:
+return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.headers,_that.next);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -208,10 +211,10 @@ return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.head
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( TransactionId transactionId,  Uri url,  RequestMethod method,  String? body,  Map<String, String> headers)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( TransactionId transactionId,  Uri url,  RequestMethod method,  String? body,  Map<String, String> headers,  ServiceRequest? Function(String body)? next)?  $default,) {final _that = this;
 switch (_that) {
 case _ServiceRequest() when $default != null:
-return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.headers);case _:
+return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.headers,_that.next);case _:
   return null;
 
 }
@@ -223,7 +226,7 @@ return $default(_that.transactionId,_that.url,_that.method,_that.body,_that.head
 
 
 class _ServiceRequest with DiagnosticableTreeMixin implements ServiceRequest {
-  const _ServiceRequest({required this.transactionId, required this.url, required this.method, this.body,  Map<String, String> headers = const {}}): _headers = headers;
+  const _ServiceRequest({required this.transactionId, required this.url, required this.method, this.body,  Map<String, String> headers = const {}, this.next = null}): _headers = headers;
   
 
 @override final  TransactionId transactionId;
@@ -237,6 +240,9 @@ class _ServiceRequest with DiagnosticableTreeMixin implements ServiceRequest {
   return EqualUnmodifiableMapView(_headers);
 }
 
+/// Optional second request that depends on this one's response body.
+/// Used by services that need a session token before the real lookup.
+@override@JsonKey() final  ServiceRequest? Function(String body)? next;
 
 /// Create a copy of ServiceRequest
 /// with the given fields replaced by the non-null parameter values.
@@ -249,23 +255,23 @@ _$ServiceRequestCopyWith<_ServiceRequest> get copyWith => __$ServiceRequestCopyW
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
     ..add(DiagnosticsProperty('type', 'ServiceRequest'))
-    ..add(DiagnosticsProperty('transactionId', transactionId))..add(DiagnosticsProperty('url', url))..add(DiagnosticsProperty('method', method))..add(DiagnosticsProperty('body', body))..add(DiagnosticsProperty('headers', headers));
+    ..add(DiagnosticsProperty('transactionId', transactionId))..add(DiagnosticsProperty('url', url))..add(DiagnosticsProperty('method', method))..add(DiagnosticsProperty('body', body))..add(DiagnosticsProperty('headers', headers))..add(DiagnosticsProperty('next', next));
 }
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServiceRequest&&(identical(other.transactionId, transactionId) || other.transactionId == transactionId)&&(identical(other.url, url) || other.url == url)&&(identical(other.method, method) || other.method == method)&&(identical(other.body, body) || other.body == body)&&const DeepCollectionEquality().equals(other.headers, _headers));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServiceRequest&&(identical(other.transactionId, transactionId) || other.transactionId == transactionId)&&(identical(other.url, url) || other.url == url)&&(identical(other.method, method) || other.method == method)&&(identical(other.body, body) || other.body == body)&&const DeepCollectionEquality().equals(other.headers, _headers)&&(identical(other.next, next) || other.next == next));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,transactionId,url,method,body,const DeepCollectionEquality().hash(_headers));
+    return Object.hash(runtimeType,transactionId,url,method,body,const DeepCollectionEquality().hash(_headers),next);
 }
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-    return 'ServiceRequest(transactionId: $transactionId, url: $url, method: $method, body: $body, headers: $headers)';
+    return 'ServiceRequest(transactionId: $transactionId, url: $url, method: $method, body: $body, headers: $headers, next: $next)';
 }
 
 
@@ -276,7 +282,7 @@ abstract mixin class _$ServiceRequestCopyWith<$Res> implements $ServiceRequestCo
   factory _$ServiceRequestCopyWith(_ServiceRequest value, $Res Function(_ServiceRequest) _then) = __$ServiceRequestCopyWithImpl;
 @override @useResult
 $Res call({
- TransactionId transactionId, Uri url, RequestMethod method, String? body, Map<String, String> headers
+ TransactionId transactionId, Uri url, RequestMethod method, String? body, Map<String, String> headers, ServiceRequest? Function(String body)? next
 });
 
 
@@ -293,14 +299,15 @@ class __$ServiceRequestCopyWithImpl<$Res>
 
 /// Create a copy of ServiceRequest
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? transactionId = null,Object? url = null,Object? method = null,Object? body = freezed,Object? headers = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? transactionId = null,Object? url = null,Object? method = null,Object? body = freezed,Object? headers = null,Object? next = freezed,}) {
   return _then(_ServiceRequest(
 transactionId: null == transactionId ? _self.transactionId : transactionId // ignore: cast_nullable_to_non_nullable
 as TransactionId,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
 as Uri,method: null == method ? _self.method : method // ignore: cast_nullable_to_non_nullable
 as RequestMethod,body: freezed == body ? _self.body : body // ignore: cast_nullable_to_non_nullable
 as String?,headers: null == headers ? _self._headers : headers // ignore: cast_nullable_to_non_nullable
-as Map<String, String>,
+as Map<String, String>,next: freezed == next ? _self.next : next // ignore: cast_nullable_to_non_nullable
+as ServiceRequest? Function(String body)?,
   ));
 }
 

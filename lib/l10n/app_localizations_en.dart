@@ -930,6 +930,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'Hermes tracking reads the public recipient service at myhermes.de. No account or API key is needed.';
 
   @override
+  String get dpd => 'DPD';
+
+  @override
+  String get dpdAddAccountDescription =>
+      'DPD tracking uses the SOAP service of the DPD app with its public app credentials. No DPD account is needed. Only the latest status is shown; DPD\'s old public tracking API was shut down in 2026.';
+
+  @override
   String get barcodeGeneratorShowQrCode => 'Show QR';
 
   @override

@@ -40,6 +40,10 @@ abstract class ServiceRequest with _$ServiceRequest {
     required RequestMethod method,
     String? body,
     @Default({}) Map<String, String> headers,
+
+    /// Optional second request that depends on this one's response body.
+    /// Used by services that need a session token before the real lookup.
+    @Default(null) ServiceRequest? Function(String body)? next,
   }) = _ServiceRequest;
 }
 

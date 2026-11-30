@@ -49,6 +49,8 @@ class ParserFactoryImpl implements ParserFactory {
         return GlsParser();
       case TrackingServiceType.hermes:
         return HermesParser();
+      case TrackingServiceType.dpd:
+        return DpdParser();
     }
   }
 }

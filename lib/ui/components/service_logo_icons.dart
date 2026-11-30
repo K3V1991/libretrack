@@ -56,4 +56,9 @@ class ServiceLogoIconsData {
     icon: Image.asset('assets/service_logo/hermes.png'),
     backgroundColor: const Color(0xff004b8d),
   );
+
+  static RRectIconData dpd = RRectIconData.widget(
+    icon: Image.asset('assets/service_logo/dpd.png'),
+    backgroundColor: const Color(0xffe2001a),
+  );
 }

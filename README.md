@@ -50,6 +50,7 @@ Track postal items directly on your device using accounts of postal services. Th
 [![DHL](assets/service_logo/dhl.png)](https://www.dhl.de)
 [![GLS](assets/service_logo/gls.png)](https://gls-group.eu/EU/en/parcel-tracking)
 [![Hermes](assets/service_logo/hermes.png)](https://www.myhermes.de/empfangen/sendungsverfolgung/)
+[![DPD](assets/service_logo/dpd.png)](https://www.dpd.de/de/de/empfangen/sendungsverfolgung-und-live-tracking/)
 
 DHL tracking reads the public tracking page at dhl.de, so no account or API key is needed. It may stop working if DHL changes its website.
 

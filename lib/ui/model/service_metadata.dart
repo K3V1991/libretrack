@@ -141,6 +141,19 @@ class TrackingServiceMetadataMapper {
             )
           },
         );
+      case TrackingServiceType.dpd:
+        return TrackingServiceMetadata(
+          type: TrackingServiceType.dpd,
+          localizedName: S.of(context).dpd,
+          iconData: ServiceLogoIconsData.dpd,
+          postalServices: {
+            PostalServiceMetadata(
+              type: PostalServiceType.dpd,
+              localizedName: S.of(context).dpd,
+              iconData: ServiceLogoIconsData.dpd,
+            )
+          },
+        );
     }
   }
 }
@@ -192,6 +205,12 @@ class PostalServiceMetadataMapper {
           type: PostalServiceType.hermes,
           localizedName: S.of(context).hermes,
           iconData: ServiceLogoIconsData.hermes,
+        );
+      case PostalServiceType.dpd:
+        return PostalServiceMetadata(
+          type: PostalServiceType.dpd,
+          localizedName: S.of(context).dpd,
+          iconData: ServiceLogoIconsData.dpd,
         );
     }
   }

@@ -158,6 +158,7 @@ const _$PostalServiceTypeEnumMap = {
   PostalServiceType.dhl: 'dhl',
   PostalServiceType.gls: 'gls',
   PostalServiceType.hermes: 'hermes',
+  PostalServiceType.dpd: 'dpd',
 };
 
 AppThemeTypeLight _$AppThemeTypeLightFromJson(Map<String, dynamic> json) =>

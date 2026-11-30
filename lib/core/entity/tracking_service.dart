@@ -38,6 +38,8 @@ enum TrackingServiceType {
   gls,
   @JsonValue('hermes')
   hermes,
+  @JsonValue('dpd')
+  dpd,
 }
 
 extension PostalServiceTypeMapper on TrackingServiceType {
@@ -57,6 +59,8 @@ extension PostalServiceTypeMapper on TrackingServiceType {
         return {PostalServiceType.gls};
       case TrackingServiceType.hermes:
         return {PostalServiceType.hermes};
+      case TrackingServiceType.dpd:
+        return {PostalServiceType.dpd};
     }
   }
 }

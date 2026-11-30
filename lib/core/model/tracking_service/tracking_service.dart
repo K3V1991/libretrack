@@ -16,6 +16,8 @@
 // You should have received a copy of the GNU General Public License
 // along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
 
+export 'dpd/dpd_parser.dart';
+export 'dpd/dpd_request_builder.dart';
 export 'dhl/dhl_parser.dart';
 export 'dhl/dhl_request_builder.dart';
 export 'gls/gls_parser.dart';

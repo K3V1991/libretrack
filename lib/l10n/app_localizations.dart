@@ -1662,6 +1662,18 @@ abstract class AppLocalizations {
   /// **'Hermes tracking reads the public recipient service at myhermes.de. No account or API key is needed.'**
   String get hermesAddAccountDescription;
 
+  /// No description provided for @dpd.
+  ///
+  /// In en, this message translates to:
+  /// **'DPD'**
+  String get dpd;
+
+  /// No description provided for @dpdAddAccountDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'DPD tracking uses the SOAP service of the DPD app with its public app credentials. No DPD account is needed. Only the latest status is shown; DPD\'s old public tracking API was shut down in 2026.'**
+  String get dpdAddAccountDescription;
+
   /// No description provided for @barcodeGeneratorShowQrCode.
   ///
   /// In en, this message translates to:

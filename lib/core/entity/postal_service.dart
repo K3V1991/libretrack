@@ -38,6 +38,8 @@ enum PostalServiceType {
   gls,
   @JsonValue('hermes')
   hermes,
+  @JsonValue('dpd')
+  dpd,
 }
 
 @TypeConverters([

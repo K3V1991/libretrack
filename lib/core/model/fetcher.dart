@@ -115,27 +115,44 @@ class _BatchRequest {
       _lastRequestTime = _dateTimeProvider.now();
 
       final response = await _client.send(r);
-      yield response.when(
-        success: (body) => FetchResult(
-          ServiceResponse(
-            transactionId: r.transactionId,
-            statusCode: 200,
-            payload: body,
-          ),
-        ),
-        httpError: (statusCode, body) => FetchResult(
-          ServiceResponse(
-            transactionId: r.transactionId,
-            statusCode: statusCode,
-            payload: body,
-          ),
-        ),
-        exception: (e, stackTrace) => FetchResult.error(
-          request: r,
-          error: FetchError.exception(e, stackTrace: stackTrace),
-        ),
-      );
+      final next = r.next;
+      if (next != null && response is HttpResponseSuccess) {
+        final followUp = next(response.body);
+        if (followUp != null) {
+          if (!_isMinIntervalPassed()) {
+            await _delay();
+          }
+          _lastRequestTime = _dateTimeProvider.now();
+          final followUpResponse = await _client.send(followUp);
+          yield _resultOf(followUp, followUpResponse);
+          continue;
+        }
+      }
+      yield _resultOf(r, response);
     }
+  }
+
+  FetchResult _resultOf(ServiceRequest request, HttpResponse response) {
+    return response.when(
+      success: (body) => FetchResult(
+        ServiceResponse(
+          transactionId: request.transactionId,
+          statusCode: 200,
+          payload: body,
+        ),
+      ),
+      httpError: (statusCode, body) => FetchResult(
+        ServiceResponse(
+          transactionId: request.transactionId,
+          statusCode: statusCode,
+          payload: body,
+        ),
+      ),
+      exception: (e, stackTrace) => FetchResult.error(
+        request: request,
+        error: FetchError.exception(e, stackTrace: stackTrace),
+      ),
+    );
   }
 
   Future<dynamic> _delay() async {

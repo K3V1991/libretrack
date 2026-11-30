@@ -80,5 +80,7 @@ RequestBuilder _mapServiceToBuilder({
       return GlsRequestBuilder();
     case TrackingServiceType.hermes:
       return HermesRequestBuilder();
+    case TrackingServiceType.dpd:
+      return DpdRequestBuilder();
   }
 }

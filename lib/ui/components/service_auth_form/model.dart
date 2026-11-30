@@ -88,6 +88,7 @@ AuthData buildModelAuthData(
     case TrackingServiceType.dhl:
     case TrackingServiceType.gls:
     case TrackingServiceType.hermes:
+    case TrackingServiceType.dpd:
       return const AuthData.empty();
   }
 }
@@ -168,7 +169,8 @@ List<AuthFormField> buildFormField({
     case TrackingServiceType.dhl:
     case TrackingServiceType.gls:
     case TrackingServiceType.hermes:
-      // These services are read from their public tracking pages.
+    case TrackingServiceType.dpd:
+      // These services are read from their public tracking services.
       return const [];
   }
 }
@@ -192,5 +194,7 @@ String buildHelperDescriptionText(
       return S.of(context).glsAddAccountDescription;
     case TrackingServiceType.hermes:
       return S.of(context).hermesAddAccountDescription;
+    case TrackingServiceType.dpd:
+      return S.of(context).dpdAddAccountDescription;
   }
 }
