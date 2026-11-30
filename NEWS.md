@@ -1,3 +1,7 @@
+### Version 1.9.2 (2026-11-30)
+
+- Rename the signing key alias to paketpilot
+
 ### Version 1.9.1 (2026-11-30)
 
 - Rename GitHub repository to K3V1991/paketpilot and the release keystore file to paketpilot-release.jks
