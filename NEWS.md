@@ -1,3 +1,7 @@
+### Version 1.8.9 (2026-11-30)
+
+- Upgrade equatable to 3.x and get_it to 9.x
+
 ### Version 1.8.8 (2026-11-30)
 
 - Upgrade dependencies within existing constraints (88 packages)
