@@ -10,19 +10,19 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/proninyaroslav/libretrack/issues';
+      'https://github.com/K3V1991/libretrack/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/proninyaroslav/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      'Cross-platformová apka na sledovanie balíkov.\nTu nájdete viac informácii a môžete prispieť: https://github.com/proninyaroslav/libretrack';
+      'Cross-platformová apka na sledovanie balíkov.\nTu nájdete viac informácii a môžete prispieť: https://github.com/K3V1991/libretrack';
 
   @override
   String get appLicense =>
-      'LibreTrack is Free And Open Source software (FOSS), released under the terms of the GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html';
+      'PaketPilot is Free And Open Source software (FOSS), released under the terms of the GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html';
 
   @override
   String get yes => 'Áno';

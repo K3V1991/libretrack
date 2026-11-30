@@ -2,23 +2,23 @@
  * Copyright (C) 2021 Yaroslav Pronin <proninyaroslav@mail.ru>
  * Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
  *
- * This file is part of LibreTrack.
+ * This file is part of PaketPilot.
  *
- * LibreTrack is free software: you can redistribute it and/or modify
+ * PaketPilot is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * LibreTrack is distributed in the hope that it will be useful,
+ * PaketPilot is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+ * along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.proninyaroslav.libretrack.channel
+package de.k3v1991.paketpilot.channel
 
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
@@ -43,6 +43,6 @@ class BarcodeScannerChannel(val onScan: () -> Unit) : MethodChannel.MethodCallHa
     }
 
     companion object {
-        const val channelName = "org.proninyaroslav.libretrack.barcode_scanner"
+        const val channelName = "de.k3v1991.paketpilot.barcode_scanner"
     }
 }

@@ -1,34 +1,34 @@
 // Copyright (C) 2021 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:injectable/injectable.dart';
-import 'package:libretrack/core/app_database_isolate_binder.dart';
-import 'package:libretrack/core/crash_catcher/crash_catcher.dart';
-import 'package:libretrack/core/crash_catcher/hook/flutter_crash_hook.dart';
-import 'package:libretrack/core/date_time_provider.dart';
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/storage/work_manager_repository.dart';
-import 'package:libretrack/env.dart';
-import 'package:libretrack/injector.dart';
+import 'package:paketpilot/core/app_database_isolate_binder.dart';
+import 'package:paketpilot/core/crash_catcher/crash_catcher.dart';
+import 'package:paketpilot/core/crash_catcher/hook/flutter_crash_hook.dart';
+import 'package:paketpilot/core/date_time_provider.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/core/storage/work_manager_repository.dart';
+import 'package:paketpilot/env.dart';
+import 'package:paketpilot/injector.dart';
 import 'package:workmanager/workmanager.dart' as wm;
 
 import '../notification_manager.dart';

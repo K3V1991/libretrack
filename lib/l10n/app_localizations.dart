@@ -111,25 +111,25 @@ abstract class AppLocalizations {
   /// No description provided for @projectIssuesPage.
   ///
   /// In en, this message translates to:
-  /// **'https://github.com/proninyaroslav/libretrack/issues'**
+  /// **'https://github.com/K3V1991/libretrack/issues'**
   String get projectIssuesPage;
 
   /// No description provided for @appChangelogUrl.
   ///
   /// In en, this message translates to:
-  /// **'https://github.com/proninyaroslav/libretrack/blob/HEAD/NEWS.md'**
+  /// **'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md'**
   String get appChangelogUrl;
 
   /// No description provided for @appDescription.
   ///
   /// In en, this message translates to:
-  /// **'Private, cross-platform package tracking app.\nMore information and also to help the project: https://github.com/proninyaroslav/libretrack'**
+  /// **'Private, cross-platform package tracking app.\nMore information and also to help the project: https://github.com/K3V1991/libretrack'**
   String get appDescription;
 
   /// No description provided for @appLicense.
   ///
   /// In en, this message translates to:
-  /// **'LibreTrack is Free And Open Source software (FOSS), released under the terms of the GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html'**
+  /// **'PaketPilot is Free And Open Source software (FOSS), released under the terms of the GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html'**
   String get appLicense;
 
   /// No description provided for @yes.

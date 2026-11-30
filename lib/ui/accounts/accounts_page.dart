@@ -1,34 +1,34 @@
 // Copyright (C) 2021 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/logger.dart';
-import 'package:libretrack/ui/accounts/accounts.dart';
-import 'package:libretrack/ui/components/widget.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/logger.dart';
+import 'package:paketpilot/ui/accounts/accounts.dart';
+import 'package:paketpilot/ui/components/widget.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:quiver/collection.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 
 import '../../locale.dart';
 import '../model/utils.dart';
-import 'package:libretrack/core/storage/storage_result.dart';
+import 'package:paketpilot/core/storage/storage_result.dart';
 
 class AccountsPage extends StatefulWidget {
   final VoidCallback? onAddAccount;

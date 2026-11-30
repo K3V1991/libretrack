@@ -1,32 +1,32 @@
 // Copyright (C) 2021-2024 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'package:async/async.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/storage/shipment_repository.dart';
-import 'package:libretrack/core/storage/storage_result.dart';
-import 'package:libretrack/core/storage/track_number_repository.dart';
-import 'package:libretrack/core/storage/tracking_repository.dart';
-import 'package:libretrack/ui/model/utils.dart';
-import 'package:libretrack/ui/parcel_details/components/parcel_details.dart';
-import 'package:libretrack/ui/parcel_details/model/parcel_details_state.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/core/storage/shipment_repository.dart';
+import 'package:paketpilot/core/storage/storage_result.dart';
+import 'package:paketpilot/core/storage/track_number_repository.dart';
+import 'package:paketpilot/core/storage/tracking_repository.dart';
+import 'package:paketpilot/ui/model/utils.dart';
+import 'package:paketpilot/ui/parcel_details/components/parcel_details.dart';
+import 'package:paketpilot/ui/parcel_details/model/parcel_details_state.dart';
 
 part 'parcel_details_cubit.freezed.dart';
 

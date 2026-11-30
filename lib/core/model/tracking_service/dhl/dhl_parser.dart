@@ -1,26 +1,26 @@
-// Copyright (C) 2026 LibreTrack contributors
+// Copyright (C) 2026 PaketPilot contributors
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'dart:convert';
 
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/model/parser.dart';
-import 'package:libretrack/core/model/service_response.dart';
-import 'package:libretrack/core/model/type/locale.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/core/model/parser.dart';
+import 'package:paketpilot/core/model/service_response.dart';
+import 'package:paketpilot/core/model/type/locale.dart';
 
 /// Parses the JSON returned by the DHL web tracking endpoint.
 ///

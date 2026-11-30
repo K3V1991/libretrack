@@ -1,9 +1,9 @@
 {
   "@@locale": "en",
-  "projectIssuesPage": "https://github.com/proninyaroslav/libretrack/issues",
-  "appChangelogUrl": "https://github.com/proninyaroslav/libretrack/blob/HEAD/NEWS.md",
-  "appDescription": "Private, cross-platform package tracking app.\nMore information and also to help the project: https://github.com/proninyaroslav/libretrack",
-  "appLicense": "LibreTrack is Free And Open Source software (FOSS), released under the terms of the GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html",
+  "projectIssuesPage": "https://github.com/K3V1991/libretrack/issues",
+  "appChangelogUrl": "https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md",
+  "appDescription": "Private, cross-platform package tracking app.\nMore information and also to help the project: https://github.com/K3V1991/libretrack",
+  "appLicense": "PaketPilot is Free And Open Source software (FOSS), released under the terms of the GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html",
   "yes": "Yes",
   "no": "No",
   "cancel": "Cancel",

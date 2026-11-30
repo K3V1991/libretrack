@@ -33,8 +33,8 @@ android {
     }
 
     defaultConfig {
-        applicationId "org.proninyaroslav.libretrack"
-        namespace "org.proninyaroslav.libretrack"
+        applicationId "de.k3v1991.paketpilot"
+        namespace "de.k3v1991.paketpilot"
         minSdkVersion flutter.minSdkVersion
         targetSdkVersion 36
         versionCode flutterVersionCode.toInteger()

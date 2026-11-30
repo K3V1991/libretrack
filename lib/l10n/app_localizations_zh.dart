@@ -10,19 +10,19 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/proninyaroslav/libretrack/issues';
+      'https://github.com/K3V1991/libretrack/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/proninyaroslav/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      '注重隐私，跨平台的包裹跟踪应用.\n更多信息以及为项目提供帮助: https://github.com/proninyaroslav/libretrack';
+      '注重隐私，跨平台的包裹跟踪应用.\n更多信息以及为项目提供帮助: https://github.com/K3V1991/libretrack';
 
   @override
   String get appLicense =>
-      'LibreTrack 是自由与开源的软件 (FOSS)，根据 GNU 通用公共许可证 v3 (GPLv3) 条款发布。 https://www.gnu.org/licenses/gpl-3.0.html';
+      'PaketPilot 是自由与开源的软件 (FOSS)，根据 GNU 通用公共许可证 v3 (GPLv3) 条款发布。 https://www.gnu.org/licenses/gpl-3.0.html';
 
   @override
   String get yes => '是';

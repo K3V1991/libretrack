@@ -1,41 +1,41 @@
 // Copyright (C) 2021 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'dart:collection';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/settings/settings.dart';
-import 'package:libretrack/core/storage/storage_result.dart';
-import 'package:libretrack/injector.dart';
-import 'package:libretrack/locale.dart';
-import 'package:libretrack/ui/components/widget.dart';
-import 'package:libretrack/ui/model/utils.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/core/settings/settings.dart';
+import 'package:paketpilot/core/storage/storage_result.dart';
+import 'package:paketpilot/injector.dart';
+import 'package:paketpilot/locale.dart';
+import 'package:paketpilot/ui/components/widget.dart';
+import 'package:paketpilot/ui/model/utils.dart';
 import 'package:flutter_material_design_icons/flutter_material_design_icons.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../logger.dart';
 import '../theme.dart';
 import 'parcels.dart';
-import 'package:libretrack/core/tracking_limiter.dart';
-import 'package:libretrack/core/tracking_scheduler.dart';
+import 'package:paketpilot/core/tracking_limiter.dart';
+import 'package:paketpilot/core/tracking_scheduler.dart';
 
 class ParcelsPage extends StatelessWidget {
   final VoidCallback? onAddAccount;

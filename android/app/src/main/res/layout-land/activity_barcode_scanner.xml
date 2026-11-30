@@ -11,7 +11,7 @@
             type="boolean" />
         <variable
             name="handlers"
-            type="org.proninyaroslav.libretrack.BarcodeScannerActivity.Handlers" />
+            type="de.k3v1991.paketpilot.BarcodeScannerActivity.Handlers" />
     </data>
 
     <RelativeLayout

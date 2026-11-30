@@ -4,10 +4,10 @@ project(runner LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
-set(BINARY_NAME "libretrack")
+set(BINARY_NAME "paketpilot")
 # The unique GTK application identifier for this application. See:
 # https://wiki.gnome.org/HowDoI/ChooseApplicationID
-set(APPLICATION_ID "ru.proninyaroslav.libretrack")
+set(APPLICATION_ID "de.k3v1991.paketpilot")
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.
@@ -162,8 +162,8 @@ set_property (TARGET ${BINARY_NAME}
 set_property (TARGET ${BINARY_NAME}
     APPEND PROPERTY COMPILE_DEFINITIONS GETTEXT_LOCALE_DIR="data/${LOCALE_INSTALL_DIR}")
 
-set(LOCALIZE_PROJECT_NAME "LibreTrack")
-set(LOCALIZE_MSGID_BUGS_ADDRESS "https://github.com/proninyaroslav/libretrack/issues")
+set(LOCALIZE_PROJECT_NAME "PaketPilot")
+set(LOCALIZE_MSGID_BUGS_ADDRESS "https://github.com/K3V1991/libretrack/issues")
 
 add_subdirectory(po)
 

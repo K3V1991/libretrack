@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LibreTrack</string>
+    <string name="app_name">PaketPilot</string>
     <string name="enable_flashlight">Включить вспышку</string>
     <string name="disable_flashlight">Выключить вспышку</string>
     <string name="error">Ошибка</string>

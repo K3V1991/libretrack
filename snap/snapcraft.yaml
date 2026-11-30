@@ -1,4 +1,4 @@
-name: libretrack
+name: paketpilot
 base: core22
 version: 1.7.0
 license: GPL-3.0-or-later
@@ -32,17 +32,17 @@ architectures:
     build-for: [arm64]
 
 apps:
-  libretrack:
+  paketpilot:
     extensions: [gnome]
-    command: libretrack
+    command: paketpilot
     plugs:
       - network
       - home
 
 parts:
-  libretrack:
+  paketpilot:
     plugin: flutter
-    source: https://github.com/proninyaroslav/libretrack.git
+    source: https://github.com/K3V1991/libretrack.git
     source-tag: 1.7.0
     flutter-target: lib/main.dart
     build-packages:

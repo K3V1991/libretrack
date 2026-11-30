@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      TARBALL_NAME: libretrack-${{ github.event.release.tag_name }}-linux-x86_64.tar.gz
+      TARBALL_NAME: paketpilot-${{ github.event.release.tag_name }}-linux-x86_64.tar.gz
 
     outputs:
       hashsum: ${{ steps.gen-hashsum.outputs.hashsum }}
@@ -59,7 +59,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      TARBALL_NAME: libretrack-${{ github.event.release.tag_name }}-linux-arm64.tar.gz
+      TARBALL_NAME: paketpilot-${{ github.event.release.tag_name }}-linux-arm64.tar.gz
 
     outputs:
       hashsum: ${{ steps.gen-hashsum.outputs.hashsum }}
@@ -106,7 +106,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      SNAP_NAME: libretrack_${{ github.event.release.tag_name }}_linux_unsigned_${{ matrix.platform }}.snap
+      SNAP_NAME: paketpilot_${{ github.event.release.tag_name }}_linux_unsigned_${{ matrix.platform }}.snap
 
     strategy:
       matrix:
@@ -132,7 +132,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      APK_NAME: LibreTrack-${{ github.event.release.tag_name }}-debug.apk
+      APK_NAME: PaketPilot-${{ github.event.release.tag_name }}-debug.apk
 
     outputs:
       versionNum: ${{ steps.apk-info.outputs.versionNum }}

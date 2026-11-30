@@ -1,20 +1,20 @@
 // Copyright (C) 2021-2024 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 // ignore_for_file: unused_element
 
@@ -23,14 +23,14 @@ import 'dart:async';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:libretrack/core/crash_report/crash_report_manager.dart';
-import 'package:libretrack/core/notification_manager.dart';
-import 'package:libretrack/core/platform_info.dart';
-import 'package:libretrack/core/settings/settings.dart';
-import 'package:libretrack/locale.dart';
-import 'package:libretrack/logger.dart';
-import 'package:libretrack/platform/system_tray.dart';
-import 'package:libretrack/ui/components/intl_locale_bridge.dart';
+import 'package:paketpilot/core/crash_report/crash_report_manager.dart';
+import 'package:paketpilot/core/notification_manager.dart';
+import 'package:paketpilot/core/platform_info.dart';
+import 'package:paketpilot/core/settings/settings.dart';
+import 'package:paketpilot/locale.dart';
+import 'package:paketpilot/logger.dart';
+import 'package:paketpilot/platform/system_tray.dart';
+import 'package:paketpilot/ui/components/intl_locale_bridge.dart';
 import 'package:receive_sharing_intent/receive_sharing_intent.dart';
 
 import '../injector.dart';
@@ -205,7 +205,7 @@ class _AppState extends State<App> {
             final material3 = sTheme is AppThemeTypeMaterial3;
             final amoled = sTheme is AppThemeTypeAmoled;
             return MaterialApp.router(
-              title: 'LibreTrack',
+              title: 'PaketPilot',
               themeMode: themeMode ?? _mapThemeMode(sTheme),
               theme: AppTheme.getThemeData(material3: material3),
               darkTheme: AppTheme.getThemeData(

@@ -10,19 +10,19 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/proninyaroslav/libretrack/issues';
+      'https://github.com/K3V1991/libretrack/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/proninyaroslav/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      'Приватное, кроссплатформенное приложение для отслеживания посылок.\nБольше информации, а также помочь проекту: https://github.com/proninyaroslav/libretrack';
+      'Приватное, кроссплатформенное приложение для отслеживания посылок.\nБольше информации, а также помочь проекту: https://github.com/K3V1991/libretrack';
 
   @override
   String get appLicense =>
-      'LibreTrack является свободным программным обеспечением с открытым исходным кодом (FOSS), выпущенным в соответствии с условиями лицензии GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html';
+      'PaketPilot является свободным программным обеспечением с открытым исходным кодом (FOSS), выпущенным в соответствии с условиями лицензии GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html';
 
   @override
   String get yes => 'Да';

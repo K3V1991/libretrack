@@ -1,3 +1,8 @@
+### Version 1.9.0 (2026-11-30)
+
+- Rename the app to PaketPilot, including Dart package, Android/iOS/Linux IDs and platform channels
+- Existing installations are treated as a new app because the application ID changed
+
 ### Version 1.8.13 (2026-11-30)
 
 - Add AMOLED (pure black) and Material 3 theme options

@@ -1,8 +1,8 @@
-// Copyright (C) 2026 LibreTrack contributors
+// Copyright (C) 2026 PaketPilot contributors
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
@@ -11,8 +11,8 @@ import 'dart:convert';
 
 import 'package:collection/collection.dart';
 import 'package:crypto/crypto.dart';
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/model/type/type.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/core/model/type/type.dart';
 import 'package:xml/xml.dart';
 
 import '../../request_builder.dart';
@@ -42,7 +42,7 @@ class DpdRequestBuilder extends RequestBuilder {
       transactionId: transactionId,
       fields: '<SessionToken></SessionToken>'
           '<DeviceData>'
-          '<HardwareID>libretrack</HardwareID>'
+          '<HardwareID>paketpilot</HardwareID>'
           '<BootSystemID>Android_Phone</BootSystemID>'
           '<Version>15</Version>'
           '<AppVersion>4.2.0</AppVersion>'

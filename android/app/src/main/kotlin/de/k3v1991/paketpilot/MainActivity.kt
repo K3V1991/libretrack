@@ -2,27 +2,27 @@
  * Copyright (C) 2021 Yaroslav Pronin <proninyaroslav@mail.ru>
  * Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
  *
- * This file is part of LibreTrack.
+ * This file is part of PaketPilot.
  *
- * LibreTrack is free software: you can redistribute it and/or modify
+ * PaketPilot is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
  * the Free Software Foundation, either version 3 of the License, or
  * (at your option) any later version.
  *
- * LibreTrack is distributed in the hope that it will be useful,
+ * PaketPilot is distributed in the hope that it will be useful,
  * but WITHOUT ANY WARRANTY; without even the implied warranty of
  * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+ * along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.proninyaroslav.libretrack
+package de.k3v1991.paketpilot
 
 import android.content.Intent
 import com.google.zxing.integration.android.IntentIntegrator
-import org.proninyaroslav.libretrack.channel.BarcodeScannerChannel
+import de.k3v1991.paketpilot.channel.BarcodeScannerChannel
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel

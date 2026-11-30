@@ -1,11 +1,11 @@
-// Copyright (C) 2026 LibreTrack contributors
+// Copyright (C) 2026 PaketPilot contributors
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:libretrack/core/entity/entity.dart';
-import 'package:libretrack/core/model/request_builder.dart';
-import 'package:libretrack/core/model/tracking_service/dpd/dpd_request_builder.dart';
+import 'package:paketpilot/core/entity/entity.dart';
+import 'package:paketpilot/core/model/request_builder.dart';
+import 'package:paketpilot/core/model/tracking_service/dpd/dpd_request_builder.dart';
 import 'package:uuid/uuid.dart';
 
 const _sessionResponse = '''

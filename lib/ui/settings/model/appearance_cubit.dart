@@ -1,26 +1,26 @@
 // Copyright (C) 2021-2024 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'package:bloc/bloc.dart';
-import 'package:libretrack/core/settings/settings.dart';
-import 'package:libretrack/platform/system_tray.dart';
-import 'package:libretrack/ui/model/app_cubit.dart';
-import 'package:libretrack/ui/settings/model/appearance_state.dart';
+import 'package:paketpilot/core/settings/settings.dart';
+import 'package:paketpilot/platform/system_tray.dart';
+import 'package:paketpilot/ui/model/app_cubit.dart';
+import 'package:paketpilot/ui/settings/model/appearance_state.dart';
 
 class AppearanceSettingsCubit extends Cubit<AppearanceState> {
   final AppSettings _pref;

@@ -33,7 +33,7 @@ To add a new service, examine the code structure of any existing plugin, for exa
 
 ### 1. Where to begin
 
-Start by looking at the [open issues](https://github.com/proninyaroslav/libretrack/issues) to contribute code.
+Start by looking at the [open issues](https://github.com/K3V1991/libretrack/issues) to contribute code.
 
 Make sure to write your name and e-mail address in format `Name <e-mail>` in the license declaration above every file you make changes to.
 

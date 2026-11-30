@@ -81,5 +81,5 @@ Enter the following command in the terminal to build the project:
   ```
 
   ```
-  flatpak-builder --user --install builddir ru.proninyaroslav.libretrack.yaml --force-clean
+  flatpak-builder --user --install builddir de.k3v1991.paketpilot.yaml --force-clean
   ```

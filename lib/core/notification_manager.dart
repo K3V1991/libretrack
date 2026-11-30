@@ -1,20 +1,20 @@
 // Copyright (C) 2021-2024 Yaroslav Pronin <proninyaroslav@mail.ru>
 // Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
 //
-// This file is part of LibreTrack.
+// This file is part of PaketPilot.
 //
-// LibreTrack is free software: you can redistribute it and/or modify
+// PaketPilot is free software: you can redistribute it and/or modify
 // it under the terms of the GNU General Public License as published by
 // the Free Software Foundation, either version 3 of the License, or
 // (at your option) any later version.
 //
-// LibreTrack is distributed in the hope that it will be useful,
+// PaketPilot is distributed in the hope that it will be useful,
 // but WITHOUT ANY WARRANTY; without even the implied warranty of
 // MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 // GNU General Public License for more details.
 //
 // You should have received a copy of the GNU General Public License
-// along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
+// along with PaketPilot.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'dart:async';
 import 'dart:convert';
@@ -24,8 +24,8 @@ import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:image/image.dart' as image;
 import 'package:injectable/injectable.dart';
-import 'package:libretrack/ui/model/utils.dart';
-import 'package:libretrack/ui/theme.dart';
+import 'package:paketpilot/ui/model/utils.dart';
+import 'package:paketpilot/ui/theme.dart';
 import 'package:quiver/core.dart';
 
 import '../locale.dart';
@@ -120,7 +120,7 @@ class NotificationManagerImpl implements NotificationManager {
     final iconBytes = iconData!.getBytes();
 
     final initSettingsLinux = LinuxInitializationSettings(
-      defaultActionName: 'LibreTrack',
+      defaultActionName: 'PaketPilot',
       defaultIcon: ByteDataLinuxIcon(
         LinuxRawIconData(
           data: iconBytes,
@@ -181,7 +181,7 @@ class NotificationManagerImpl implements NotificationManager {
   ) async {
     final locale = await _getAppLocale();
     final parcelActivityChannel = _AndroidChannel.parcelsTracking(locale);
-    const groupKey = 'org.proninyaroslav.libtretrack.NEW_ACTIVITIES';
+    const groupKey = 'de.k3v1991.paketpilot.NEW_ACTIVITIES';
     final contentList = _buildActivityNotifications(
       groupKey,
       lastActivities,
@@ -338,7 +338,7 @@ class NotificationManagerImpl implements NotificationManager {
     final locale = await _getAppLocale();
 
     final trackingErrorChannel = _AndroidChannel.trackingError(locale);
-    const groupKey = 'org.proninyaroslav.libtretrack.PARCELS_HARD_ERROR';
+    const groupKey = 'de.k3v1991.paketpilot.PARCELS_HARD_ERROR';
 
     final contentList = _buildHardErrorNotifications(
       groupKey,
@@ -454,7 +454,7 @@ class NotificationManagerImpl implements NotificationManager {
   ) async {
     final locale = await _getAppLocale();
     final trackingErrorChannel = _AndroidChannel.trackingError(locale);
-    const groupKey = 'org.proninyaroslav.libtretrack.TRACKING_FAILED';
+    const groupKey = 'de.k3v1991.paketpilot.TRACKING_FAILED';
 
     final id = hash2(groupKey, trackInfoList.hashCode);
     final title =
@@ -568,19 +568,19 @@ class _AndroidChannel {
 
   _AndroidChannel.parcelsTracking(AppLocalizations locale)
       : this._(
-          id: 'org.proninyaroslav.libtretrack.PARCELS_TRACKING_CHANNEL',
+          id: 'de.k3v1991.paketpilot.PARCELS_TRACKING_CHANNEL',
           name: locale.parcelsTrackingNotifyChannelTitle,
           description: locale.parcelsTrackingNotifyChannelDescription,
         );
   _AndroidChannel.trackingError(AppLocalizations locale)
       : this._(
-          id: 'org.proninyaroslav.libtretrack.TRACKING_ERROR_CHANNEL',
+          id: 'de.k3v1991.paketpilot.TRACKING_ERROR_CHANNEL',
           name: locale.trackingErrorNotifyChannelTitle,
           description: locale.trackingErrorNotifyChannelDescription,
         );
   _AndroidChannel.defaultChan(AppLocalizations locale)
       : this._(
-          id: 'org.proninyaroslav.libtretrack.DEFAULT_CHANNEL',
+          id: 'de.k3v1991.paketpilot.DEFAULT_CHANNEL',
           name: locale.defaultNotifyChannelTitle,
           description: locale.defaultNotifyChannelDescription,
         );

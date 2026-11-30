@@ -1,23 +1,23 @@
 <div align="center">
 
 <p><img src="fastlane/metadata/android/en-US/images/icon.png" width="150"></p>
-<h2><b>LibreTrack</b></h2>
+<h2><b>PaketPilot</b></h2>
 <h4>Private, cross-platform package tracking app.</h4>
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/libretrack)
-[<img alt="Get it on Flathub" height="60" src="https://flathub.org/assets/badges/flathub-badge-en.svg">](https://flathub.org/apps/details/ru.proninyaroslav.libretrack)
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/paketpilot)
+[<img alt="Get it on Flathub" height="60" src="https://flathub.org/assets/badges/flathub-badge-en.svg">](https://flathub.org/apps/details/de.k3v1991.paketpilot)
 
-[<img alt="Get it on F-Droid" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/F-Droid/get-it-on.png">](https://f-droid.org/packages/org.proninyaroslav.libretrack)
-[<img alt="Get it on Google Play" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Google%20Play/google-play-badge.png">](https://play.google.com/store/apps/details?id=org.proninyaroslav.libretrack)
-[<img alt="Get it on OpenAPK" height="80" src="https://www.openapk.net/images/openapk-badge.png">](https://www.openapk.net/libretrack/org.proninyaroslav.libretrack/)
-[<img alt="Get it on GitHub" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/GitHub/get-it-on-github.png">](https://github.com/proninyaroslav/libretrack/releases)
-[<img alt="Direct APK Download" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Direct%20Download/direct-apk-download.png">](https://proninyaroslav.ru/ftp/libretrack)
+[<img alt="Get it on F-Droid" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/F-Droid/get-it-on.png">](https://f-droid.org/packages/de.k3v1991.paketpilot)
+[<img alt="Get it on Google Play" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Google%20Play/google-play-badge.png">](https://play.google.com/store/apps/details?id=de.k3v1991.paketpilot)
+[<img alt="Get it on OpenAPK" height="80" src="https://www.openapk.net/images/openapk-badge.png">](https://www.openapk.net/paketpilot/de.k3v1991.paketpilot/)
+[<img alt="Get it on GitHub" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/GitHub/get-it-on-github.png">](https://github.com/K3V1991/libretrack/releases)
+[<img alt="Direct APK Download" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Direct%20Download/direct-apk-download.png">](https://github.com/K3V1991/libretrack/releases)
 
-![Current version](https://img.shields.io/github/release/proninyaroslav/libretrack.svg?logo=github)
+![Current version](https://img.shields.io/github/release/K3V1991/libretrack.svg?logo=github)
 ![Made with Flutter](https://img.shields.io/badge/Made%20with-Flutter-blue.svg)
-[![Releases](https://img.shields.io/github/downloads/proninyaroslav/libretrack/total.svg)](https://github.com/proninyaroslav/libretrack/releases)
-[![Matrix Room](https://img.shields.io/matrix/libretrack:matrix.org?label=Matrix%20Room)](https://matrix.to/#libretrack:matrix.org)
-[![Chat - Telegram](https://img.shields.io/badge/chat-Telegram-blue.svg)](https://t.me/LibreTrack)
+[![Releases](https://img.shields.io/github/downloads/K3V1991/libretrack/total.svg)](https://github.com/K3V1991/libretrack/releases)
+[![Matrix Room](https://img.shields.io/matrix/paketpilot:matrix.org?label=Matrix%20Room)](https://matrix.to/#paketpilot:matrix.org)
+[![Chat - Telegram](https://img.shields.io/badge/chat-Telegram-blue.svg)](https://t.me/PaketPilot)
 
 </div>
 
@@ -88,7 +88,7 @@ DHL tracking reads the public tracking page at dhl.de, so no account or API key 
 
 ## 💰 Donation
 
-If you like LibreTrack you can support developer with these methods. If you have problems with payment or you want to donate in another way, contact me: `proninyaroslav@mail.ru`. Thank you!
+If you like PaketPilot you can support developer with these methods. If you have problems with payment or you want to donate in another way, contact me: `proninyaroslav@mail.ru`. Thank you!
 
  - **Bitcoin**: `12isaLkH8nZ4DkFguVFeYrGHqQi7EEgUrM `
  - **USDT TRC20**: `TK79fzUYwRtmANuLjk1Zzhz3hjTaFQbxfg`
@@ -127,8 +127,8 @@ Please see our [Privacy Policy](PRIVACY.md).
 
     Copyright (C) 2021 Yaroslav Pronin <proninyaroslav@mail.ru>
     Copyright (C) 2021 Insurgo Inc. <insurgo@riseup.net>
-    This file is part of LibreTrack.
-    LibreTrack is free software: you can redistribute it and/or modify
+    This file is part of PaketPilot.
+    PaketPilot is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
     the Free Software Foundation, either version 3 of the License, or
     (at your option) any later version.

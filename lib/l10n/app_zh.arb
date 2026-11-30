@@ -1,9 +1,9 @@
 {
   "@@locale": "zh",
-  "projectIssuesPage": "https://github.com/proninyaroslav/libretrack/issues",
-  "appChangelogUrl": "https://github.com/proninyaroslav/libretrack/blob/HEAD/NEWS.md",
-  "appDescription": "注重隐私，跨平台的包裹跟踪应用.\n更多信息以及为项目提供帮助: https://github.com/proninyaroslav/libretrack",
-  "appLicense": "LibreTrack 是自由与开源的软件 (FOSS)，根据 GNU 通用公共许可证 v3 (GPLv3) 条款发布。 https://www.gnu.org/licenses/gpl-3.0.html",
+  "projectIssuesPage": "https://github.com/K3V1991/libretrack/issues",
+  "appChangelogUrl": "https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md",
+  "appDescription": "注重隐私，跨平台的包裹跟踪应用.\n更多信息以及为项目提供帮助: https://github.com/K3V1991/libretrack",
+  "appLicense": "PaketPilot 是自由与开源的软件 (FOSS)，根据 GNU 通用公共许可证 v3 (GPLv3) 条款发布。 https://www.gnu.org/licenses/gpl-3.0.html",
   "yes": "是",
   "no": "否",
   "cancel": "取消",
