@@ -59,7 +59,7 @@ class TrackingRequest extends Equatable {
 }
 
 @freezed
-class TrackingServiceResult with _$TrackingServiceResult {
+abstract class TrackingServiceResult with _$TrackingServiceResult {
   const factory TrackingServiceResult({
     required TrackingRequest request,
     required ShipmentInfo info,
@@ -79,7 +79,7 @@ class TrackingServiceResult with _$TrackingServiceResult {
 }
 
 @freezed
-class TrackingServiceError with _$TrackingServiceError {
+abstract class TrackingServiceError with _$TrackingServiceError {
   const factory TrackingServiceError.fetch(
     FetchError e,
   ) = TrackingServiceErrorFetch;

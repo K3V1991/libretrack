@@ -33,7 +33,7 @@ abstract class HttpClient {
 }
 
 @freezed
-class HttpResponse with _$HttpResponse {
+abstract class HttpResponse with _$HttpResponse {
   const factory HttpResponse.success({
     required String body,
   }) = HttpResponseSuccess;

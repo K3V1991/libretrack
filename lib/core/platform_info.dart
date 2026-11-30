@@ -52,7 +52,7 @@ abstract class PlatformInfo {
 }
 
 @freezed
-class AppInfo with _$AppInfo {
+abstract class AppInfo with _$AppInfo {
   const factory AppInfo({
     required String packageName,
     required String appName,
@@ -62,7 +62,7 @@ class AppInfo with _$AppInfo {
 }
 
 @freezed
-class DeviceInfo with _$DeviceInfo {
+abstract class DeviceInfo with _$DeviceInfo {
   const factory DeviceInfo.unknown() = UnknownDeviceInfo;
 
   const factory DeviceInfo.android({

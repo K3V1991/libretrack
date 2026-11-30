@@ -25,7 +25,7 @@ import 'package:libretrack/core/tracking_scheduler.dart';
 part 'parcels_actions_state.freezed.dart';
 
 @freezed
-class ParcelsActionsState with _$ParcelsActionsState {
+abstract class ParcelsActionsState with _$ParcelsActionsState {
   const factory ParcelsActionsState.initial() = ParcelsActionsStateInitial;
 
   const factory ParcelsActionsState.deleting() = ParcelsActionsStateDeleting;

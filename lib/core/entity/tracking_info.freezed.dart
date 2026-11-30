@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'tracking_info.dart';
@@ -9,244 +9,302 @@ part of 'tracking_info.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
 
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
+/// @nodoc
+mixin _$TrackingError implements DiagnosticableTreeMixin {
 
-TrackingError _$TrackingErrorFromJson(Map<String, dynamic> json) {
-  return _TrackingError.fromJson(json);
+ TrackingErrorType get type; bool get isRetryable; String? get message; String? get code; String? get stackTrace;
+/// Create a copy of TrackingError
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingErrorCopyWith<TrackingError> get copyWith => _$TrackingErrorCopyWithImpl<TrackingError>(this as TrackingError, _$identity);
+
+  /// Serializes this TrackingError to a JSON map.
+  Map<String, dynamic> toJson();
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as TrackingError;
+  properties
+    ..add(DiagnosticsProperty('type', 'TrackingError'))
+    ..add(DiagnosticsProperty('type', _this.type))..add(DiagnosticsProperty('isRetryable', _this.isRetryable))..add(DiagnosticsProperty('message', _this.message))..add(DiagnosticsProperty('code', _this.code))..add(DiagnosticsProperty('stackTrace', _this.stackTrace));
+}
+
+@override
+bool operator ==(Object other) {
+  final _this = this as TrackingError;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingError&&(identical(other.type, _this.type) || other.type == _this.type)&&(identical(other.isRetryable, _this.isRetryable) || other.isRetryable == _this.isRetryable)&&(identical(other.message, _this.message) || other.message == _this.message)&&(identical(other.code, _this.code) || other.code == _this.code)&&(identical(other.stackTrace, _this.stackTrace) || other.stackTrace == _this.stackTrace));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+  final _this = this as TrackingError;
+  return Object.hash(runtimeType,_this.type,_this.isRetryable,_this.message,_this.code,_this.stackTrace);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+  final _this = this as TrackingError;
+  return 'TrackingError(type: ${_this.type}, isRetryable: ${_this.isRetryable}, message: ${_this.message}, code: ${_this.code}, stackTrace: ${_this.stackTrace})';
+}
+
+
 }
 
 /// @nodoc
-mixin _$TrackingError {
-  TrackingErrorType get type => throw _privateConstructorUsedError;
-  bool get isRetryable => throw _privateConstructorUsedError;
-  String? get message => throw _privateConstructorUsedError;
-  String? get code => throw _privateConstructorUsedError;
-  String? get stackTrace => throw _privateConstructorUsedError;
+abstract mixin class $TrackingErrorCopyWith<$Res>  {
+  factory $TrackingErrorCopyWith(TrackingError value, $Res Function(TrackingError) _then) = _$TrackingErrorCopyWithImpl;
+@useResult
+$Res call({
+ TrackingErrorType type, bool isRetryable, String? message, String? code, String? stackTrace
+});
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $TrackingErrorCopyWith<TrackingError> get copyWith =>
-      throw _privateConstructorUsedError;
+
+
+
 }
-
 /// @nodoc
-abstract class $TrackingErrorCopyWith<$Res> {
-  factory $TrackingErrorCopyWith(
-          TrackingError value, $Res Function(TrackingError) then) =
-      _$TrackingErrorCopyWithImpl<$Res, TrackingError>;
-  @useResult
-  $Res call(
-      {TrackingErrorType type,
-      bool isRetryable,
-      String? message,
-      String? code,
-      String? stackTrace});
-}
-
-/// @nodoc
-class _$TrackingErrorCopyWithImpl<$Res, $Val extends TrackingError>
+class _$TrackingErrorCopyWithImpl<$Res>
     implements $TrackingErrorCopyWith<$Res> {
-  _$TrackingErrorCopyWithImpl(this._value, this._then);
+  _$TrackingErrorCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TrackingError _self;
+  final $Res Function(TrackingError) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? type = null,
-    Object? isRetryable = null,
-    Object? message = freezed,
-    Object? code = freezed,
-    Object? stackTrace = freezed,
-  }) {
-    return _then(_value.copyWith(
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as TrackingErrorType,
-      isRetryable: null == isRetryable
-          ? _value.isRetryable
-          : isRetryable // ignore: cast_nullable_to_non_nullable
-              as bool,
-      message: freezed == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as String?,
-      stackTrace: freezed == stackTrace
-          ? _value.stackTrace
-          : stackTrace // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
-  }
+/// Create a copy of TrackingError
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? isRetryable = null,Object? message = freezed,Object? code = freezed,Object? stackTrace = freezed,}) {
+  return _then(TrackingError(
+type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as TrackingErrorType,isRetryable: null == isRetryable ? _self.isRetryable : isRetryable // ignore: cast_nullable_to_non_nullable
+as bool,message: freezed == message ? _self.message : message // ignore: cast_nullable_to_non_nullable
+as String?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as String?,stackTrace: freezed == stackTrace ? _self.stackTrace : stackTrace // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$TrackingErrorImplCopyWith<$Res>
-    implements $TrackingErrorCopyWith<$Res> {
-  factory _$$TrackingErrorImplCopyWith(
-          _$TrackingErrorImpl value, $Res Function(_$TrackingErrorImpl) then) =
-      __$$TrackingErrorImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {TrackingErrorType type,
-      bool isRetryable,
-      String? message,
-      String? code,
-      String? stackTrace});
 }
 
-/// @nodoc
-class __$$TrackingErrorImplCopyWithImpl<$Res>
-    extends _$TrackingErrorCopyWithImpl<$Res, _$TrackingErrorImpl>
-    implements _$$TrackingErrorImplCopyWith<$Res> {
-  __$$TrackingErrorImplCopyWithImpl(
-      _$TrackingErrorImpl _value, $Res Function(_$TrackingErrorImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? type = null,
-    Object? isRetryable = null,
-    Object? message = freezed,
-    Object? code = freezed,
-    Object? stackTrace = freezed,
-  }) {
-    return _then(_$TrackingErrorImpl(
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as TrackingErrorType,
-      isRetryable: null == isRetryable
-          ? _value.isRetryable
-          : isRetryable // ignore: cast_nullable_to_non_nullable
-              as bool,
-      message: freezed == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as String?,
-      stackTrace: freezed == stackTrace
-          ? _value.stackTrace
-          : stackTrace // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [TrackingError].
+extension TrackingErrorPatterns on TrackingError {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TrackingError value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TrackingError() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TrackingError value)  $default,){
+final _that = this;
+switch (_that) {
+case _TrackingError():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TrackingError value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TrackingError() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( TrackingErrorType type,  bool isRetryable,  String? message,  String? code,  String? stackTrace)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TrackingError() when $default != null:
+return $default(_that.type,_that.isRetryable,_that.message,_that.code,_that.stackTrace);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( TrackingErrorType type,  bool isRetryable,  String? message,  String? code,  String? stackTrace)  $default,) {final _that = this;
+switch (_that) {
+case _TrackingError():
+return $default(_that.type,_that.isRetryable,_that.message,_that.code,_that.stackTrace);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( TrackingErrorType type,  bool isRetryable,  String? message,  String? code,  String? stackTrace)?  $default,) {final _that = this;
+switch (_that) {
+case _TrackingError() when $default != null:
+return $default(_that.type,_that.isRetryable,_that.message,_that.code,_that.stackTrace);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TrackingErrorImpl
-    with DiagnosticableTreeMixin
-    implements _TrackingError {
-  const _$TrackingErrorImpl(
-      {required this.type,
-      required this.isRetryable,
-      this.message,
-      this.code,
-      this.stackTrace});
 
-  factory _$TrackingErrorImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TrackingErrorImplFromJson(json);
+class _TrackingError with DiagnosticableTreeMixin implements TrackingError {
+  const _TrackingError({required this.type, required this.isRetryable, this.message, this.code, this.stackTrace});
+  factory _TrackingError.fromJson(Map<String, dynamic> json) => _$TrackingErrorFromJson(json);
 
-  @override
-  final TrackingErrorType type;
-  @override
-  final bool isRetryable;
-  @override
-  final String? message;
-  @override
-  final String? code;
-  @override
-  final String? stackTrace;
+@override final  TrackingErrorType type;
+@override final  bool isRetryable;
+@override final  String? message;
+@override final  String? code;
+@override final  String? stackTrace;
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
-    return 'TrackingError(type: $type, isRetryable: $isRetryable, message: $message, code: $code, stackTrace: $stackTrace)';
-  }
+/// Create a copy of TrackingError
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TrackingErrorCopyWith<_TrackingError> get copyWith => __$TrackingErrorCopyWithImpl<_TrackingError>(this, _$identity);
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+@override
+Map<String, dynamic> toJson() {
+  return _$TrackingErrorToJson(this, );
+}
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'TrackingError'))
-      ..add(DiagnosticsProperty('type', type))
-      ..add(DiagnosticsProperty('isRetryable', isRetryable))
-      ..add(DiagnosticsProperty('message', message))
-      ..add(DiagnosticsProperty('code', code))
-      ..add(DiagnosticsProperty('stackTrace', stackTrace));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TrackingErrorImpl &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.isRetryable, isRetryable) ||
-                other.isRetryable == isRetryable) &&
-            (identical(other.message, message) || other.message == message) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.stackTrace, stackTrace) ||
-                other.stackTrace == stackTrace));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode =>
-      Object.hash(runtimeType, type, isRetryable, message, code, stackTrace);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TrackingErrorImplCopyWith<_$TrackingErrorImpl> get copyWith =>
-      __$$TrackingErrorImplCopyWithImpl<_$TrackingErrorImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TrackingErrorImplToJson(
-      this,
-    );
-  }
+    ..add(DiagnosticsProperty('type', 'TrackingError'))
+    ..add(DiagnosticsProperty('type', type))..add(DiagnosticsProperty('isRetryable', isRetryable))..add(DiagnosticsProperty('message', message))..add(DiagnosticsProperty('code', code))..add(DiagnosticsProperty('stackTrace', stackTrace));
 }
 
-abstract class _TrackingError implements TrackingError {
-  const factory _TrackingError(
-      {required final TrackingErrorType type,
-      required final bool isRetryable,
-      final String? message,
-      final String? code,
-      final String? stackTrace}) = _$TrackingErrorImpl;
-
-  factory _TrackingError.fromJson(Map<String, dynamic> json) =
-      _$TrackingErrorImpl.fromJson;
-
-  @override
-  TrackingErrorType get type;
-  @override
-  bool get isRetryable;
-  @override
-  String? get message;
-  @override
-  String? get code;
-  @override
-  String? get stackTrace;
-  @override
-  @JsonKey(ignore: true)
-  _$$TrackingErrorImplCopyWith<_$TrackingErrorImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _TrackingError&&(identical(other.type, type) || other.type == type)&&(identical(other.isRetryable, isRetryable) || other.isRetryable == isRetryable)&&(identical(other.message, message) || other.message == message)&&(identical(other.code, code) || other.code == code)&&(identical(other.stackTrace, stackTrace) || other.stackTrace == stackTrace));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode {
+    return Object.hash(runtimeType,type,isRetryable,message,code,stackTrace);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'TrackingError(type: $type, isRetryable: $isRetryable, message: $message, code: $code, stackTrace: $stackTrace)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TrackingErrorCopyWith<$Res> implements $TrackingErrorCopyWith<$Res> {
+  factory _$TrackingErrorCopyWith(_TrackingError value, $Res Function(_TrackingError) _then) = __$TrackingErrorCopyWithImpl;
+@override @useResult
+$Res call({
+ TrackingErrorType type, bool isRetryable, String? message, String? code, String? stackTrace
+});
+
+
+
+
+}
+/// @nodoc
+class __$TrackingErrorCopyWithImpl<$Res>
+    implements _$TrackingErrorCopyWith<$Res> {
+  __$TrackingErrorCopyWithImpl(this._self, this._then);
+
+  final _TrackingError _self;
+  final $Res Function(_TrackingError) _then;
+
+/// Create a copy of TrackingError
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? type = null,Object? isRetryable = null,Object? message = freezed,Object? code = freezed,Object? stackTrace = freezed,}) {
+  return _then(_TrackingError(
+type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as TrackingErrorType,isRetryable: null == isRetryable ? _self.isRetryable : isRetryable // ignore: cast_nullable_to_non_nullable
+as bool,message: freezed == message ? _self.message : message // ignore: cast_nullable_to_non_nullable
+as String?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as String?,stackTrace: freezed == stackTrace ? _self.stackTrace : stackTrace // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+
+}
+
+// dart format on

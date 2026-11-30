@@ -26,7 +26,7 @@ import 'package:libretrack/ui/components/status_icons.dart';
 part 'shipment_metadata.freezed.dart';
 
 @freezed
-class ShipmentStatusMetadata with _$ShipmentStatusMetadata {
+abstract class ShipmentStatusMetadata with _$ShipmentStatusMetadata {
   const factory ShipmentStatusMetadata({
     required ShipmentStatusType type,
     required RRectIconData iconData,

@@ -24,7 +24,7 @@ import 'package:libretrack/locale.dart';
 part 'tracking_error_metadata.freezed.dart';
 
 @freezed
-class TrackingErrorMetadata with _$TrackingErrorMetadata {
+abstract class TrackingErrorMetadata with _$TrackingErrorMetadata {
   static const defaultIcon = '⛔';
 
   const factory TrackingErrorMetadata({

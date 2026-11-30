@@ -30,7 +30,7 @@ class PostNordLocale {
 }
 
 @freezed
-class PostNordAuthData with _$PostNordAuthData {
+abstract class PostNordAuthData with _$PostNordAuthData {
   const factory PostNordAuthData({required String apiKey}) = _PostNordAuthData;
 
   const PostNordAuthData._();

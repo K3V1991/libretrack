@@ -25,6 +25,7 @@ import 'package:libretrack/ui/model/utils.dart';
 import 'package:libretrack/ui/parcel_details/model/details_actions_state.dart';
 
 import 'parcel_info.dart';
+import 'package:libretrack/core/tracking_limiter.dart';
 
 class DetailsActionsCubit extends Cubit<DetailsActionsState> {
   final TrackNumberRepository _trackRepo;

@@ -64,7 +64,7 @@ abstract class NotificationManager {
 }
 
 @freezed
-class NotificationAction with _$NotificationAction {
+abstract class NotificationAction with _$NotificationAction {
   const factory NotificationAction.openParcelDetails({
     required String trackNumber,
   }) = NotificationActionOpenParcelDetails;

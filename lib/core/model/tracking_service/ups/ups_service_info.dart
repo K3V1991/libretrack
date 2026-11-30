@@ -27,7 +27,7 @@ const String _passwordField = 'Password';
 const String _accessLicenseNumberField = 'AccessLicenseNumber';
 
 @freezed
-class UPSAuthData with _$UPSAuthData {
+abstract class UPSAuthData with _$UPSAuthData {
   const factory UPSAuthData({
     required String username,
     required String password,

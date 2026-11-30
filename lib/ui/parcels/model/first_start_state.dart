@@ -23,7 +23,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'first_start_state.freezed.dart';
 
 @freezed
-class FirstStartState with _$FirstStartState {
+abstract class FirstStartState with _$FirstStartState {
   const factory FirstStartState.initial() = FirstStartStateInitial;
   const factory FirstStartState.showAddAccountTip() =
       FirstStartStateShowAddAccountTip;

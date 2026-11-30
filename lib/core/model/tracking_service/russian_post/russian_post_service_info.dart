@@ -26,7 +26,7 @@ const String _loginField = 'login';
 const String _passwordField = 'password';
 
 @freezed
-class RussianPostAuthData with _$RussianPostAuthData {
+abstract class RussianPostAuthData with _$RussianPostAuthData {
   const factory RussianPostAuthData({
     required String login,
     required String password,

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'fetcher.dart';
@@ -9,758 +9,678 @@ part of 'fetcher.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$FetchResult {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(ServiceResponse response) $default, {
-    required TResult Function(ServiceRequest request, FetchError error) error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(ServiceResponse response)? $default, {
-    TResult? Function(ServiceRequest request, FetchError error)? error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(ServiceResponse response)? $default, {
-    TResult Function(ServiceRequest request, FetchError error)? error,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(FetchResultResponse value) $default, {
-    required TResult Function(FetchResultError value) error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(FetchResultResponse value)? $default, {
-    TResult? Function(FetchResultError value)? error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(FetchResultResponse value)? $default, {
-    TResult Function(FetchResultError value)? error,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+mixin _$FetchResult implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'FetchResult'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FetchResult);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'FetchResult()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $FetchResultCopyWith<$Res> {
-  factory $FetchResultCopyWith(
-          FetchResult value, $Res Function(FetchResult) then) =
-      _$FetchResultCopyWithImpl<$Res, FetchResult>;
+class $FetchResultCopyWith<$Res>  {
+$FetchResultCopyWith(FetchResult _, $Res Function(FetchResult) __);
+}
+
+
+/// Adds pattern-matching-related methods to [FetchResult].
+extension FetchResultPatterns on FetchResult {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( FetchResultResponse value)?  $default,{TResult Function( FetchResultError value)?  error,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case FetchResultResponse() when $default != null:
+return $default(_that);case FetchResultError() when error != null:
+return error(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( FetchResultResponse value)  $default,{required TResult Function( FetchResultError value)  error,}){
+final _that = this;
+switch (_that) {
+case FetchResultResponse():
+return $default(_that);case FetchResultError():
+return error(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( FetchResultResponse value)?  $default,{TResult? Function( FetchResultError value)?  error,}){
+final _that = this;
+switch (_that) {
+case FetchResultResponse() when $default != null:
+return $default(_that);case FetchResultError() when error != null:
+return error(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( ServiceResponse response)?  $default,{TResult Function( ServiceRequest request,  FetchError error)?  error,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case FetchResultResponse() when $default != null:
+return $default(_that.response);case FetchResultError() when error != null:
+return error(_that.request,_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( ServiceResponse response)  $default,{required TResult Function( ServiceRequest request,  FetchError error)  error,}) {final _that = this;
+switch (_that) {
+case FetchResultResponse():
+return $default(_that.response);case FetchResultError():
+return error(_that.request,_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( ServiceResponse response)?  $default,{TResult? Function( ServiceRequest request,  FetchError error)?  error,}) {final _that = this;
+switch (_that) {
+case FetchResultResponse() when $default != null:
+return $default(_that.response);case FetchResultError() when error != null:
+return error(_that.request,_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$FetchResultCopyWithImpl<$Res, $Val extends FetchResult>
-    implements $FetchResultCopyWith<$Res> {
-  _$FetchResultCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class FetchResultResponse with DiagnosticableTreeMixin implements FetchResult {
+  const FetchResultResponse(this.response);
+  
+
+ final  ServiceResponse response;
+
+/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FetchResultResponseCopyWith<FetchResultResponse> get copyWith => _$FetchResultResponseCopyWithImpl<FetchResultResponse>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'FetchResult'))
+    ..add(DiagnosticsProperty('response', response));
 }
 
-/// @nodoc
-abstract class _$$FetchResultResponseImplCopyWith<$Res> {
-  factory _$$FetchResultResponseImplCopyWith(_$FetchResultResponseImpl value,
-          $Res Function(_$FetchResultResponseImpl) then) =
-      __$$FetchResultResponseImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({ServiceResponse response});
-
-  $ServiceResponseCopyWith<$Res> get response;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FetchResultResponse&&(identical(other.response, response) || other.response == response));
 }
 
-/// @nodoc
-class __$$FetchResultResponseImplCopyWithImpl<$Res>
-    extends _$FetchResultCopyWithImpl<$Res, _$FetchResultResponseImpl>
-    implements _$$FetchResultResponseImplCopyWith<$Res> {
-  __$$FetchResultResponseImplCopyWithImpl(_$FetchResultResponseImpl _value,
-      $Res Function(_$FetchResultResponseImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? response = null,
-  }) {
-    return _then(_$FetchResultResponseImpl(
-      null == response
-          ? _value.response
-          : response // ignore: cast_nullable_to_non_nullable
-              as ServiceResponse,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $ServiceResponseCopyWith<$Res> get response {
-    return $ServiceResponseCopyWith<$Res>(_value.response, (value) {
-      return _then(_value.copyWith(response: value));
-    });
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,response);
 }
 
-/// @nodoc
-
-class _$FetchResultResponseImpl
-    with DiagnosticableTreeMixin
-    implements FetchResultResponse {
-  const _$FetchResultResponseImpl(this.response);
-
-  @override
-  final ServiceResponse response;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FetchResult(response: $response)';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+/// @nodoc
+abstract mixin class $FetchResultResponseCopyWith<$Res> implements $FetchResultCopyWith<$Res> {
+  factory $FetchResultResponseCopyWith(FetchResultResponse value, $Res Function(FetchResultResponse) _then) = _$FetchResultResponseCopyWithImpl;
+@useResult
+$Res call({
+ ServiceResponse response
+});
+
+
+$ServiceResponseCopyWith<$Res> get response;
+
+}
+/// @nodoc
+class _$FetchResultResponseCopyWithImpl<$Res>
+    implements $FetchResultResponseCopyWith<$Res> {
+  _$FetchResultResponseCopyWithImpl(this._self, this._then);
+
+  final FetchResultResponse _self;
+  final $Res Function(FetchResultResponse) _then;
+
+/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? response = null,}) {
+  return _then(FetchResultResponse(
+null == response ? _self.response : response // ignore: cast_nullable_to_non_nullable
+as ServiceResponse,
+  ));
+}
+
+/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ServiceResponseCopyWith<$Res> get response {
+  
+  return $ServiceResponseCopyWith<$Res>(_self.response, (value) {
+    return _then(_self.copyWith(response: value));
+  });
+}
+}
+
+/// @nodoc
+
+
+class FetchResultError with DiagnosticableTreeMixin implements FetchResult {
+  const FetchResultError({required this.request, required this.error});
+  
+
+ final  ServiceRequest request;
+ final  FetchError error;
+
+/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FetchResultErrorCopyWith<FetchResultError> get copyWith => _$FetchResultErrorCopyWithImpl<FetchResultError>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'FetchResult'))
-      ..add(DiagnosticsProperty('response', response));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FetchResultResponseImpl &&
-            (identical(other.response, response) ||
-                other.response == response));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, response);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FetchResultResponseImplCopyWith<_$FetchResultResponseImpl> get copyWith =>
-      __$$FetchResultResponseImplCopyWithImpl<_$FetchResultResponseImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(ServiceResponse response) $default, {
-    required TResult Function(ServiceRequest request, FetchError error) error,
-  }) {
-    return $default(response);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(ServiceResponse response)? $default, {
-    TResult? Function(ServiceRequest request, FetchError error)? error,
-  }) {
-    return $default?.call(response);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(ServiceResponse response)? $default, {
-    TResult Function(ServiceRequest request, FetchError error)? error,
-    required TResult orElse(),
-  }) {
-    if ($default != null) {
-      return $default(response);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(FetchResultResponse value) $default, {
-    required TResult Function(FetchResultError value) error,
-  }) {
-    return $default(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(FetchResultResponse value)? $default, {
-    TResult? Function(FetchResultError value)? error,
-  }) {
-    return $default?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(FetchResultResponse value)? $default, {
-    TResult Function(FetchResultError value)? error,
-    required TResult orElse(),
-  }) {
-    if ($default != null) {
-      return $default(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'FetchResult.error'))
+    ..add(DiagnosticsProperty('request', request))..add(DiagnosticsProperty('error', error));
 }
 
-abstract class FetchResultResponse implements FetchResult {
-  const factory FetchResultResponse(final ServiceResponse response) =
-      _$FetchResultResponseImpl;
-
-  ServiceResponse get response;
-  @JsonKey(ignore: true)
-  _$$FetchResultResponseImplCopyWith<_$FetchResultResponseImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FetchResultError&&(identical(other.request, request) || other.request == request)&&(identical(other.error, error) || other.error == error));
 }
 
-/// @nodoc
-abstract class _$$FetchResultErrorImplCopyWith<$Res> {
-  factory _$$FetchResultErrorImplCopyWith(_$FetchResultErrorImpl value,
-          $Res Function(_$FetchResultErrorImpl) then) =
-      __$$FetchResultErrorImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({ServiceRequest request, FetchError error});
 
-  $ServiceRequestCopyWith<$Res> get request;
-  $FetchErrorCopyWith<$Res> get error;
+@override
+int get hashCode {
+    return Object.hash(runtimeType,request,error);
 }
 
-/// @nodoc
-class __$$FetchResultErrorImplCopyWithImpl<$Res>
-    extends _$FetchResultCopyWithImpl<$Res, _$FetchResultErrorImpl>
-    implements _$$FetchResultErrorImplCopyWith<$Res> {
-  __$$FetchResultErrorImplCopyWithImpl(_$FetchResultErrorImpl _value,
-      $Res Function(_$FetchResultErrorImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? request = null,
-    Object? error = null,
-  }) {
-    return _then(_$FetchResultErrorImpl(
-      request: null == request
-          ? _value.request
-          : request // ignore: cast_nullable_to_non_nullable
-              as ServiceRequest,
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as FetchError,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $ServiceRequestCopyWith<$Res> get request {
-    return $ServiceRequestCopyWith<$Res>(_value.request, (value) {
-      return _then(_value.copyWith(request: value));
-    });
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $FetchErrorCopyWith<$Res> get error {
-    return $FetchErrorCopyWith<$Res>(_value.error, (value) {
-      return _then(_value.copyWith(error: value));
-    });
-  }
-}
-
-/// @nodoc
-
-class _$FetchResultErrorImpl
-    with DiagnosticableTreeMixin
-    implements FetchResultError {
-  const _$FetchResultErrorImpl({required this.request, required this.error});
-
-  @override
-  final ServiceRequest request;
-  @override
-  final FetchError error;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FetchResult.error(request: $request, error: $error)';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+/// @nodoc
+abstract mixin class $FetchResultErrorCopyWith<$Res> implements $FetchResultCopyWith<$Res> {
+  factory $FetchResultErrorCopyWith(FetchResultError value, $Res Function(FetchResultError) _then) = _$FetchResultErrorCopyWithImpl;
+@useResult
+$Res call({
+ ServiceRequest request, FetchError error
+});
+
+
+$ServiceRequestCopyWith<$Res> get request;$FetchErrorCopyWith<$Res> get error;
+
+}
+/// @nodoc
+class _$FetchResultErrorCopyWithImpl<$Res>
+    implements $FetchResultErrorCopyWith<$Res> {
+  _$FetchResultErrorCopyWithImpl(this._self, this._then);
+
+  final FetchResultError _self;
+  final $Res Function(FetchResultError) _then;
+
+/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? request = null,Object? error = null,}) {
+  return _then(FetchResultError(
+request: null == request ? _self.request : request // ignore: cast_nullable_to_non_nullable
+as ServiceRequest,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as FetchError,
+  ));
+}
+
+/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ServiceRequestCopyWith<$Res> get request {
+  
+  return $ServiceRequestCopyWith<$Res>(_self.request, (value) {
+    return _then(_self.copyWith(request: value));
+  });
+}/// Create a copy of FetchResult
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FetchErrorCopyWith<$Res> get error {
+  
+  return $FetchErrorCopyWith<$Res>(_self.error, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
+}
+
+/// @nodoc
+mixin _$FetchError implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'FetchResult.error'))
-      ..add(DiagnosticsProperty('request', request))
-      ..add(DiagnosticsProperty('error', error));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FetchResultErrorImpl &&
-            (identical(other.request, request) || other.request == request) &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, request, error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FetchResultErrorImplCopyWith<_$FetchResultErrorImpl> get copyWith =>
-      __$$FetchResultErrorImplCopyWithImpl<_$FetchResultErrorImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(ServiceResponse response) $default, {
-    required TResult Function(ServiceRequest request, FetchError error) error,
-  }) {
-    return error(request, this.error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(ServiceResponse response)? $default, {
-    TResult? Function(ServiceRequest request, FetchError error)? error,
-  }) {
-    return error?.call(request, this.error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(ServiceResponse response)? $default, {
-    TResult Function(ServiceRequest request, FetchError error)? error,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error(request, this.error);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(FetchResultResponse value) $default, {
-    required TResult Function(FetchResultError value) error,
-  }) {
-    return error(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(FetchResultResponse value)? $default, {
-    TResult? Function(FetchResultError value)? error,
-  }) {
-    return error?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(FetchResultResponse value)? $default, {
-    TResult Function(FetchResultError value)? error,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'FetchError'))
+    ;
 }
 
-abstract class FetchResultError implements FetchResult {
-  const factory FetchResultError(
-      {required final ServiceRequest request,
-      required final FetchError error}) = _$FetchResultErrorImpl;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FetchError);
+}
 
-  ServiceRequest get request;
-  FetchError get error;
-  @JsonKey(ignore: true)
-  _$$FetchResultErrorImplCopyWith<_$FetchResultErrorImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'FetchError()';
+}
+
+
 }
 
 /// @nodoc
-mixin _$FetchError {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(String message) $default, {
-    required TResult Function(Exception e, StackTrace? stackTrace) exception,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(String message)? $default, {
-    TResult? Function(Exception e, StackTrace? stackTrace)? exception,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(String message)? $default, {
-    TResult Function(Exception e, StackTrace? stackTrace)? exception,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(FetchErrorBase value) $default, {
-    required TResult Function(FetchErrorException value) exception,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(FetchErrorBase value)? $default, {
-    TResult? Function(FetchErrorException value)? exception,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(FetchErrorBase value)? $default, {
-    TResult Function(FetchErrorException value)? exception,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+class $FetchErrorCopyWith<$Res>  {
+$FetchErrorCopyWith(FetchError _, $Res Function(FetchError) __);
 }
 
-/// @nodoc
-abstract class $FetchErrorCopyWith<$Res> {
-  factory $FetchErrorCopyWith(
-          FetchError value, $Res Function(FetchError) then) =
-      _$FetchErrorCopyWithImpl<$Res, FetchError>;
+
+/// Adds pattern-matching-related methods to [FetchError].
+extension FetchErrorPatterns on FetchError {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( FetchErrorBase value)?  $default,{TResult Function( FetchErrorException value)?  exception,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case FetchErrorBase() when $default != null:
+return $default(_that);case FetchErrorException() when exception != null:
+return exception(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( FetchErrorBase value)  $default,{required TResult Function( FetchErrorException value)  exception,}){
+final _that = this;
+switch (_that) {
+case FetchErrorBase():
+return $default(_that);case FetchErrorException():
+return exception(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( FetchErrorBase value)?  $default,{TResult? Function( FetchErrorException value)?  exception,}){
+final _that = this;
+switch (_that) {
+case FetchErrorBase() when $default != null:
+return $default(_that);case FetchErrorException() when exception != null:
+return exception(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String message)?  $default,{TResult Function( Exception e,  StackTrace? stackTrace)?  exception,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case FetchErrorBase() when $default != null:
+return $default(_that.message);case FetchErrorException() when exception != null:
+return exception(_that.e,_that.stackTrace);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String message)  $default,{required TResult Function( Exception e,  StackTrace? stackTrace)  exception,}) {final _that = this;
+switch (_that) {
+case FetchErrorBase():
+return $default(_that.message);case FetchErrorException():
+return exception(_that.e,_that.stackTrace);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String message)?  $default,{TResult? Function( Exception e,  StackTrace? stackTrace)?  exception,}) {final _that = this;
+switch (_that) {
+case FetchErrorBase() when $default != null:
+return $default(_that.message);case FetchErrorException() when exception != null:
+return exception(_that.e,_that.stackTrace);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class _$FetchErrorCopyWithImpl<$Res, $Val extends FetchError>
-    implements $FetchErrorCopyWith<$Res> {
-  _$FetchErrorCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-}
-
-/// @nodoc
-abstract class _$$FetchErrorBaseImplCopyWith<$Res> {
-  factory _$$FetchErrorBaseImplCopyWith(_$FetchErrorBaseImpl value,
-          $Res Function(_$FetchErrorBaseImpl) then) =
-      __$$FetchErrorBaseImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({String message});
-}
-
-/// @nodoc
-class __$$FetchErrorBaseImplCopyWithImpl<$Res>
-    extends _$FetchErrorCopyWithImpl<$Res, _$FetchErrorBaseImpl>
-    implements _$$FetchErrorBaseImplCopyWith<$Res> {
-  __$$FetchErrorBaseImplCopyWithImpl(
-      _$FetchErrorBaseImpl _value, $Res Function(_$FetchErrorBaseImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? message = null,
-  }) {
-    return _then(_$FetchErrorBaseImpl(
-      null == message
-          ? _value.message
-          : message // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
 }
 
 /// @nodoc
 
-class _$FetchErrorBaseImpl
-    with DiagnosticableTreeMixin
-    implements FetchErrorBase {
-  const _$FetchErrorBaseImpl(this.message);
 
-  @override
-  final String message;
+class FetchErrorBase with DiagnosticableTreeMixin implements FetchError {
+  const FetchErrorBase(this.message);
+  
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+ final  String message;
+
+/// Create a copy of FetchError
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FetchErrorBaseCopyWith<FetchErrorBase> get copyWith => _$FetchErrorBaseCopyWithImpl<FetchErrorBase>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'FetchError'))
+    ..add(DiagnosticsProperty('message', message));
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FetchErrorBase&&(identical(other.message, message) || other.message == message));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FetchError(message: $message)';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+/// @nodoc
+abstract mixin class $FetchErrorBaseCopyWith<$Res> implements $FetchErrorCopyWith<$Res> {
+  factory $FetchErrorBaseCopyWith(FetchErrorBase value, $Res Function(FetchErrorBase) _then) = _$FetchErrorBaseCopyWithImpl;
+@useResult
+$Res call({
+ String message
+});
+
+
+
+
+}
+/// @nodoc
+class _$FetchErrorBaseCopyWithImpl<$Res>
+    implements $FetchErrorBaseCopyWith<$Res> {
+  _$FetchErrorBaseCopyWithImpl(this._self, this._then);
+
+  final FetchErrorBase _self;
+  final $Res Function(FetchErrorBase) _then;
+
+/// Create a copy of FetchError
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? message = null,}) {
+  return _then(FetchErrorBase(
+null == message ? _self.message : message // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class FetchErrorException with DiagnosticableTreeMixin implements FetchError {
+  const FetchErrorException(this.e, {this.stackTrace});
+  
+
+ final  Exception e;
+ final  StackTrace? stackTrace;
+
+/// Create a copy of FetchError
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FetchErrorExceptionCopyWith<FetchErrorException> get copyWith => _$FetchErrorExceptionCopyWithImpl<FetchErrorException>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'FetchError'))
-      ..add(DiagnosticsProperty('message', message));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FetchErrorBaseImpl &&
-            (identical(other.message, message) || other.message == message));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, message);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FetchErrorBaseImplCopyWith<_$FetchErrorBaseImpl> get copyWith =>
-      __$$FetchErrorBaseImplCopyWithImpl<_$FetchErrorBaseImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(String message) $default, {
-    required TResult Function(Exception e, StackTrace? stackTrace) exception,
-  }) {
-    return $default(message);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(String message)? $default, {
-    TResult? Function(Exception e, StackTrace? stackTrace)? exception,
-  }) {
-    return $default?.call(message);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(String message)? $default, {
-    TResult Function(Exception e, StackTrace? stackTrace)? exception,
-    required TResult orElse(),
-  }) {
-    if ($default != null) {
-      return $default(message);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(FetchErrorBase value) $default, {
-    required TResult Function(FetchErrorException value) exception,
-  }) {
-    return $default(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(FetchErrorBase value)? $default, {
-    TResult? Function(FetchErrorException value)? exception,
-  }) {
-    return $default?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(FetchErrorBase value)? $default, {
-    TResult Function(FetchErrorException value)? exception,
-    required TResult orElse(),
-  }) {
-    if ($default != null) {
-      return $default(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'FetchError.exception'))
+    ..add(DiagnosticsProperty('e', e))..add(DiagnosticsProperty('stackTrace', stackTrace));
 }
 
-abstract class FetchErrorBase implements FetchError {
-  const factory FetchErrorBase(final String message) = _$FetchErrorBaseImpl;
-
-  String get message;
-  @JsonKey(ignore: true)
-  _$$FetchErrorBaseImplCopyWith<_$FetchErrorBaseImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FetchErrorException&&(identical(other.e, e) || other.e == e)&&(identical(other.stackTrace, stackTrace) || other.stackTrace == stackTrace));
 }
 
-/// @nodoc
-abstract class _$$FetchErrorExceptionImplCopyWith<$Res> {
-  factory _$$FetchErrorExceptionImplCopyWith(_$FetchErrorExceptionImpl value,
-          $Res Function(_$FetchErrorExceptionImpl) then) =
-      __$$FetchErrorExceptionImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({Exception e, StackTrace? stackTrace});
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,e,stackTrace);
 }
 
-/// @nodoc
-class __$$FetchErrorExceptionImplCopyWithImpl<$Res>
-    extends _$FetchErrorCopyWithImpl<$Res, _$FetchErrorExceptionImpl>
-    implements _$$FetchErrorExceptionImplCopyWith<$Res> {
-  __$$FetchErrorExceptionImplCopyWithImpl(_$FetchErrorExceptionImpl _value,
-      $Res Function(_$FetchErrorExceptionImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? e = null,
-    Object? stackTrace = freezed,
-  }) {
-    return _then(_$FetchErrorExceptionImpl(
-      null == e
-          ? _value.e
-          : e // ignore: cast_nullable_to_non_nullable
-              as Exception,
-      stackTrace: freezed == stackTrace
-          ? _value.stackTrace
-          : stackTrace // ignore: cast_nullable_to_non_nullable
-              as StackTrace?,
-    ));
-  }
-}
-
-/// @nodoc
-
-class _$FetchErrorExceptionImpl
-    with DiagnosticableTreeMixin
-    implements FetchErrorException {
-  const _$FetchErrorExceptionImpl(this.e, {this.stackTrace});
-
-  @override
-  final Exception e;
-  @override
-  final StackTrace? stackTrace;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FetchError.exception(e: $e, stackTrace: $stackTrace)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties
-      ..add(DiagnosticsProperty('type', 'FetchError.exception'))
-      ..add(DiagnosticsProperty('e', e))
-      ..add(DiagnosticsProperty('stackTrace', stackTrace));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FetchErrorExceptionImpl &&
-            (identical(other.e, e) || other.e == e) &&
-            (identical(other.stackTrace, stackTrace) ||
-                other.stackTrace == stackTrace));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, e, stackTrace);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FetchErrorExceptionImplCopyWith<_$FetchErrorExceptionImpl> get copyWith =>
-      __$$FetchErrorExceptionImplCopyWithImpl<_$FetchErrorExceptionImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>(
-    TResult Function(String message) $default, {
-    required TResult Function(Exception e, StackTrace? stackTrace) exception,
-  }) {
-    return exception(e, stackTrace);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>(
-    TResult? Function(String message)? $default, {
-    TResult? Function(Exception e, StackTrace? stackTrace)? exception,
-  }) {
-    return exception?.call(e, stackTrace);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>(
-    TResult Function(String message)? $default, {
-    TResult Function(Exception e, StackTrace? stackTrace)? exception,
-    required TResult orElse(),
-  }) {
-    if (exception != null) {
-      return exception(e, stackTrace);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>(
-    TResult Function(FetchErrorBase value) $default, {
-    required TResult Function(FetchErrorException value) exception,
-  }) {
-    return exception(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>(
-    TResult? Function(FetchErrorBase value)? $default, {
-    TResult? Function(FetchErrorException value)? exception,
-  }) {
-    return exception?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>(
-    TResult Function(FetchErrorBase value)? $default, {
-    TResult Function(FetchErrorException value)? exception,
-    required TResult orElse(),
-  }) {
-    if (exception != null) {
-      return exception(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class FetchErrorException implements FetchError {
-  const factory FetchErrorException(final Exception e,
-      {final StackTrace? stackTrace}) = _$FetchErrorExceptionImpl;
 
-  Exception get e;
-  StackTrace? get stackTrace;
-  @JsonKey(ignore: true)
-  _$$FetchErrorExceptionImplCopyWith<_$FetchErrorExceptionImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $FetchErrorExceptionCopyWith<$Res> implements $FetchErrorCopyWith<$Res> {
+  factory $FetchErrorExceptionCopyWith(FetchErrorException value, $Res Function(FetchErrorException) _then) = _$FetchErrorExceptionCopyWithImpl;
+@useResult
+$Res call({
+ Exception e, StackTrace? stackTrace
+});
+
+
+
+
+}
+/// @nodoc
+class _$FetchErrorExceptionCopyWithImpl<$Res>
+    implements $FetchErrorExceptionCopyWith<$Res> {
+  _$FetchErrorExceptionCopyWithImpl(this._self, this._then);
+
+  final FetchErrorException _self;
+  final $Res Function(FetchErrorException) _then;
+
+/// Create a copy of FetchError
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? e = null,Object? stackTrace = freezed,}) {
+  return _then(FetchErrorException(
+null == e ? _self.e : e // ignore: cast_nullable_to_non_nullable
+as Exception,stackTrace: freezed == stackTrace ? _self.stackTrace : stackTrace // ignore: cast_nullable_to_non_nullable
+as StackTrace?,
+  ));
+}
+
+
+}
+
+// dart format on

@@ -67,7 +67,7 @@ class RRectIcon extends StatelessWidget {
 }
 
 @freezed
-class RRectIconData with _$RRectIconData {
+abstract class RRectIconData with _$RRectIconData {
   const factory RRectIconData({
     required IconData iconData,
     required Color iconColor,

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'usps_service_info.dart';
@@ -9,155 +9,287 @@ part of 'usps_service_info.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$USPSAuthData {
-  String get username => throw _privateConstructorUsedError;
-  String get companyName => throw _privateConstructorUsedError;
+mixin _$USPSAuthData implements DiagnosticableTreeMixin {
 
-  @JsonKey(ignore: true)
-  $USPSAuthDataCopyWith<USPSAuthData> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get username; String get companyName;
+/// Create a copy of USPSAuthData
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$USPSAuthDataCopyWith<USPSAuthData> get copyWith => _$USPSAuthDataCopyWithImpl<USPSAuthData>(this as USPSAuthData, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as USPSAuthData;
+  properties
+    ..add(DiagnosticsProperty('type', 'USPSAuthData'))
+    ..add(DiagnosticsProperty('username', _this.username))..add(DiagnosticsProperty('companyName', _this.companyName));
+}
+
+@override
+bool operator ==(Object other) {
+  final _this = this as USPSAuthData;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is USPSAuthData&&(identical(other.username, _this.username) || other.username == _this.username)&&(identical(other.companyName, _this.companyName) || other.companyName == _this.companyName));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as USPSAuthData;
+  return Object.hash(runtimeType,_this.username,_this.companyName);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+  final _this = this as USPSAuthData;
+  return 'USPSAuthData(username: ${_this.username}, companyName: ${_this.companyName})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $USPSAuthDataCopyWith<$Res> {
-  factory $USPSAuthDataCopyWith(
-          USPSAuthData value, $Res Function(USPSAuthData) then) =
-      _$USPSAuthDataCopyWithImpl<$Res, USPSAuthData>;
-  @useResult
-  $Res call({String username, String companyName});
-}
+abstract mixin class $USPSAuthDataCopyWith<$Res>  {
+  factory $USPSAuthDataCopyWith(USPSAuthData value, $Res Function(USPSAuthData) _then) = _$USPSAuthDataCopyWithImpl;
+@useResult
+$Res call({
+ String username, String companyName
+});
 
+
+
+
+}
 /// @nodoc
-class _$USPSAuthDataCopyWithImpl<$Res, $Val extends USPSAuthData>
+class _$USPSAuthDataCopyWithImpl<$Res>
     implements $USPSAuthDataCopyWith<$Res> {
-  _$USPSAuthDataCopyWithImpl(this._value, this._then);
+  _$USPSAuthDataCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final USPSAuthData _self;
+  final $Res Function(USPSAuthData) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? username = null,
-    Object? companyName = null,
-  }) {
-    return _then(_value.copyWith(
-      username: null == username
-          ? _value.username
-          : username // ignore: cast_nullable_to_non_nullable
-              as String,
-      companyName: null == companyName
-          ? _value.companyName
-          : companyName // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of USPSAuthData
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? username = null,Object? companyName = null,}) {
+  return _then(USPSAuthData(
+username: null == username ? _self.username : username // ignore: cast_nullable_to_non_nullable
+as String,companyName: null == companyName ? _self.companyName : companyName // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [USPSAuthData].
+extension USPSAuthDataPatterns on USPSAuthData {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _USPSAuthData value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _USPSAuthData() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _USPSAuthData value)  $default,){
+final _that = this;
+switch (_that) {
+case _USPSAuthData():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _USPSAuthData value)?  $default,){
+final _that = this;
+switch (_that) {
+case _USPSAuthData() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String username,  String companyName)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _USPSAuthData() when $default != null:
+return $default(_that.username,_that.companyName);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String username,  String companyName)  $default,) {final _that = this;
+switch (_that) {
+case _USPSAuthData():
+return $default(_that.username,_that.companyName);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String username,  String companyName)?  $default,) {final _that = this;
+switch (_that) {
+case _USPSAuthData() when $default != null:
+return $default(_that.username,_that.companyName);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$USPSAuthDataImplCopyWith<$Res>
-    implements $USPSAuthDataCopyWith<$Res> {
-  factory _$$USPSAuthDataImplCopyWith(
-          _$USPSAuthDataImpl value, $Res Function(_$USPSAuthDataImpl) then) =
-      __$$USPSAuthDataImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String username, String companyName});
-}
 
-/// @nodoc
-class __$$USPSAuthDataImplCopyWithImpl<$Res>
-    extends _$USPSAuthDataCopyWithImpl<$Res, _$USPSAuthDataImpl>
-    implements _$$USPSAuthDataImplCopyWith<$Res> {
-  __$$USPSAuthDataImplCopyWithImpl(
-      _$USPSAuthDataImpl _value, $Res Function(_$USPSAuthDataImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? username = null,
-    Object? companyName = null,
-  }) {
-    return _then(_$USPSAuthDataImpl(
-      username: null == username
-          ? _value.username
-          : username // ignore: cast_nullable_to_non_nullable
-              as String,
-      companyName: null == companyName
-          ? _value.companyName
-          : companyName // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
-}
+class _USPSAuthData extends USPSAuthData with DiagnosticableTreeMixin {
+  const _USPSAuthData({required this.username, required this.companyName}): super._();
+  
 
-/// @nodoc
+@override final  String username;
+@override final  String companyName;
 
-class _$USPSAuthDataImpl extends _USPSAuthData with DiagnosticableTreeMixin {
-  const _$USPSAuthDataImpl({required this.username, required this.companyName})
-      : super._();
+/// Create a copy of USPSAuthData
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$USPSAuthDataCopyWith<_USPSAuthData> get copyWith => __$USPSAuthDataCopyWithImpl<_USPSAuthData>(this, _$identity);
 
-  @override
-  final String username;
-  @override
-  final String companyName;
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
-    return 'USPSAuthData(username: $username, companyName: $companyName)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'USPSAuthData'))
-      ..add(DiagnosticsProperty('username', username))
-      ..add(DiagnosticsProperty('companyName', companyName));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$USPSAuthDataImpl &&
-            (identical(other.username, username) ||
-                other.username == username) &&
-            (identical(other.companyName, companyName) ||
-                other.companyName == companyName));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, username, companyName);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$USPSAuthDataImplCopyWith<_$USPSAuthDataImpl> get copyWith =>
-      __$$USPSAuthDataImplCopyWithImpl<_$USPSAuthDataImpl>(this, _$identity);
+    ..add(DiagnosticsProperty('type', 'USPSAuthData'))
+    ..add(DiagnosticsProperty('username', username))..add(DiagnosticsProperty('companyName', companyName));
 }
 
-abstract class _USPSAuthData extends USPSAuthData {
-  const factory _USPSAuthData(
-      {required final String username,
-      required final String companyName}) = _$USPSAuthDataImpl;
-  const _USPSAuthData._() : super._();
-
-  @override
-  String get username;
-  @override
-  String get companyName;
-  @override
-  @JsonKey(ignore: true)
-  _$$USPSAuthDataImplCopyWith<_$USPSAuthDataImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _USPSAuthData&&(identical(other.username, username) || other.username == username)&&(identical(other.companyName, companyName) || other.companyName == companyName));
 }
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,username,companyName);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'USPSAuthData(username: $username, companyName: $companyName)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$USPSAuthDataCopyWith<$Res> implements $USPSAuthDataCopyWith<$Res> {
+  factory _$USPSAuthDataCopyWith(_USPSAuthData value, $Res Function(_USPSAuthData) _then) = __$USPSAuthDataCopyWithImpl;
+@override @useResult
+$Res call({
+ String username, String companyName
+});
+
+
+
+
+}
+/// @nodoc
+class __$USPSAuthDataCopyWithImpl<$Res>
+    implements _$USPSAuthDataCopyWith<$Res> {
+  __$USPSAuthDataCopyWithImpl(this._self, this._then);
+
+  final _USPSAuthData _self;
+  final $Res Function(_USPSAuthData) _then;
+
+/// Create a copy of USPSAuthData
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? username = null,Object? companyName = null,}) {
+  return _then(_USPSAuthData(
+username: null == username ? _self.username : username // ignore: cast_nullable_to_non_nullable
+as String,companyName: null == companyName ? _self.companyName : companyName // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on

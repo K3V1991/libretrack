@@ -41,7 +41,7 @@ abstract class TrackingScheduler {
 }
 
 @freezed
-class EnqueueOneshotResult with _$EnqueueOneshotResult {
+abstract class EnqueueOneshotResult with _$EnqueueOneshotResult {
   const factory EnqueueOneshotResult.success({
     required String trackNumber,
   }) = EnqueueOneshotResultSuccess;
@@ -58,7 +58,7 @@ class EnqueueOneshotResult with _$EnqueueOneshotResult {
 }
 
 @freezed
-class EnqueueOneshotError with _$EnqueueOneshotError {
+abstract class EnqueueOneshotError with _$EnqueueOneshotError {
   const factory EnqueueOneshotError.storage(StorageError error) =
       EnqueueOneshotErrorStorage;
 

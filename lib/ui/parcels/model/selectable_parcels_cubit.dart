@@ -17,6 +17,7 @@
 // along with LibreTrack.  If not, see <http://www.gnu.org/licenses/>.
 
 import 'package:libretrack/ui/parcels/parcels.dart';
+import 'package:libretrack/ui/model/selectable_state.dart';
 
 export 'package:libretrack/ui/model/selectable_cubit.dart';
 

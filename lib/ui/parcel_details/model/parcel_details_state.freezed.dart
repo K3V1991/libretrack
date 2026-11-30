@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'parcel_details_state.dart';
@@ -9,748 +9,476 @@ part of 'parcel_details_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$ParcelDetailsState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(String trackNumber) notFound,
-    required TResult Function(String trackNumber, StorageError? error)
-        loadingFailed,
-    required TResult Function(String trackNumber, ParcelInfo info) loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(String trackNumber)? notFound,
-    TResult? Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult? Function(String trackNumber, ParcelInfo info)? loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(String trackNumber)? notFound,
-    TResult Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult Function(String trackNumber, ParcelInfo info)? loaded,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ParcelDetailsStateInitial value) initial,
-    required TResult Function(ParcelDetailsStateNotFound value) notFound,
-    required TResult Function(ParcelDetailsStateLoadingFailed value)
-        loadingFailed,
-    required TResult Function(ParcelDetailsStateLoaded value) loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ParcelDetailsStateInitial value)? initial,
-    TResult? Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult? Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult? Function(ParcelDetailsStateLoaded value)? loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ParcelDetailsStateInitial value)? initial,
-    TResult Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult Function(ParcelDetailsStateLoaded value)? loaded,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+mixin _$ParcelDetailsState implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'ParcelDetailsState'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ParcelDetailsState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'ParcelDetailsState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ParcelDetailsStateCopyWith<$Res> {
-  factory $ParcelDetailsStateCopyWith(
-          ParcelDetailsState value, $Res Function(ParcelDetailsState) then) =
-      _$ParcelDetailsStateCopyWithImpl<$Res, ParcelDetailsState>;
+class $ParcelDetailsStateCopyWith<$Res>  {
+$ParcelDetailsStateCopyWith(ParcelDetailsState _, $Res Function(ParcelDetailsState) __);
+}
+
+
+/// Adds pattern-matching-related methods to [ParcelDetailsState].
+extension ParcelDetailsStatePatterns on ParcelDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ParcelDetailsStateInitial value)?  initial,TResult Function( ParcelDetailsStateNotFound value)?  notFound,TResult Function( ParcelDetailsStateLoadingFailed value)?  loadingFailed,TResult Function( ParcelDetailsStateLoaded value)?  loaded,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case ParcelDetailsStateInitial() when initial != null:
+return initial(_that);case ParcelDetailsStateNotFound() when notFound != null:
+return notFound(_that);case ParcelDetailsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that);case ParcelDetailsStateLoaded() when loaded != null:
+return loaded(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ParcelDetailsStateInitial value)  initial,required TResult Function( ParcelDetailsStateNotFound value)  notFound,required TResult Function( ParcelDetailsStateLoadingFailed value)  loadingFailed,required TResult Function( ParcelDetailsStateLoaded value)  loaded,}){
+final _that = this;
+switch (_that) {
+case ParcelDetailsStateInitial():
+return initial(_that);case ParcelDetailsStateNotFound():
+return notFound(_that);case ParcelDetailsStateLoadingFailed():
+return loadingFailed(_that);case ParcelDetailsStateLoaded():
+return loaded(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ParcelDetailsStateInitial value)?  initial,TResult? Function( ParcelDetailsStateNotFound value)?  notFound,TResult? Function( ParcelDetailsStateLoadingFailed value)?  loadingFailed,TResult? Function( ParcelDetailsStateLoaded value)?  loaded,}){
+final _that = this;
+switch (_that) {
+case ParcelDetailsStateInitial() when initial != null:
+return initial(_that);case ParcelDetailsStateNotFound() when notFound != null:
+return notFound(_that);case ParcelDetailsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that);case ParcelDetailsStateLoaded() when loaded != null:
+return loaded(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function( String trackNumber)?  notFound,TResult Function( String trackNumber,  StorageError? error)?  loadingFailed,TResult Function( String trackNumber,  ParcelInfo info)?  loaded,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case ParcelDetailsStateInitial() when initial != null:
+return initial();case ParcelDetailsStateNotFound() when notFound != null:
+return notFound(_that.trackNumber);case ParcelDetailsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that.trackNumber,_that.error);case ParcelDetailsStateLoaded() when loaded != null:
+return loaded(_that.trackNumber,_that.info);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function( String trackNumber)  notFound,required TResult Function( String trackNumber,  StorageError? error)  loadingFailed,required TResult Function( String trackNumber,  ParcelInfo info)  loaded,}) {final _that = this;
+switch (_that) {
+case ParcelDetailsStateInitial():
+return initial();case ParcelDetailsStateNotFound():
+return notFound(_that.trackNumber);case ParcelDetailsStateLoadingFailed():
+return loadingFailed(_that.trackNumber,_that.error);case ParcelDetailsStateLoaded():
+return loaded(_that.trackNumber,_that.info);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function( String trackNumber)?  notFound,TResult? Function( String trackNumber,  StorageError? error)?  loadingFailed,TResult? Function( String trackNumber,  ParcelInfo info)?  loaded,}) {final _that = this;
+switch (_that) {
+case ParcelDetailsStateInitial() when initial != null:
+return initial();case ParcelDetailsStateNotFound() when notFound != null:
+return notFound(_that.trackNumber);case ParcelDetailsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that.trackNumber,_that.error);case ParcelDetailsStateLoaded() when loaded != null:
+return loaded(_that.trackNumber,_that.info);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$ParcelDetailsStateCopyWithImpl<$Res, $Val extends ParcelDetailsState>
-    implements $ParcelDetailsStateCopyWith<$Res> {
-  _$ParcelDetailsStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class ParcelDetailsStateInitial with DiagnosticableTreeMixin implements ParcelDetailsState {
+  const ParcelDetailsStateInitial();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'ParcelDetailsState.initial'))
+    ;
 }
 
-/// @nodoc
-abstract class _$$ParcelDetailsStateInitialImplCopyWith<$Res> {
-  factory _$$ParcelDetailsStateInitialImplCopyWith(
-          _$ParcelDetailsStateInitialImpl value,
-          $Res Function(_$ParcelDetailsStateInitialImpl) then) =
-      __$$ParcelDetailsStateInitialImplCopyWithImpl<$Res>;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ParcelDetailsStateInitial);
 }
 
-/// @nodoc
-class __$$ParcelDetailsStateInitialImplCopyWithImpl<$Res>
-    extends _$ParcelDetailsStateCopyWithImpl<$Res,
-        _$ParcelDetailsStateInitialImpl>
-    implements _$$ParcelDetailsStateInitialImplCopyWith<$Res> {
-  __$$ParcelDetailsStateInitialImplCopyWithImpl(
-      _$ParcelDetailsStateInitialImpl _value,
-      $Res Function(_$ParcelDetailsStateInitialImpl) _then)
-      : super(_value, _then);
-}
 
-/// @nodoc
+@override
+int get hashCode => runtimeType.hashCode;
 
-class _$ParcelDetailsStateInitialImpl
-    with DiagnosticableTreeMixin
-    implements ParcelDetailsStateInitial {
-  const _$ParcelDetailsStateInitialImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ParcelDetailsState.initial()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties.add(DiagnosticsProperty('type', 'ParcelDetailsState.initial'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ParcelDetailsStateInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(String trackNumber) notFound,
-    required TResult Function(String trackNumber, StorageError? error)
-        loadingFailed,
-    required TResult Function(String trackNumber, ParcelInfo info) loaded,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(String trackNumber)? notFound,
-    TResult? Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult? Function(String trackNumber, ParcelInfo info)? loaded,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(String trackNumber)? notFound,
-    TResult Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult Function(String trackNumber, ParcelInfo info)? loaded,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ParcelDetailsStateInitial value) initial,
-    required TResult Function(ParcelDetailsStateNotFound value) notFound,
-    required TResult Function(ParcelDetailsStateLoadingFailed value)
-        loadingFailed,
-    required TResult Function(ParcelDetailsStateLoaded value) loaded,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ParcelDetailsStateInitial value)? initial,
-    TResult? Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult? Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult? Function(ParcelDetailsStateLoaded value)? loaded,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ParcelDetailsStateInitial value)? initial,
-    TResult Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult Function(ParcelDetailsStateLoaded value)? loaded,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class ParcelDetailsStateInitial implements ParcelDetailsState {
-  const factory ParcelDetailsStateInitial() = _$ParcelDetailsStateInitialImpl;
+
 }
 
-/// @nodoc
-abstract class _$$ParcelDetailsStateNotFoundImplCopyWith<$Res> {
-  factory _$$ParcelDetailsStateNotFoundImplCopyWith(
-          _$ParcelDetailsStateNotFoundImpl value,
-          $Res Function(_$ParcelDetailsStateNotFoundImpl) then) =
-      __$$ParcelDetailsStateNotFoundImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({String trackNumber});
-}
 
-/// @nodoc
-class __$$ParcelDetailsStateNotFoundImplCopyWithImpl<$Res>
-    extends _$ParcelDetailsStateCopyWithImpl<$Res,
-        _$ParcelDetailsStateNotFoundImpl>
-    implements _$$ParcelDetailsStateNotFoundImplCopyWith<$Res> {
-  __$$ParcelDetailsStateNotFoundImplCopyWithImpl(
-      _$ParcelDetailsStateNotFoundImpl _value,
-      $Res Function(_$ParcelDetailsStateNotFoundImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-  }) {
-    return _then(_$ParcelDetailsStateNotFoundImpl(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
-}
 
 /// @nodoc
 
-class _$ParcelDetailsStateNotFoundImpl
-    with DiagnosticableTreeMixin
-    implements ParcelDetailsStateNotFound {
-  const _$ParcelDetailsStateNotFoundImpl({required this.trackNumber});
 
-  @override
-  final String trackNumber;
+class ParcelDetailsStateNotFound with DiagnosticableTreeMixin implements ParcelDetailsState {
+  const ParcelDetailsStateNotFound({required this.trackNumber});
+  
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+ final  String trackNumber;
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ParcelDetailsStateNotFoundCopyWith<ParcelDetailsStateNotFound> get copyWith => _$ParcelDetailsStateNotFoundCopyWithImpl<ParcelDetailsStateNotFound>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'ParcelDetailsState.notFound'))
+    ..add(DiagnosticsProperty('trackNumber', trackNumber));
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ParcelDetailsStateNotFound&&(identical(other.trackNumber, trackNumber) || other.trackNumber == trackNumber));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,trackNumber);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ParcelDetailsState.notFound(trackNumber: $trackNumber)';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+/// @nodoc
+abstract mixin class $ParcelDetailsStateNotFoundCopyWith<$Res> implements $ParcelDetailsStateCopyWith<$Res> {
+  factory $ParcelDetailsStateNotFoundCopyWith(ParcelDetailsStateNotFound value, $Res Function(ParcelDetailsStateNotFound) _then) = _$ParcelDetailsStateNotFoundCopyWithImpl;
+@useResult
+$Res call({
+ String trackNumber
+});
+
+
+
+
+}
+/// @nodoc
+class _$ParcelDetailsStateNotFoundCopyWithImpl<$Res>
+    implements $ParcelDetailsStateNotFoundCopyWith<$Res> {
+  _$ParcelDetailsStateNotFoundCopyWithImpl(this._self, this._then);
+
+  final ParcelDetailsStateNotFound _self;
+  final $Res Function(ParcelDetailsStateNotFound) _then;
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? trackNumber = null,}) {
+  return _then(ParcelDetailsStateNotFound(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class ParcelDetailsStateLoadingFailed with DiagnosticableTreeMixin implements ParcelDetailsState {
+  const ParcelDetailsStateLoadingFailed({required this.trackNumber, this.error});
+  
+
+ final  String trackNumber;
+ final  StorageError? error;
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ParcelDetailsStateLoadingFailedCopyWith<ParcelDetailsStateLoadingFailed> get copyWith => _$ParcelDetailsStateLoadingFailedCopyWithImpl<ParcelDetailsStateLoadingFailed>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'ParcelDetailsState.notFound'))
-      ..add(DiagnosticsProperty('trackNumber', trackNumber));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ParcelDetailsStateNotFoundImpl &&
-            (identical(other.trackNumber, trackNumber) ||
-                other.trackNumber == trackNumber));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, trackNumber);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ParcelDetailsStateNotFoundImplCopyWith<_$ParcelDetailsStateNotFoundImpl>
-      get copyWith => __$$ParcelDetailsStateNotFoundImplCopyWithImpl<
-          _$ParcelDetailsStateNotFoundImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(String trackNumber) notFound,
-    required TResult Function(String trackNumber, StorageError? error)
-        loadingFailed,
-    required TResult Function(String trackNumber, ParcelInfo info) loaded,
-  }) {
-    return notFound(trackNumber);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(String trackNumber)? notFound,
-    TResult? Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult? Function(String trackNumber, ParcelInfo info)? loaded,
-  }) {
-    return notFound?.call(trackNumber);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(String trackNumber)? notFound,
-    TResult Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult Function(String trackNumber, ParcelInfo info)? loaded,
-    required TResult orElse(),
-  }) {
-    if (notFound != null) {
-      return notFound(trackNumber);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ParcelDetailsStateInitial value) initial,
-    required TResult Function(ParcelDetailsStateNotFound value) notFound,
-    required TResult Function(ParcelDetailsStateLoadingFailed value)
-        loadingFailed,
-    required TResult Function(ParcelDetailsStateLoaded value) loaded,
-  }) {
-    return notFound(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ParcelDetailsStateInitial value)? initial,
-    TResult? Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult? Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult? Function(ParcelDetailsStateLoaded value)? loaded,
-  }) {
-    return notFound?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ParcelDetailsStateInitial value)? initial,
-    TResult Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult Function(ParcelDetailsStateLoaded value)? loaded,
-    required TResult orElse(),
-  }) {
-    if (notFound != null) {
-      return notFound(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'ParcelDetailsState.loadingFailed'))
+    ..add(DiagnosticsProperty('trackNumber', trackNumber))..add(DiagnosticsProperty('error', error));
 }
 
-abstract class ParcelDetailsStateNotFound implements ParcelDetailsState {
-  const factory ParcelDetailsStateNotFound(
-      {required final String trackNumber}) = _$ParcelDetailsStateNotFoundImpl;
-
-  String get trackNumber;
-  @JsonKey(ignore: true)
-  _$$ParcelDetailsStateNotFoundImplCopyWith<_$ParcelDetailsStateNotFoundImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ParcelDetailsStateLoadingFailed&&(identical(other.trackNumber, trackNumber) || other.trackNumber == trackNumber)&&(identical(other.error, error) || other.error == error));
 }
 
-/// @nodoc
-abstract class _$$ParcelDetailsStateLoadingFailedImplCopyWith<$Res> {
-  factory _$$ParcelDetailsStateLoadingFailedImplCopyWith(
-          _$ParcelDetailsStateLoadingFailedImpl value,
-          $Res Function(_$ParcelDetailsStateLoadingFailedImpl) then) =
-      __$$ParcelDetailsStateLoadingFailedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({String trackNumber, StorageError? error});
 
-  $StorageErrorCopyWith<$Res>? get error;
+@override
+int get hashCode {
+    return Object.hash(runtimeType,trackNumber,error);
 }
 
-/// @nodoc
-class __$$ParcelDetailsStateLoadingFailedImplCopyWithImpl<$Res>
-    extends _$ParcelDetailsStateCopyWithImpl<$Res,
-        _$ParcelDetailsStateLoadingFailedImpl>
-    implements _$$ParcelDetailsStateLoadingFailedImplCopyWith<$Res> {
-  __$$ParcelDetailsStateLoadingFailedImplCopyWithImpl(
-      _$ParcelDetailsStateLoadingFailedImpl _value,
-      $Res Function(_$ParcelDetailsStateLoadingFailedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-    Object? error = freezed,
-  }) {
-    return _then(_$ParcelDetailsStateLoadingFailedImpl(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-      error: freezed == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as StorageError?,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $StorageErrorCopyWith<$Res>? get error {
-    if (_value.error == null) {
-      return null;
-    }
-
-    return $StorageErrorCopyWith<$Res>(_value.error!, (value) {
-      return _then(_value.copyWith(error: value));
-    });
-  }
-}
-
-/// @nodoc
-
-class _$ParcelDetailsStateLoadingFailedImpl
-    with DiagnosticableTreeMixin
-    implements ParcelDetailsStateLoadingFailed {
-  const _$ParcelDetailsStateLoadingFailedImpl(
-      {required this.trackNumber, this.error});
-
-  @override
-  final String trackNumber;
-  @override
-  final StorageError? error;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ParcelDetailsState.loadingFailed(trackNumber: $trackNumber, error: $error)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $ParcelDetailsStateLoadingFailedCopyWith<$Res> implements $ParcelDetailsStateCopyWith<$Res> {
+  factory $ParcelDetailsStateLoadingFailedCopyWith(ParcelDetailsStateLoadingFailed value, $Res Function(ParcelDetailsStateLoadingFailed) _then) = _$ParcelDetailsStateLoadingFailedCopyWithImpl;
+@useResult
+$Res call({
+ String trackNumber, StorageError? error
+});
+
+
+$StorageErrorCopyWith<$Res>? get error;
+
+}
+/// @nodoc
+class _$ParcelDetailsStateLoadingFailedCopyWithImpl<$Res>
+    implements $ParcelDetailsStateLoadingFailedCopyWith<$Res> {
+  _$ParcelDetailsStateLoadingFailedCopyWithImpl(this._self, this._then);
+
+  final ParcelDetailsStateLoadingFailed _self;
+  final $Res Function(ParcelDetailsStateLoadingFailed) _then;
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? trackNumber = null,Object? error = freezed,}) {
+  return _then(ParcelDetailsStateLoadingFailed(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as StorageError?,
+  ));
+}
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$StorageErrorCopyWith<$Res>? get error {
+    if (_self.error == null) {
+    return null;
   }
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+  return $StorageErrorCopyWith<$Res>(_self.error!, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
+}
+
+/// @nodoc
+
+
+class ParcelDetailsStateLoaded with DiagnosticableTreeMixin implements ParcelDetailsState {
+  const ParcelDetailsStateLoaded({required this.trackNumber, required this.info});
+  
+
+ final  String trackNumber;
+ final  ParcelInfo info;
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ParcelDetailsStateLoadedCopyWith<ParcelDetailsStateLoaded> get copyWith => _$ParcelDetailsStateLoadedCopyWithImpl<ParcelDetailsStateLoaded>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'ParcelDetailsState.loadingFailed'))
-      ..add(DiagnosticsProperty('trackNumber', trackNumber))
-      ..add(DiagnosticsProperty('error', error));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ParcelDetailsStateLoadingFailedImpl &&
-            (identical(other.trackNumber, trackNumber) ||
-                other.trackNumber == trackNumber) &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, trackNumber, error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ParcelDetailsStateLoadingFailedImplCopyWith<
-          _$ParcelDetailsStateLoadingFailedImpl>
-      get copyWith => __$$ParcelDetailsStateLoadingFailedImplCopyWithImpl<
-          _$ParcelDetailsStateLoadingFailedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(String trackNumber) notFound,
-    required TResult Function(String trackNumber, StorageError? error)
-        loadingFailed,
-    required TResult Function(String trackNumber, ParcelInfo info) loaded,
-  }) {
-    return loadingFailed(trackNumber, error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(String trackNumber)? notFound,
-    TResult? Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult? Function(String trackNumber, ParcelInfo info)? loaded,
-  }) {
-    return loadingFailed?.call(trackNumber, error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(String trackNumber)? notFound,
-    TResult Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult Function(String trackNumber, ParcelInfo info)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loadingFailed != null) {
-      return loadingFailed(trackNumber, error);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ParcelDetailsStateInitial value) initial,
-    required TResult Function(ParcelDetailsStateNotFound value) notFound,
-    required TResult Function(ParcelDetailsStateLoadingFailed value)
-        loadingFailed,
-    required TResult Function(ParcelDetailsStateLoaded value) loaded,
-  }) {
-    return loadingFailed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ParcelDetailsStateInitial value)? initial,
-    TResult? Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult? Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult? Function(ParcelDetailsStateLoaded value)? loaded,
-  }) {
-    return loadingFailed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ParcelDetailsStateInitial value)? initial,
-    TResult Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult Function(ParcelDetailsStateLoaded value)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loadingFailed != null) {
-      return loadingFailed(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'ParcelDetailsState.loaded'))
+    ..add(DiagnosticsProperty('trackNumber', trackNumber))..add(DiagnosticsProperty('info', info));
 }
 
-abstract class ParcelDetailsStateLoadingFailed implements ParcelDetailsState {
-  const factory ParcelDetailsStateLoadingFailed(
-      {required final String trackNumber,
-      final StorageError? error}) = _$ParcelDetailsStateLoadingFailedImpl;
-
-  String get trackNumber;
-  StorageError? get error;
-  @JsonKey(ignore: true)
-  _$$ParcelDetailsStateLoadingFailedImplCopyWith<
-          _$ParcelDetailsStateLoadingFailedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ParcelDetailsStateLoaded&&(identical(other.trackNumber, trackNumber) || other.trackNumber == trackNumber)&&(identical(other.info, info) || other.info == info));
 }
 
-/// @nodoc
-abstract class _$$ParcelDetailsStateLoadedImplCopyWith<$Res> {
-  factory _$$ParcelDetailsStateLoadedImplCopyWith(
-          _$ParcelDetailsStateLoadedImpl value,
-          $Res Function(_$ParcelDetailsStateLoadedImpl) then) =
-      __$$ParcelDetailsStateLoadedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({String trackNumber, ParcelInfo info});
 
-  $ParcelInfoCopyWith<$Res> get info;
+@override
+int get hashCode {
+    return Object.hash(runtimeType,trackNumber,info);
 }
 
-/// @nodoc
-class __$$ParcelDetailsStateLoadedImplCopyWithImpl<$Res>
-    extends _$ParcelDetailsStateCopyWithImpl<$Res,
-        _$ParcelDetailsStateLoadedImpl>
-    implements _$$ParcelDetailsStateLoadedImplCopyWith<$Res> {
-  __$$ParcelDetailsStateLoadedImplCopyWithImpl(
-      _$ParcelDetailsStateLoadedImpl _value,
-      $Res Function(_$ParcelDetailsStateLoadedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-    Object? info = null,
-  }) {
-    return _then(_$ParcelDetailsStateLoadedImpl(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-      info: null == info
-          ? _value.info
-          : info // ignore: cast_nullable_to_non_nullable
-              as ParcelInfo,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $ParcelInfoCopyWith<$Res> get info {
-    return $ParcelInfoCopyWith<$Res>(_value.info, (value) {
-      return _then(_value.copyWith(info: value));
-    });
-  }
-}
-
-/// @nodoc
-
-class _$ParcelDetailsStateLoadedImpl
-    with DiagnosticableTreeMixin
-    implements ParcelDetailsStateLoaded {
-  const _$ParcelDetailsStateLoadedImpl(
-      {required this.trackNumber, required this.info});
-
-  @override
-  final String trackNumber;
-  @override
-  final ParcelInfo info;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ParcelDetailsState.loaded(trackNumber: $trackNumber, info: $info)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties
-      ..add(DiagnosticsProperty('type', 'ParcelDetailsState.loaded'))
-      ..add(DiagnosticsProperty('trackNumber', trackNumber))
-      ..add(DiagnosticsProperty('info', info));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ParcelDetailsStateLoadedImpl &&
-            (identical(other.trackNumber, trackNumber) ||
-                other.trackNumber == trackNumber) &&
-            (identical(other.info, info) || other.info == info));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, trackNumber, info);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ParcelDetailsStateLoadedImplCopyWith<_$ParcelDetailsStateLoadedImpl>
-      get copyWith => __$$ParcelDetailsStateLoadedImplCopyWithImpl<
-          _$ParcelDetailsStateLoadedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(String trackNumber) notFound,
-    required TResult Function(String trackNumber, StorageError? error)
-        loadingFailed,
-    required TResult Function(String trackNumber, ParcelInfo info) loaded,
-  }) {
-    return loaded(trackNumber, info);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(String trackNumber)? notFound,
-    TResult? Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult? Function(String trackNumber, ParcelInfo info)? loaded,
-  }) {
-    return loaded?.call(trackNumber, info);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(String trackNumber)? notFound,
-    TResult Function(String trackNumber, StorageError? error)? loadingFailed,
-    TResult Function(String trackNumber, ParcelInfo info)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(trackNumber, info);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ParcelDetailsStateInitial value) initial,
-    required TResult Function(ParcelDetailsStateNotFound value) notFound,
-    required TResult Function(ParcelDetailsStateLoadingFailed value)
-        loadingFailed,
-    required TResult Function(ParcelDetailsStateLoaded value) loaded,
-  }) {
-    return loaded(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ParcelDetailsStateInitial value)? initial,
-    TResult? Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult? Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult? Function(ParcelDetailsStateLoaded value)? loaded,
-  }) {
-    return loaded?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ParcelDetailsStateInitial value)? initial,
-    TResult Function(ParcelDetailsStateNotFound value)? notFound,
-    TResult Function(ParcelDetailsStateLoadingFailed value)? loadingFailed,
-    TResult Function(ParcelDetailsStateLoaded value)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class ParcelDetailsStateLoaded implements ParcelDetailsState {
-  const factory ParcelDetailsStateLoaded(
-      {required final String trackNumber,
-      required final ParcelInfo info}) = _$ParcelDetailsStateLoadedImpl;
 
-  String get trackNumber;
-  ParcelInfo get info;
-  @JsonKey(ignore: true)
-  _$$ParcelDetailsStateLoadedImplCopyWith<_$ParcelDetailsStateLoadedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $ParcelDetailsStateLoadedCopyWith<$Res> implements $ParcelDetailsStateCopyWith<$Res> {
+  factory $ParcelDetailsStateLoadedCopyWith(ParcelDetailsStateLoaded value, $Res Function(ParcelDetailsStateLoaded) _then) = _$ParcelDetailsStateLoadedCopyWithImpl;
+@useResult
+$Res call({
+ String trackNumber, ParcelInfo info
+});
+
+
+$ParcelInfoCopyWith<$Res> get info;
+
+}
+/// @nodoc
+class _$ParcelDetailsStateLoadedCopyWithImpl<$Res>
+    implements $ParcelDetailsStateLoadedCopyWith<$Res> {
+  _$ParcelDetailsStateLoadedCopyWithImpl(this._self, this._then);
+
+  final ParcelDetailsStateLoaded _self;
+  final $Res Function(ParcelDetailsStateLoaded) _then;
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? trackNumber = null,Object? info = null,}) {
+  return _then(ParcelDetailsStateLoaded(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,info: null == info ? _self.info : info // ignore: cast_nullable_to_non_nullable
+as ParcelInfo,
+  ));
+}
+
+/// Create a copy of ParcelDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ParcelInfoCopyWith<$Res> get info {
+  
+  return $ParcelInfoCopyWith<$Res>(_self.info, (value) {
+    return _then(_self.copyWith(info: value));
+  });
+}
+}
+
+// dart format on

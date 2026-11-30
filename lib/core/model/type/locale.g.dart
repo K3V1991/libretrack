@@ -6,13 +6,10 @@ part of 'locale.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$LocaleImpl _$$LocaleImplFromJson(Map<String, dynamic> json) => _$LocaleImpl(
-      json['languageCode'] as String,
-      json['countryCode'] as String?,
-    );
+_Locale _$LocaleFromJson(Map<String, dynamic> json) =>
+    _Locale(json['languageCode'] as String, json['countryCode'] as String?);
 
-Map<String, dynamic> _$$LocaleImplToJson(_$LocaleImpl instance) =>
-    <String, dynamic>{
-      'languageCode': instance.languageCode,
-      'countryCode': instance.countryCode,
-    };
+Map<String, dynamic> _$LocaleToJson(_Locale instance) => <String, dynamic>{
+  'languageCode': instance.languageCode,
+  'countryCode': instance.countryCode,
+};

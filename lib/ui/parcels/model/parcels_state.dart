@@ -26,7 +26,7 @@ import 'package:libretrack/ui/parcels/model/parcel_info.dart';
 part 'parcels_state.freezed.dart';
 
 @freezed
-class ParcelsState with _$ParcelsState {
+abstract class ParcelsState with _$ParcelsState {
   const factory ParcelsState.initial({
     required ParcelsFilterBatch filters,
     ParcelsFilter? search,

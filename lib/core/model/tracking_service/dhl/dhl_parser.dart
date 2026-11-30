@@ -17,7 +17,6 @@
 
 import 'dart:convert';
 
-import 'package:collection/collection.dart';
 import 'package:libretrack/core/entity/entity.dart';
 import 'package:libretrack/core/model/parser.dart';
 import 'package:libretrack/core/model/service_response.dart';

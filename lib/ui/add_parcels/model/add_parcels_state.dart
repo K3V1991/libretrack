@@ -24,7 +24,7 @@ import 'package:libretrack/core/entity/track_number_info.dart';
 part 'add_parcels_state.freezed.dart';
 
 @freezed
-class AddParcelsState with _$AddParcelsState {
+abstract class AddParcelsState with _$AddParcelsState {
   const factory AddParcelsState.initial({
     @Default(TrackingNumbers()) TrackingNumbers trackingNumbers,
     @Default(ParcelNames()) ParcelNames parcelNames,
@@ -70,7 +70,7 @@ class AddParcelsState with _$AddParcelsState {
 }
 
 @freezed
-class TrackingNumbers with _$TrackingNumbers {
+abstract class TrackingNumbers with _$TrackingNumbers {
   const factory TrackingNumbers({
     @Default('') String value,
     TrackingNumbersError? error,
@@ -78,12 +78,12 @@ class TrackingNumbers with _$TrackingNumbers {
 }
 
 @freezed
-class TrackingNumbersError with _$TrackingNumbersError {
+abstract class TrackingNumbersError with _$TrackingNumbersError {
   const factory TrackingNumbersError.empty() = TrackingNumbersErrorEmpty;
 }
 
 @freezed
-class ParcelNames with _$ParcelNames {
+abstract class ParcelNames with _$ParcelNames {
   const factory ParcelNames({
     @Default('') String value,
     ParcelNamesError? error,
@@ -93,7 +93,7 @@ class ParcelNames with _$ParcelNames {
 abstract class ParcelNamesError {}
 
 @freezed
-class TrackingNumbersParseResult with _$TrackingNumbersParseResult {
+abstract class TrackingNumbersParseResult with _$TrackingNumbersParseResult {
   const factory TrackingNumbersParseResult.success({
     required List<String> trackList,
   }) = TrackingNumbersParseResultSuccess;
@@ -103,7 +103,7 @@ class TrackingNumbersParseResult with _$TrackingNumbersParseResult {
 }
 
 @freezed
-class ParcelNamesParseResult with _$ParcelNamesParseResult {
+abstract class ParcelNamesParseResult with _$ParcelNamesParseResult {
   const factory ParcelNamesParseResult.success({
     required List<String> namesList,
   }) = ParcelNamesParseResultSuccess;

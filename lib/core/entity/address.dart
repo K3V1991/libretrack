@@ -22,7 +22,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'address.freezed.dart';
 
 @freezed
-class Address with _$Address {
+abstract class Address with _$Address {
   const factory Address({
     String? location,
     String? postalCode,

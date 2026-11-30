@@ -259,7 +259,7 @@ class _TwoPaneBodyState extends State<_TwoPaneBody> {
 }
 
 @freezed
-class _SettingsRouterState with _$SettingsRouterState {
+abstract class _SettingsRouterState with _$SettingsRouterState {
   const factory _SettingsRouterState.home() = _SettingsRouterStateHome;
 
   const factory _SettingsRouterState.appearance() =

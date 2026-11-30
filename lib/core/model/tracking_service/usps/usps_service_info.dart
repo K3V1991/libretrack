@@ -26,7 +26,7 @@ const String _usernameField = 'username';
 const String _companyNameField = 'companyName';
 
 @freezed
-class USPSAuthData with _$USPSAuthData {
+abstract class USPSAuthData with _$USPSAuthData {
   const factory USPSAuthData({
     required String username,
     required String companyName,

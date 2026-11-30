@@ -24,6 +24,7 @@ import 'package:injectable/injectable.dart';
 import 'package:libretrack/core/entity/entity.dart';
 import 'package:libretrack/core/platform_info.dart';
 import 'package:libretrack/core/storage/database.dart';
+export 'storage_result.dart';
 
 abstract class ServiceAuthStorage {
   Future<void> insert({

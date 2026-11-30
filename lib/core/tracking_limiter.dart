@@ -33,7 +33,7 @@ abstract class TrackingLimiter {
 }
 
 @freezed
-class TrackingLimiterState with _$TrackingLimiterState {
+abstract class TrackingLimiterState with _$TrackingLimiterState {
   const factory TrackingLimiterState.allowed({
     required String trackNumber,
   }) = TrackingLimiterStateAllowed;
@@ -50,7 +50,7 @@ class TrackingLimiterState with _$TrackingLimiterState {
 }
 
 @freezed
-class TrackingLimiterError with _$TrackingLimiterError {
+abstract class TrackingLimiterError with _$TrackingLimiterError {
   const factory TrackingLimiterError.storage(
     StorageError error,
   ) = TrackingLimiterErrorStorage;

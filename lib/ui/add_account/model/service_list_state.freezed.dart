@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'service_list_state.dart';
@@ -9,571 +9,391 @@ part of 'service_list_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$ServiceListState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)
-        loaded,
-    required TResult Function(StorageError? error) loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult? Function(StorageError? error)? loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult Function(StorageError? error)? loadingFailed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ServiceListStateInitial value) initial,
-    required TResult Function(ServiceListStateLoaded value) loaded,
-    required TResult Function(ServiceListStateLoadingFailed value)
-        loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ServiceListStateInitial value)? initial,
-    TResult? Function(ServiceListStateLoaded value)? loaded,
-    TResult? Function(ServiceListStateLoadingFailed value)? loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ServiceListStateInitial value)? initial,
-    TResult Function(ServiceListStateLoaded value)? loaded,
-    TResult Function(ServiceListStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+mixin _$ServiceListState implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'ServiceListState'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceListState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'ServiceListState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ServiceListStateCopyWith<$Res> {
-  factory $ServiceListStateCopyWith(
-          ServiceListState value, $Res Function(ServiceListState) then) =
-      _$ServiceListStateCopyWithImpl<$Res, ServiceListState>;
+class $ServiceListStateCopyWith<$Res>  {
+$ServiceListStateCopyWith(ServiceListState _, $Res Function(ServiceListState) __);
+}
+
+
+/// Adds pattern-matching-related methods to [ServiceListState].
+extension ServiceListStatePatterns on ServiceListState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( ServiceListStateInitial value)?  initial,TResult Function( ServiceListStateLoaded value)?  loaded,TResult Function( ServiceListStateLoadingFailed value)?  loadingFailed,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case ServiceListStateInitial() when initial != null:
+return initial(_that);case ServiceListStateLoaded() when loaded != null:
+return loaded(_that);case ServiceListStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( ServiceListStateInitial value)  initial,required TResult Function( ServiceListStateLoaded value)  loaded,required TResult Function( ServiceListStateLoadingFailed value)  loadingFailed,}){
+final _that = this;
+switch (_that) {
+case ServiceListStateInitial():
+return initial(_that);case ServiceListStateLoaded():
+return loaded(_that);case ServiceListStateLoadingFailed():
+return loadingFailed(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( ServiceListStateInitial value)?  initial,TResult? Function( ServiceListStateLoaded value)?  loaded,TResult? Function( ServiceListStateLoadingFailed value)?  loadingFailed,}){
+final _that = this;
+switch (_that) {
+case ServiceListStateInitial() when initial != null:
+return initial(_that);case ServiceListStateLoaded() when loaded != null:
+return loaded(_that);case ServiceListStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function( List<TrackingServiceType> nonExistenServices,  bool isAuthStorageSecured)?  loaded,TResult Function( StorageError? error)?  loadingFailed,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case ServiceListStateInitial() when initial != null:
+return initial();case ServiceListStateLoaded() when loaded != null:
+return loaded(_that.nonExistenServices,_that.isAuthStorageSecured);case ServiceListStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function( List<TrackingServiceType> nonExistenServices,  bool isAuthStorageSecured)  loaded,required TResult Function( StorageError? error)  loadingFailed,}) {final _that = this;
+switch (_that) {
+case ServiceListStateInitial():
+return initial();case ServiceListStateLoaded():
+return loaded(_that.nonExistenServices,_that.isAuthStorageSecured);case ServiceListStateLoadingFailed():
+return loadingFailed(_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function( List<TrackingServiceType> nonExistenServices,  bool isAuthStorageSecured)?  loaded,TResult? Function( StorageError? error)?  loadingFailed,}) {final _that = this;
+switch (_that) {
+case ServiceListStateInitial() when initial != null:
+return initial();case ServiceListStateLoaded() when loaded != null:
+return loaded(_that.nonExistenServices,_that.isAuthStorageSecured);case ServiceListStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$ServiceListStateCopyWithImpl<$Res, $Val extends ServiceListState>
-    implements $ServiceListStateCopyWith<$Res> {
-  _$ServiceListStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class ServiceListStateInitial with DiagnosticableTreeMixin implements ServiceListState {
+  const ServiceListStateInitial();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'ServiceListState.initial'))
+    ;
 }
 
-/// @nodoc
-abstract class _$$ServiceListStateInitialImplCopyWith<$Res> {
-  factory _$$ServiceListStateInitialImplCopyWith(
-          _$ServiceListStateInitialImpl value,
-          $Res Function(_$ServiceListStateInitialImpl) then) =
-      __$$ServiceListStateInitialImplCopyWithImpl<$Res>;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceListStateInitial);
 }
 
-/// @nodoc
-class __$$ServiceListStateInitialImplCopyWithImpl<$Res>
-    extends _$ServiceListStateCopyWithImpl<$Res, _$ServiceListStateInitialImpl>
-    implements _$$ServiceListStateInitialImplCopyWith<$Res> {
-  __$$ServiceListStateInitialImplCopyWithImpl(
-      _$ServiceListStateInitialImpl _value,
-      $Res Function(_$ServiceListStateInitialImpl) _then)
-      : super(_value, _then);
-}
 
-/// @nodoc
+@override
+int get hashCode => runtimeType.hashCode;
 
-class _$ServiceListStateInitialImpl
-    with DiagnosticableTreeMixin
-    implements ServiceListStateInitial {
-  const _$ServiceListStateInitialImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ServiceListState.initial()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties.add(DiagnosticsProperty('type', 'ServiceListState.initial'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ServiceListStateInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)
-        loaded,
-    required TResult Function(StorageError? error) loadingFailed,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult? Function(StorageError? error)? loadingFailed,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult Function(StorageError? error)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ServiceListStateInitial value) initial,
-    required TResult Function(ServiceListStateLoaded value) loaded,
-    required TResult Function(ServiceListStateLoadingFailed value)
-        loadingFailed,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ServiceListStateInitial value)? initial,
-    TResult? Function(ServiceListStateLoaded value)? loaded,
-    TResult? Function(ServiceListStateLoadingFailed value)? loadingFailed,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ServiceListStateInitial value)? initial,
-    TResult Function(ServiceListStateLoaded value)? loaded,
-    TResult Function(ServiceListStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class ServiceListStateInitial implements ServiceListState {
-  const factory ServiceListStateInitial() = _$ServiceListStateInitialImpl;
+
 }
 
-/// @nodoc
-abstract class _$$ServiceListStateLoadedImplCopyWith<$Res> {
-  factory _$$ServiceListStateLoadedImplCopyWith(
-          _$ServiceListStateLoadedImpl value,
-          $Res Function(_$ServiceListStateLoadedImpl) then) =
-      __$$ServiceListStateLoadedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call(
-      {List<TrackingServiceType> nonExistenServices,
-      bool isAuthStorageSecured});
-}
 
-/// @nodoc
-class __$$ServiceListStateLoadedImplCopyWithImpl<$Res>
-    extends _$ServiceListStateCopyWithImpl<$Res, _$ServiceListStateLoadedImpl>
-    implements _$$ServiceListStateLoadedImplCopyWith<$Res> {
-  __$$ServiceListStateLoadedImplCopyWithImpl(
-      _$ServiceListStateLoadedImpl _value,
-      $Res Function(_$ServiceListStateLoadedImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? nonExistenServices = null,
-    Object? isAuthStorageSecured = null,
-  }) {
-    return _then(_$ServiceListStateLoadedImpl(
-      nonExistenServices: null == nonExistenServices
-          ? _value._nonExistenServices
-          : nonExistenServices // ignore: cast_nullable_to_non_nullable
-              as List<TrackingServiceType>,
-      isAuthStorageSecured: null == isAuthStorageSecured
-          ? _value.isAuthStorageSecured
-          : isAuthStorageSecured // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
-}
 
 /// @nodoc
 
-class _$ServiceListStateLoadedImpl
-    with DiagnosticableTreeMixin
-    implements ServiceListStateLoaded {
-  const _$ServiceListStateLoadedImpl(
-      {required final List<TrackingServiceType> nonExistenServices,
-      required this.isAuthStorageSecured})
-      : _nonExistenServices = nonExistenServices;
 
-  final List<TrackingServiceType> _nonExistenServices;
-  @override
-  List<TrackingServiceType> get nonExistenServices {
-    if (_nonExistenServices is EqualUnmodifiableListView)
-      return _nonExistenServices;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_nonExistenServices);
-  }
+class ServiceListStateLoaded with DiagnosticableTreeMixin implements ServiceListState {
+  const ServiceListStateLoaded({required  List<TrackingServiceType> nonExistenServices, required this.isAuthStorageSecured}): _nonExistenServices = nonExistenServices;
+  
 
-  @override
-  final bool isAuthStorageSecured;
+ final  List<TrackingServiceType> _nonExistenServices;
+ List<TrackingServiceType> get nonExistenServices {
+  if (_nonExistenServices is EqualUnmodifiableListView) return _nonExistenServices;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_nonExistenServices);
+}
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+ final  bool isAuthStorageSecured;
+
+/// Create a copy of ServiceListState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ServiceListStateLoadedCopyWith<ServiceListStateLoaded> get copyWith => _$ServiceListStateLoadedCopyWithImpl<ServiceListStateLoaded>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'ServiceListState.loaded'))
+    ..add(DiagnosticsProperty('nonExistenServices', nonExistenServices))..add(DiagnosticsProperty('isAuthStorageSecured', isAuthStorageSecured));
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceListStateLoaded&&const DeepCollectionEquality().equals(other.nonExistenServices, _nonExistenServices)&&(identical(other.isAuthStorageSecured, isAuthStorageSecured) || other.isAuthStorageSecured == isAuthStorageSecured));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_nonExistenServices),isAuthStorageSecured);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ServiceListState.loaded(nonExistenServices: $nonExistenServices, isAuthStorageSecured: $isAuthStorageSecured)';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+/// @nodoc
+abstract mixin class $ServiceListStateLoadedCopyWith<$Res> implements $ServiceListStateCopyWith<$Res> {
+  factory $ServiceListStateLoadedCopyWith(ServiceListStateLoaded value, $Res Function(ServiceListStateLoaded) _then) = _$ServiceListStateLoadedCopyWithImpl;
+@useResult
+$Res call({
+ List<TrackingServiceType> nonExistenServices, bool isAuthStorageSecured
+});
+
+
+
+
+}
+/// @nodoc
+class _$ServiceListStateLoadedCopyWithImpl<$Res>
+    implements $ServiceListStateLoadedCopyWith<$Res> {
+  _$ServiceListStateLoadedCopyWithImpl(this._self, this._then);
+
+  final ServiceListStateLoaded _self;
+  final $Res Function(ServiceListStateLoaded) _then;
+
+/// Create a copy of ServiceListState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? nonExistenServices = null,Object? isAuthStorageSecured = null,}) {
+  return _then(ServiceListStateLoaded(
+nonExistenServices: null == nonExistenServices ? _self._nonExistenServices : nonExistenServices // ignore: cast_nullable_to_non_nullable
+as List<TrackingServiceType>,isAuthStorageSecured: null == isAuthStorageSecured ? _self.isAuthStorageSecured : isAuthStorageSecured // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class ServiceListStateLoadingFailed with DiagnosticableTreeMixin implements ServiceListState {
+  const ServiceListStateLoadingFailed({this.error});
+  
+
+ final  StorageError? error;
+
+/// Create a copy of ServiceListState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ServiceListStateLoadingFailedCopyWith<ServiceListStateLoadingFailed> get copyWith => _$ServiceListStateLoadingFailedCopyWithImpl<ServiceListStateLoadingFailed>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'ServiceListState.loaded'))
-      ..add(DiagnosticsProperty('nonExistenServices', nonExistenServices))
-      ..add(DiagnosticsProperty('isAuthStorageSecured', isAuthStorageSecured));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ServiceListStateLoadedImpl &&
-            const DeepCollectionEquality()
-                .equals(other._nonExistenServices, _nonExistenServices) &&
-            (identical(other.isAuthStorageSecured, isAuthStorageSecured) ||
-                other.isAuthStorageSecured == isAuthStorageSecured));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_nonExistenServices),
-      isAuthStorageSecured);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ServiceListStateLoadedImplCopyWith<_$ServiceListStateLoadedImpl>
-      get copyWith => __$$ServiceListStateLoadedImplCopyWithImpl<
-          _$ServiceListStateLoadedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)
-        loaded,
-    required TResult Function(StorageError? error) loadingFailed,
-  }) {
-    return loaded(nonExistenServices, isAuthStorageSecured);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult? Function(StorageError? error)? loadingFailed,
-  }) {
-    return loaded?.call(nonExistenServices, isAuthStorageSecured);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult Function(StorageError? error)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(nonExistenServices, isAuthStorageSecured);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ServiceListStateInitial value) initial,
-    required TResult Function(ServiceListStateLoaded value) loaded,
-    required TResult Function(ServiceListStateLoadingFailed value)
-        loadingFailed,
-  }) {
-    return loaded(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ServiceListStateInitial value)? initial,
-    TResult? Function(ServiceListStateLoaded value)? loaded,
-    TResult? Function(ServiceListStateLoadingFailed value)? loadingFailed,
-  }) {
-    return loaded?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ServiceListStateInitial value)? initial,
-    TResult Function(ServiceListStateLoaded value)? loaded,
-    TResult Function(ServiceListStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'ServiceListState.loadingFailed'))
+    ..add(DiagnosticsProperty('error', error));
 }
 
-abstract class ServiceListStateLoaded implements ServiceListState {
-  const factory ServiceListStateLoaded(
-      {required final List<TrackingServiceType> nonExistenServices,
-      required final bool isAuthStorageSecured}) = _$ServiceListStateLoadedImpl;
-
-  List<TrackingServiceType> get nonExistenServices;
-  bool get isAuthStorageSecured;
-  @JsonKey(ignore: true)
-  _$$ServiceListStateLoadedImplCopyWith<_$ServiceListStateLoadedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceListStateLoadingFailed&&(identical(other.error, error) || other.error == error));
 }
 
-/// @nodoc
-abstract class _$$ServiceListStateLoadingFailedImplCopyWith<$Res> {
-  factory _$$ServiceListStateLoadingFailedImplCopyWith(
-          _$ServiceListStateLoadingFailedImpl value,
-          $Res Function(_$ServiceListStateLoadingFailedImpl) then) =
-      __$$ServiceListStateLoadingFailedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({StorageError? error});
 
-  $StorageErrorCopyWith<$Res>? get error;
+@override
+int get hashCode {
+    return Object.hash(runtimeType,error);
 }
 
-/// @nodoc
-class __$$ServiceListStateLoadingFailedImplCopyWithImpl<$Res>
-    extends _$ServiceListStateCopyWithImpl<$Res,
-        _$ServiceListStateLoadingFailedImpl>
-    implements _$$ServiceListStateLoadingFailedImplCopyWith<$Res> {
-  __$$ServiceListStateLoadingFailedImplCopyWithImpl(
-      _$ServiceListStateLoadingFailedImpl _value,
-      $Res Function(_$ServiceListStateLoadingFailedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? error = freezed,
-  }) {
-    return _then(_$ServiceListStateLoadingFailedImpl(
-      error: freezed == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as StorageError?,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $StorageErrorCopyWith<$Res>? get error {
-    if (_value.error == null) {
-      return null;
-    }
-
-    return $StorageErrorCopyWith<$Res>(_value.error!, (value) {
-      return _then(_value.copyWith(error: value));
-    });
-  }
-}
-
-/// @nodoc
-
-class _$ServiceListStateLoadingFailedImpl
-    with DiagnosticableTreeMixin
-    implements ServiceListStateLoadingFailed {
-  const _$ServiceListStateLoadingFailedImpl({this.error});
-
-  @override
-  final StorageError? error;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'ServiceListState.loadingFailed(error: $error)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties
-      ..add(DiagnosticsProperty('type', 'ServiceListState.loadingFailed'))
-      ..add(DiagnosticsProperty('error', error));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ServiceListStateLoadingFailedImpl &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ServiceListStateLoadingFailedImplCopyWith<
-          _$ServiceListStateLoadingFailedImpl>
-      get copyWith => __$$ServiceListStateLoadingFailedImplCopyWithImpl<
-          _$ServiceListStateLoadingFailedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)
-        loaded,
-    required TResult Function(StorageError? error) loadingFailed,
-  }) {
-    return loadingFailed(error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult? Function(StorageError? error)? loadingFailed,
-  }) {
-    return loadingFailed?.call(error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceType> nonExistenServices,
-            bool isAuthStorageSecured)?
-        loaded,
-    TResult Function(StorageError? error)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loadingFailed != null) {
-      return loadingFailed(error);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(ServiceListStateInitial value) initial,
-    required TResult Function(ServiceListStateLoaded value) loaded,
-    required TResult Function(ServiceListStateLoadingFailed value)
-        loadingFailed,
-  }) {
-    return loadingFailed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(ServiceListStateInitial value)? initial,
-    TResult? Function(ServiceListStateLoaded value)? loaded,
-    TResult? Function(ServiceListStateLoadingFailed value)? loadingFailed,
-  }) {
-    return loadingFailed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(ServiceListStateInitial value)? initial,
-    TResult Function(ServiceListStateLoaded value)? loaded,
-    TResult Function(ServiceListStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loadingFailed != null) {
-      return loadingFailed(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class ServiceListStateLoadingFailed implements ServiceListState {
-  const factory ServiceListStateLoadingFailed({final StorageError? error}) =
-      _$ServiceListStateLoadingFailedImpl;
 
-  StorageError? get error;
-  @JsonKey(ignore: true)
-  _$$ServiceListStateLoadingFailedImplCopyWith<
-          _$ServiceListStateLoadingFailedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $ServiceListStateLoadingFailedCopyWith<$Res> implements $ServiceListStateCopyWith<$Res> {
+  factory $ServiceListStateLoadingFailedCopyWith(ServiceListStateLoadingFailed value, $Res Function(ServiceListStateLoadingFailed) _then) = _$ServiceListStateLoadingFailedCopyWithImpl;
+@useResult
+$Res call({
+ StorageError? error
+});
+
+
+$StorageErrorCopyWith<$Res>? get error;
+
+}
+/// @nodoc
+class _$ServiceListStateLoadingFailedCopyWithImpl<$Res>
+    implements $ServiceListStateLoadingFailedCopyWith<$Res> {
+  _$ServiceListStateLoadingFailedCopyWithImpl(this._self, this._then);
+
+  final ServiceListStateLoadingFailed _self;
+  final $Res Function(ServiceListStateLoadingFailed) _then;
+
+/// Create a copy of ServiceListState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? error = freezed,}) {
+  return _then(ServiceListStateLoadingFailed(
+error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as StorageError?,
+  ));
+}
+
+/// Create a copy of ServiceListState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$StorageErrorCopyWith<$Res>? get error {
+    if (_self.error == null) {
+    return null;
+  }
+
+  return $StorageErrorCopyWith<$Res>(_self.error!, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
+}
+
+// dart format on

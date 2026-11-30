@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'app_cubit.dart';
@@ -9,646 +9,504 @@ part of 'app_cubit.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$AppState {
-  AppThemeType? get theme => throw _privateConstructorUsedError;
-  AppLocaleType? get locale => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(AppThemeType? theme, AppLocaleType? locale)
-        initial,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) loaded,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? changed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AppStateInitial value) initial,
-    required TResult Function(AppStateLoaded value) loaded,
-    required TResult Function(AppStateChanged value) changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AppStateInitial value)? initial,
-    TResult? Function(AppStateLoaded value)? loaded,
-    TResult? Function(AppStateChanged value)? changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AppStateInitial value)? initial,
-    TResult Function(AppStateLoaded value)? loaded,
-    TResult Function(AppStateChanged value)? changed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $AppStateCopyWith<AppState> get copyWith =>
-      throw _privateConstructorUsedError;
+ AppThemeType? get theme; AppLocaleType? get locale;
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AppStateCopyWith<AppState> get copyWith => _$AppStateCopyWithImpl<AppState>(this as AppState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as AppState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AppState&&(identical(other.theme, _this.theme) || other.theme == _this.theme)&&(identical(other.locale, _this.locale) || other.locale == _this.locale));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as AppState;
+  return Object.hash(runtimeType,_this.theme,_this.locale);
+}
+
+@override
+String toString() {
+  final _this = this as AppState;
+  return 'AppState(theme: ${_this.theme}, locale: ${_this.locale})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AppStateCopyWith<$Res> {
-  factory $AppStateCopyWith(AppState value, $Res Function(AppState) then) =
-      _$AppStateCopyWithImpl<$Res, AppState>;
-  @useResult
-  $Res call({AppThemeType theme, AppLocaleType locale});
+abstract mixin class $AppStateCopyWith<$Res>  {
+  factory $AppStateCopyWith(AppState value, $Res Function(AppState) _then) = _$AppStateCopyWithImpl;
+@useResult
+$Res call({
+ AppThemeType theme, AppLocaleType locale
+});
 
-  $AppThemeTypeCopyWith<$Res>? get theme;
-  $AppLocaleTypeCopyWith<$Res>? get locale;
+
+$AppThemeTypeCopyWith<$Res>? get theme;$AppLocaleTypeCopyWith<$Res>? get locale;
+
 }
-
 /// @nodoc
-class _$AppStateCopyWithImpl<$Res, $Val extends AppState>
+class _$AppStateCopyWithImpl<$Res>
     implements $AppStateCopyWith<$Res> {
-  _$AppStateCopyWithImpl(this._value, this._then);
+  _$AppStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final AppState _self;
+  final $Res Function(AppState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? theme = null,
-    Object? locale = null,
-  }) {
-    return _then(_value.copyWith(
-      theme: null == theme
-          ? _value.theme!
-          : theme // ignore: cast_nullable_to_non_nullable
-              as AppThemeType,
-      locale: null == locale
-          ? _value.locale!
-          : locale // ignore: cast_nullable_to_non_nullable
-              as AppLocaleType,
-    ) as $Val);
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? theme = null,Object? locale = null,}) {
+  return _then(_self.copyWith(
+theme: null == theme ? _self.theme! : theme // ignore: cast_nullable_to_non_nullable
+as AppThemeType,locale: null == locale ? _self.locale! : locale // ignore: cast_nullable_to_non_nullable
+as AppLocaleType,
+  ));
+}
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppThemeTypeCopyWith<$Res>? get theme {
+    if (_self.theme == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $AppThemeTypeCopyWith<$Res>? get theme {
-    if (_value.theme == null) {
-      return null;
-    }
-
-    return $AppThemeTypeCopyWith<$Res>(_value.theme!, (value) {
-      return _then(_value.copyWith(theme: value) as $Val);
-    });
+  return $AppThemeTypeCopyWith<$Res>(_self.theme!, (value) {
+    return _then(_self.copyWith(theme: value));
+  });
+}/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppLocaleTypeCopyWith<$Res>? get locale {
+    if (_self.locale == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $AppLocaleTypeCopyWith<$Res>? get locale {
-    if (_value.locale == null) {
-      return null;
-    }
+  return $AppLocaleTypeCopyWith<$Res>(_self.locale!, (value) {
+    return _then(_self.copyWith(locale: value));
+  });
+}
+}
 
-    return $AppLocaleTypeCopyWith<$Res>(_value.locale!, (value) {
-      return _then(_value.copyWith(locale: value) as $Val);
-    });
-  }
+
+/// Adds pattern-matching-related methods to [AppState].
+extension AppStatePatterns on AppState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( AppStateInitial value)?  initial,TResult Function( AppStateLoaded value)?  loaded,TResult Function( AppStateChanged value)?  changed,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case AppStateInitial() when initial != null:
+return initial(_that);case AppStateLoaded() when loaded != null:
+return loaded(_that);case AppStateChanged() when changed != null:
+return changed(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( AppStateInitial value)  initial,required TResult Function( AppStateLoaded value)  loaded,required TResult Function( AppStateChanged value)  changed,}){
+final _that = this;
+switch (_that) {
+case AppStateInitial():
+return initial(_that);case AppStateLoaded():
+return loaded(_that);case AppStateChanged():
+return changed(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( AppStateInitial value)?  initial,TResult? Function( AppStateLoaded value)?  loaded,TResult? Function( AppStateChanged value)?  changed,}){
+final _that = this;
+switch (_that) {
+case AppStateInitial() when initial != null:
+return initial(_that);case AppStateLoaded() when loaded != null:
+return loaded(_that);case AppStateChanged() when changed != null:
+return changed(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( AppThemeType? theme,  AppLocaleType? locale)?  initial,TResult Function( AppThemeType theme,  AppLocaleType locale)?  loaded,TResult Function( AppThemeType theme,  AppLocaleType locale)?  changed,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case AppStateInitial() when initial != null:
+return initial(_that.theme,_that.locale);case AppStateLoaded() when loaded != null:
+return loaded(_that.theme,_that.locale);case AppStateChanged() when changed != null:
+return changed(_that.theme,_that.locale);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( AppThemeType? theme,  AppLocaleType? locale)  initial,required TResult Function( AppThemeType theme,  AppLocaleType locale)  loaded,required TResult Function( AppThemeType theme,  AppLocaleType locale)  changed,}) {final _that = this;
+switch (_that) {
+case AppStateInitial():
+return initial(_that.theme,_that.locale);case AppStateLoaded():
+return loaded(_that.theme,_that.locale);case AppStateChanged():
+return changed(_that.theme,_that.locale);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( AppThemeType? theme,  AppLocaleType? locale)?  initial,TResult? Function( AppThemeType theme,  AppLocaleType locale)?  loaded,TResult? Function( AppThemeType theme,  AppLocaleType locale)?  changed,}) {final _that = this;
+switch (_that) {
+case AppStateInitial() when initial != null:
+return initial(_that.theme,_that.locale);case AppStateLoaded() when loaded != null:
+return loaded(_that.theme,_that.locale);case AppStateChanged() when changed != null:
+return changed(_that.theme,_that.locale);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$AppStateInitialImplCopyWith<$Res>
-    implements $AppStateCopyWith<$Res> {
-  factory _$$AppStateInitialImplCopyWith(_$AppStateInitialImpl value,
-          $Res Function(_$AppStateInitialImpl) then) =
-      __$$AppStateInitialImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({AppThemeType? theme, AppLocaleType? locale});
 
-  @override
-  $AppThemeTypeCopyWith<$Res>? get theme;
-  @override
-  $AppLocaleTypeCopyWith<$Res>? get locale;
+
+class AppStateInitial implements AppState {
+  const AppStateInitial({this.theme = null, this.locale = null});
+  
+
+@override@JsonKey() final  AppThemeType? theme;
+@override@JsonKey() final  AppLocaleType? locale;
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AppStateInitialCopyWith<AppStateInitial> get copyWith => _$AppStateInitialCopyWithImpl<AppStateInitial>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AppStateInitial&&(identical(other.theme, theme) || other.theme == theme)&&(identical(other.locale, locale) || other.locale == locale));
 }
 
-/// @nodoc
-class __$$AppStateInitialImplCopyWithImpl<$Res>
-    extends _$AppStateCopyWithImpl<$Res, _$AppStateInitialImpl>
-    implements _$$AppStateInitialImplCopyWith<$Res> {
-  __$$AppStateInitialImplCopyWithImpl(
-      _$AppStateInitialImpl _value, $Res Function(_$AppStateInitialImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? theme = freezed,
-    Object? locale = freezed,
-  }) {
-    return _then(_$AppStateInitialImpl(
-      theme: freezed == theme
-          ? _value.theme
-          : theme // ignore: cast_nullable_to_non_nullable
-              as AppThemeType?,
-      locale: freezed == locale
-          ? _value.locale
-          : locale // ignore: cast_nullable_to_non_nullable
-              as AppLocaleType?,
-    ));
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,theme,locale);
 }
 
-/// @nodoc
-
-class _$AppStateInitialImpl implements AppStateInitial {
-  const _$AppStateInitialImpl({this.theme = null, this.locale = null});
-
-  @override
-  @JsonKey()
-  final AppThemeType? theme;
-  @override
-  @JsonKey()
-  final AppLocaleType? locale;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'AppState.initial(theme: $theme, locale: $locale)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AppStateInitialImpl &&
-            (identical(other.theme, theme) || other.theme == theme) &&
-            (identical(other.locale, locale) || other.locale == locale));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, theme, locale);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AppStateInitialImplCopyWith<_$AppStateInitialImpl> get copyWith =>
-      __$$AppStateInitialImplCopyWithImpl<_$AppStateInitialImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(AppThemeType? theme, AppLocaleType? locale)
-        initial,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) loaded,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) changed,
-  }) {
-    return initial(theme, locale);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? changed,
-  }) {
-    return initial?.call(theme, locale);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? changed,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(theme, locale);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AppStateInitial value) initial,
-    required TResult Function(AppStateLoaded value) loaded,
-    required TResult Function(AppStateChanged value) changed,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AppStateInitial value)? initial,
-    TResult? Function(AppStateLoaded value)? loaded,
-    TResult? Function(AppStateChanged value)? changed,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AppStateInitial value)? initial,
-    TResult Function(AppStateLoaded value)? loaded,
-    TResult Function(AppStateChanged value)? changed,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class AppStateInitial implements AppState {
-  const factory AppStateInitial(
-      {final AppThemeType? theme,
-      final AppLocaleType? locale}) = _$AppStateInitialImpl;
 
-  @override
-  AppThemeType? get theme;
-  @override
-  AppLocaleType? get locale;
-  @override
-  @JsonKey(ignore: true)
-  _$$AppStateInitialImplCopyWith<_$AppStateInitialImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$AppStateLoadedImplCopyWith<$Res>
-    implements $AppStateCopyWith<$Res> {
-  factory _$$AppStateLoadedImplCopyWith(_$AppStateLoadedImpl value,
-          $Res Function(_$AppStateLoadedImpl) then) =
-      __$$AppStateLoadedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({AppThemeType theme, AppLocaleType locale});
+abstract mixin class $AppStateInitialCopyWith<$Res> implements $AppStateCopyWith<$Res> {
+  factory $AppStateInitialCopyWith(AppStateInitial value, $Res Function(AppStateInitial) _then) = _$AppStateInitialCopyWithImpl;
+@override @useResult
+$Res call({
+ AppThemeType? theme, AppLocaleType? locale
+});
 
-  @override
-  $AppThemeTypeCopyWith<$Res> get theme;
-  @override
-  $AppLocaleTypeCopyWith<$Res> get locale;
+
+@override $AppThemeTypeCopyWith<$Res>? get theme;@override $AppLocaleTypeCopyWith<$Res>? get locale;
+
+}
+/// @nodoc
+class _$AppStateInitialCopyWithImpl<$Res>
+    implements $AppStateInitialCopyWith<$Res> {
+  _$AppStateInitialCopyWithImpl(this._self, this._then);
+
+  final AppStateInitial _self;
+  final $Res Function(AppStateInitial) _then;
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? theme = freezed,Object? locale = freezed,}) {
+  return _then(AppStateInitial(
+theme: freezed == theme ? _self.theme : theme // ignore: cast_nullable_to_non_nullable
+as AppThemeType?,locale: freezed == locale ? _self.locale : locale // ignore: cast_nullable_to_non_nullable
+as AppLocaleType?,
+  ));
 }
 
-/// @nodoc
-class __$$AppStateLoadedImplCopyWithImpl<$Res>
-    extends _$AppStateCopyWithImpl<$Res, _$AppStateLoadedImpl>
-    implements _$$AppStateLoadedImplCopyWith<$Res> {
-  __$$AppStateLoadedImplCopyWithImpl(
-      _$AppStateLoadedImpl _value, $Res Function(_$AppStateLoadedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? theme = null,
-    Object? locale = null,
-  }) {
-    return _then(_$AppStateLoadedImpl(
-      theme: null == theme
-          ? _value.theme
-          : theme // ignore: cast_nullable_to_non_nullable
-              as AppThemeType,
-      locale: null == locale
-          ? _value.locale
-          : locale // ignore: cast_nullable_to_non_nullable
-              as AppLocaleType,
-    ));
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppThemeTypeCopyWith<$Res>? get theme {
+    if (_self.theme == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $AppThemeTypeCopyWith<$Res> get theme {
-    return $AppThemeTypeCopyWith<$Res>(_value.theme, (value) {
-      return _then(_value.copyWith(theme: value));
-    });
+  return $AppThemeTypeCopyWith<$Res>(_self.theme!, (value) {
+    return _then(_self.copyWith(theme: value));
+  });
+}/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppLocaleTypeCopyWith<$Res>? get locale {
+    if (_self.locale == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $AppLocaleTypeCopyWith<$Res> get locale {
-    return $AppLocaleTypeCopyWith<$Res>(_value.locale, (value) {
-      return _then(_value.copyWith(locale: value));
-    });
-  }
+  return $AppLocaleTypeCopyWith<$Res>(_self.locale!, (value) {
+    return _then(_self.copyWith(locale: value));
+  });
+}
 }
 
 /// @nodoc
 
-class _$AppStateLoadedImpl implements AppStateLoaded {
-  const _$AppStateLoadedImpl({required this.theme, required this.locale});
 
-  @override
-  final AppThemeType theme;
-  @override
-  final AppLocaleType locale;
+class AppStateLoaded implements AppState {
+  const AppStateLoaded({required this.theme, required this.locale});
+  
 
-  @override
-  String toString() {
+@override final  AppThemeType theme;
+@override final  AppLocaleType locale;
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AppStateLoadedCopyWith<AppStateLoaded> get copyWith => _$AppStateLoadedCopyWithImpl<AppStateLoaded>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AppStateLoaded&&(identical(other.theme, theme) || other.theme == theme)&&(identical(other.locale, locale) || other.locale == locale));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,theme,locale);
+}
+
+@override
+String toString() {
     return 'AppState.loaded(theme: $theme, locale: $locale)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AppStateLoadedImpl &&
-            (identical(other.theme, theme) || other.theme == theme) &&
-            (identical(other.locale, locale) || other.locale == locale));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, theme, locale);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AppStateLoadedImplCopyWith<_$AppStateLoadedImpl> get copyWith =>
-      __$$AppStateLoadedImplCopyWithImpl<_$AppStateLoadedImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(AppThemeType? theme, AppLocaleType? locale)
-        initial,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) loaded,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) changed,
-  }) {
-    return loaded(theme, locale);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? changed,
-  }) {
-    return loaded?.call(theme, locale);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? changed,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(theme, locale);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AppStateInitial value) initial,
-    required TResult Function(AppStateLoaded value) loaded,
-    required TResult Function(AppStateChanged value) changed,
-  }) {
-    return loaded(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AppStateInitial value)? initial,
-    TResult? Function(AppStateLoaded value)? loaded,
-    TResult? Function(AppStateChanged value)? changed,
-  }) {
-    return loaded?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AppStateInitial value)? initial,
-    TResult Function(AppStateLoaded value)? loaded,
-    TResult Function(AppStateChanged value)? changed,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class AppStateLoaded implements AppState {
-  const factory AppStateLoaded(
-      {required final AppThemeType theme,
-      required final AppLocaleType locale}) = _$AppStateLoadedImpl;
 
-  @override
-  AppThemeType get theme;
-  @override
-  AppLocaleType get locale;
-  @override
-  @JsonKey(ignore: true)
-  _$$AppStateLoadedImplCopyWith<_$AppStateLoadedImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$AppStateChangedImplCopyWith<$Res>
-    implements $AppStateCopyWith<$Res> {
-  factory _$$AppStateChangedImplCopyWith(_$AppStateChangedImpl value,
-          $Res Function(_$AppStateChangedImpl) then) =
-      __$$AppStateChangedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({AppThemeType theme, AppLocaleType locale});
+abstract mixin class $AppStateLoadedCopyWith<$Res> implements $AppStateCopyWith<$Res> {
+  factory $AppStateLoadedCopyWith(AppStateLoaded value, $Res Function(AppStateLoaded) _then) = _$AppStateLoadedCopyWithImpl;
+@override @useResult
+$Res call({
+ AppThemeType theme, AppLocaleType locale
+});
 
-  @override
-  $AppThemeTypeCopyWith<$Res> get theme;
-  @override
-  $AppLocaleTypeCopyWith<$Res> get locale;
+
+@override $AppThemeTypeCopyWith<$Res> get theme;@override $AppLocaleTypeCopyWith<$Res> get locale;
+
+}
+/// @nodoc
+class _$AppStateLoadedCopyWithImpl<$Res>
+    implements $AppStateLoadedCopyWith<$Res> {
+  _$AppStateLoadedCopyWithImpl(this._self, this._then);
+
+  final AppStateLoaded _self;
+  final $Res Function(AppStateLoaded) _then;
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? theme = null,Object? locale = null,}) {
+  return _then(AppStateLoaded(
+theme: null == theme ? _self.theme : theme // ignore: cast_nullable_to_non_nullable
+as AppThemeType,locale: null == locale ? _self.locale : locale // ignore: cast_nullable_to_non_nullable
+as AppLocaleType,
+  ));
 }
 
-/// @nodoc
-class __$$AppStateChangedImplCopyWithImpl<$Res>
-    extends _$AppStateCopyWithImpl<$Res, _$AppStateChangedImpl>
-    implements _$$AppStateChangedImplCopyWith<$Res> {
-  __$$AppStateChangedImplCopyWithImpl(
-      _$AppStateChangedImpl _value, $Res Function(_$AppStateChangedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? theme = null,
-    Object? locale = null,
-  }) {
-    return _then(_$AppStateChangedImpl(
-      theme: null == theme
-          ? _value.theme
-          : theme // ignore: cast_nullable_to_non_nullable
-              as AppThemeType,
-      locale: null == locale
-          ? _value.locale
-          : locale // ignore: cast_nullable_to_non_nullable
-              as AppLocaleType,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $AppThemeTypeCopyWith<$Res> get theme {
-    return $AppThemeTypeCopyWith<$Res>(_value.theme, (value) {
-      return _then(_value.copyWith(theme: value));
-    });
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $AppLocaleTypeCopyWith<$Res> get locale {
-    return $AppLocaleTypeCopyWith<$Res>(_value.locale, (value) {
-      return _then(_value.copyWith(locale: value));
-    });
-  }
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppThemeTypeCopyWith<$Res> get theme {
+  
+  return $AppThemeTypeCopyWith<$Res>(_self.theme, (value) {
+    return _then(_self.copyWith(theme: value));
+  });
+}/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppLocaleTypeCopyWith<$Res> get locale {
+  
+  return $AppLocaleTypeCopyWith<$Res>(_self.locale, (value) {
+    return _then(_self.copyWith(locale: value));
+  });
+}
 }
 
 /// @nodoc
 
-class _$AppStateChangedImpl implements AppStateChanged {
-  const _$AppStateChangedImpl({required this.theme, required this.locale});
 
-  @override
-  final AppThemeType theme;
-  @override
-  final AppLocaleType locale;
+class AppStateChanged implements AppState {
+  const AppStateChanged({required this.theme, required this.locale});
+  
 
-  @override
-  String toString() {
+@override final  AppThemeType theme;
+@override final  AppLocaleType locale;
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AppStateChangedCopyWith<AppStateChanged> get copyWith => _$AppStateChangedCopyWithImpl<AppStateChanged>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AppStateChanged&&(identical(other.theme, theme) || other.theme == theme)&&(identical(other.locale, locale) || other.locale == locale));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,theme,locale);
+}
+
+@override
+String toString() {
     return 'AppState.changed(theme: $theme, locale: $locale)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AppStateChangedImpl &&
-            (identical(other.theme, theme) || other.theme == theme) &&
-            (identical(other.locale, locale) || other.locale == locale));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, theme, locale);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AppStateChangedImplCopyWith<_$AppStateChangedImpl> get copyWith =>
-      __$$AppStateChangedImplCopyWithImpl<_$AppStateChangedImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(AppThemeType? theme, AppLocaleType? locale)
-        initial,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) loaded,
-    required TResult Function(AppThemeType theme, AppLocaleType locale) changed,
-  }) {
-    return changed(theme, locale);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult? Function(AppThemeType theme, AppLocaleType locale)? changed,
-  }) {
-    return changed?.call(theme, locale);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(AppThemeType? theme, AppLocaleType? locale)? initial,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? loaded,
-    TResult Function(AppThemeType theme, AppLocaleType locale)? changed,
-    required TResult orElse(),
-  }) {
-    if (changed != null) {
-      return changed(theme, locale);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AppStateInitial value) initial,
-    required TResult Function(AppStateLoaded value) loaded,
-    required TResult Function(AppStateChanged value) changed,
-  }) {
-    return changed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AppStateInitial value)? initial,
-    TResult? Function(AppStateLoaded value)? loaded,
-    TResult? Function(AppStateChanged value)? changed,
-  }) {
-    return changed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AppStateInitial value)? initial,
-    TResult Function(AppStateLoaded value)? loaded,
-    TResult Function(AppStateChanged value)? changed,
-    required TResult orElse(),
-  }) {
-    if (changed != null) {
-      return changed(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class AppStateChanged implements AppState {
-  const factory AppStateChanged(
-      {required final AppThemeType theme,
-      required final AppLocaleType locale}) = _$AppStateChangedImpl;
 
-  @override
-  AppThemeType get theme;
-  @override
-  AppLocaleType get locale;
-  @override
-  @JsonKey(ignore: true)
-  _$$AppStateChangedImplCopyWith<_$AppStateChangedImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $AppStateChangedCopyWith<$Res> implements $AppStateCopyWith<$Res> {
+  factory $AppStateChangedCopyWith(AppStateChanged value, $Res Function(AppStateChanged) _then) = _$AppStateChangedCopyWithImpl;
+@override @useResult
+$Res call({
+ AppThemeType theme, AppLocaleType locale
+});
+
+
+@override $AppThemeTypeCopyWith<$Res> get theme;@override $AppLocaleTypeCopyWith<$Res> get locale;
+
+}
+/// @nodoc
+class _$AppStateChangedCopyWithImpl<$Res>
+    implements $AppStateChangedCopyWith<$Res> {
+  _$AppStateChangedCopyWithImpl(this._self, this._then);
+
+  final AppStateChanged _self;
+  final $Res Function(AppStateChanged) _then;
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? theme = null,Object? locale = null,}) {
+  return _then(AppStateChanged(
+theme: null == theme ? _self.theme : theme // ignore: cast_nullable_to_non_nullable
+as AppThemeType,locale: null == locale ? _self.locale : locale // ignore: cast_nullable_to_non_nullable
+as AppLocaleType,
+  ));
+}
+
+/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppThemeTypeCopyWith<$Res> get theme {
+  
+  return $AppThemeTypeCopyWith<$Res>(_self.theme, (value) {
+    return _then(_self.copyWith(theme: value));
+  });
+}/// Create a copy of AppState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AppLocaleTypeCopyWith<$Res> get locale {
+  
+  return $AppLocaleTypeCopyWith<$Res>(_self.locale, (value) {
+    return _then(_self.copyWith(locale: value));
+  });
+}
+}
+
+// dart format on

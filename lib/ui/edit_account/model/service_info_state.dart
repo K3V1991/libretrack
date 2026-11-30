@@ -26,7 +26,7 @@ import 'package:libretrack/core/storage/storage_result.dart';
 part 'service_info_state.freezed.dart';
 
 @freezed
-class ServiceInfoState with _$ServiceInfoState {
+abstract class ServiceInfoState with _$ServiceInfoState {
   const factory ServiceInfoState.initial() = _ServiceInfoStateInitial;
 
   const factory ServiceInfoState.loaded({

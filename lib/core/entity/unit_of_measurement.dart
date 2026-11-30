@@ -22,7 +22,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'unit_of_measurement.freezed.dart';
 
 @freezed
-class UnitOfMeasurement with _$UnitOfMeasurement {
+abstract class UnitOfMeasurement with _$UnitOfMeasurement {
   const factory UnitOfMeasurement({
     required double value,
     required Measurement measurement,

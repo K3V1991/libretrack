@@ -21,6 +21,7 @@ import 'package:libretrack/core/entity/entity.dart';
 import 'package:libretrack/ui/parcel_details/model/parcel_error_banner_state.dart';
 
 import 'parcel_details_cubit.dart';
+import 'package:libretrack/ui/parcel_details/model/parcel_details_state.dart';
 
 class ParcelErrorBannerCubit extends Cubit<ParcelErrorBannerState> {
   ParcelErrorBannerCubit()

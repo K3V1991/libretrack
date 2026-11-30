@@ -1,3 +1,9 @@
+### Version 1.8.3 (2026-11-30)
+
+- Upgrade CI and generated code to Flutter 3.50.0 / Dart 3.13
+- Modernize code generators (freezed 4, injectable 3, json_serializable 6.15) and drop `floor_generator`
+- Fix test dependencies by overriding `test_api` to 0.7.15
+
 ### Version 1.8.2 (2026-11-30)
 
 - Pin Flutter 3.38.7 consistently in build, test and release CI

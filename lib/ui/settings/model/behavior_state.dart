@@ -24,7 +24,7 @@ import 'package:libretrack/core/settings/model.dart';
 part 'behavior_state.freezed.dart';
 
 @freezed
-class BehaviorState with _$BehaviorState {
+abstract class BehaviorState with _$BehaviorState {
   const factory BehaviorState.initial({
     @Default(null) BehaviorInfo? info,
   }) = BehaviorStateInitial;
@@ -51,7 +51,7 @@ class BehaviorState with _$BehaviorState {
 }
 
 @freezed
-class BehaviorInfo with _$BehaviorInfo {
+abstract class BehaviorInfo with _$BehaviorInfo {
   const factory BehaviorInfo({
     required TrackingFreqLimit trackingLimit,
     required bool autoTracking,

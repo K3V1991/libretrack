@@ -34,7 +34,7 @@ import '../transaction_id_generator.dart';
 part 'tracking_task.freezed.dart';
 
 @freezed
-class TrackingTaskState with _$TrackingTaskState {
+abstract class TrackingTaskState with _$TrackingTaskState {
   const factory TrackingTaskState.loading({
     required List<TrackingInfo> trackingInfoList,
   }) = TrackingTaskStateLoading;
@@ -55,7 +55,7 @@ class TrackingTaskState with _$TrackingTaskState {
 }
 
 @freezed
-class TrackingTaskResult with _$TrackingTaskResult {
+abstract class TrackingTaskResult with _$TrackingTaskResult {
   const factory TrackingTaskResult({
     required TrackNumberService trackService,
     required ShipmentInfo info,
@@ -65,7 +65,7 @@ class TrackingTaskResult with _$TrackingTaskResult {
 }
 
 @freezed
-class TrackingTaskParams with _$TrackingTaskParams {
+abstract class TrackingTaskParams with _$TrackingTaskParams {
   const factory TrackingTaskParams({
     Locale? locale,
   }) = _TrackingTaskParams;
@@ -594,7 +594,7 @@ class _BuildRequestResult {
 }
 
 @freezed
-class _FailedRequest with _$FailedRequest {
+abstract class _FailedRequest with _$FailedRequest {
   const factory _FailedRequest({
     required TransactionId id,
     required TrackNumberService trackService,
@@ -603,7 +603,7 @@ class _FailedRequest with _$FailedRequest {
 }
 
 @freezed
-class _FailedRequestReason with _$FailedRequestReason {
+abstract class _FailedRequestReason with _$FailedRequestReason {
   const factory _FailedRequestReason.missingService() =
       _FailedRequestMissingService;
   const factory _FailedRequestReason.missingAuthData() =

@@ -30,7 +30,7 @@ abstract class Parser {
 }
 
 @freezed
-class ParseResult with _$ParseResult {
+abstract class ParseResult with _$ParseResult {
   const factory ParseResult({
     required ShipmentInfo info,
     required List<ShipmentActivityInfo> activity,
@@ -43,7 +43,7 @@ class ParseResult with _$ParseResult {
 }
 
 @freezed
-class ParseError with _$ParseError {
+abstract class ParseError with _$ParseError {
   const factory ParseError.format(String message) = ParseErrorFormat;
 
   const factory ParseError.serviceTemporary({

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'dimensions.dart';
@@ -9,211 +9,344 @@ part of 'dimensions.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$Dimensions {
-  UnitOfMeasurement get width => throw _privateConstructorUsedError;
-  UnitOfMeasurement get height => throw _privateConstructorUsedError;
-  UnitOfMeasurement get length => throw _privateConstructorUsedError;
+mixin _$Dimensions implements DiagnosticableTreeMixin {
 
-  @JsonKey(ignore: true)
-  $DimensionsCopyWith<Dimensions> get copyWith =>
-      throw _privateConstructorUsedError;
+ UnitOfMeasurement get width; UnitOfMeasurement get height; UnitOfMeasurement get length;
+/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DimensionsCopyWith<Dimensions> get copyWith => _$DimensionsCopyWithImpl<Dimensions>(this as Dimensions, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as Dimensions;
+  properties
+    ..add(DiagnosticsProperty('type', 'Dimensions'))
+    ..add(DiagnosticsProperty('width', _this.width))..add(DiagnosticsProperty('height', _this.height))..add(DiagnosticsProperty('length', _this.length));
+}
+
+@override
+bool operator ==(Object other) {
+  final _this = this as Dimensions;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Dimensions&&(identical(other.width, _this.width) || other.width == _this.width)&&(identical(other.height, _this.height) || other.height == _this.height)&&(identical(other.length, _this.length) || other.length == _this.length));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as Dimensions;
+  return Object.hash(runtimeType,_this.width,_this.height,_this.length);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+  final _this = this as Dimensions;
+  return 'Dimensions(width: ${_this.width}, height: ${_this.height}, length: ${_this.length})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DimensionsCopyWith<$Res> {
-  factory $DimensionsCopyWith(
-          Dimensions value, $Res Function(Dimensions) then) =
-      _$DimensionsCopyWithImpl<$Res, Dimensions>;
-  @useResult
-  $Res call(
-      {UnitOfMeasurement width,
-      UnitOfMeasurement height,
-      UnitOfMeasurement length});
+abstract mixin class $DimensionsCopyWith<$Res>  {
+  factory $DimensionsCopyWith(Dimensions value, $Res Function(Dimensions) _then) = _$DimensionsCopyWithImpl;
+@useResult
+$Res call({
+ UnitOfMeasurement width, UnitOfMeasurement height, UnitOfMeasurement length
+});
 
-  $UnitOfMeasurementCopyWith<$Res> get width;
-  $UnitOfMeasurementCopyWith<$Res> get height;
-  $UnitOfMeasurementCopyWith<$Res> get length;
+
+$UnitOfMeasurementCopyWith<$Res> get width;$UnitOfMeasurementCopyWith<$Res> get height;$UnitOfMeasurementCopyWith<$Res> get length;
+
 }
-
 /// @nodoc
-class _$DimensionsCopyWithImpl<$Res, $Val extends Dimensions>
+class _$DimensionsCopyWithImpl<$Res>
     implements $DimensionsCopyWith<$Res> {
-  _$DimensionsCopyWithImpl(this._value, this._then);
+  _$DimensionsCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Dimensions _self;
+  final $Res Function(Dimensions) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? width = null,
-    Object? height = null,
-    Object? length = null,
-  }) {
-    return _then(_value.copyWith(
-      width: null == width
-          ? _value.width
-          : width // ignore: cast_nullable_to_non_nullable
-              as UnitOfMeasurement,
-      height: null == height
-          ? _value.height
-          : height // ignore: cast_nullable_to_non_nullable
-              as UnitOfMeasurement,
-      length: null == length
-          ? _value.length
-          : length // ignore: cast_nullable_to_non_nullable
-              as UnitOfMeasurement,
-    ) as $Val);
-  }
+/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? width = null,Object? height = null,Object? length = null,}) {
+  return _then(Dimensions(
+width: null == width ? _self.width : width // ignore: cast_nullable_to_non_nullable
+as UnitOfMeasurement,height: null == height ? _self.height : height // ignore: cast_nullable_to_non_nullable
+as UnitOfMeasurement,length: null == length ? _self.length : length // ignore: cast_nullable_to_non_nullable
+as UnitOfMeasurement,
+  ));
+}
+/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnitOfMeasurementCopyWith<$Res> get width {
+  
+  return $UnitOfMeasurementCopyWith<$Res>(_self.width, (value) {
+    return _then(_self.copyWith(width: value));
+  });
+}/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnitOfMeasurementCopyWith<$Res> get height {
+  
+  return $UnitOfMeasurementCopyWith<$Res>(_self.height, (value) {
+    return _then(_self.copyWith(height: value));
+  });
+}/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnitOfMeasurementCopyWith<$Res> get length {
+  
+  return $UnitOfMeasurementCopyWith<$Res>(_self.length, (value) {
+    return _then(_self.copyWith(length: value));
+  });
+}
+}
 
-  @override
-  @pragma('vm:prefer-inline')
-  $UnitOfMeasurementCopyWith<$Res> get width {
-    return $UnitOfMeasurementCopyWith<$Res>(_value.width, (value) {
-      return _then(_value.copyWith(width: value) as $Val);
-    });
-  }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $UnitOfMeasurementCopyWith<$Res> get height {
-    return $UnitOfMeasurementCopyWith<$Res>(_value.height, (value) {
-      return _then(_value.copyWith(height: value) as $Val);
-    });
-  }
+/// Adds pattern-matching-related methods to [Dimensions].
+extension DimensionsPatterns on Dimensions {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
 
-  @override
-  @pragma('vm:prefer-inline')
-  $UnitOfMeasurementCopyWith<$Res> get length {
-    return $UnitOfMeasurementCopyWith<$Res>(_value.length, (value) {
-      return _then(_value.copyWith(length: value) as $Val);
-    });
-  }
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Dimensions value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Dimensions() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Dimensions value)  $default,){
+final _that = this;
+switch (_that) {
+case _Dimensions():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Dimensions value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Dimensions() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( UnitOfMeasurement width,  UnitOfMeasurement height,  UnitOfMeasurement length)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Dimensions() when $default != null:
+return $default(_that.width,_that.height,_that.length);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( UnitOfMeasurement width,  UnitOfMeasurement height,  UnitOfMeasurement length)  $default,) {final _that = this;
+switch (_that) {
+case _Dimensions():
+return $default(_that.width,_that.height,_that.length);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( UnitOfMeasurement width,  UnitOfMeasurement height,  UnitOfMeasurement length)?  $default,) {final _that = this;
+switch (_that) {
+case _Dimensions() when $default != null:
+return $default(_that.width,_that.height,_that.length);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$DimensionsImplCopyWith<$Res>
-    implements $DimensionsCopyWith<$Res> {
-  factory _$$DimensionsImplCopyWith(
-          _$DimensionsImpl value, $Res Function(_$DimensionsImpl) then) =
-      __$$DimensionsImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {UnitOfMeasurement width,
-      UnitOfMeasurement height,
-      UnitOfMeasurement length});
 
-  @override
-  $UnitOfMeasurementCopyWith<$Res> get width;
-  @override
-  $UnitOfMeasurementCopyWith<$Res> get height;
-  @override
-  $UnitOfMeasurementCopyWith<$Res> get length;
-}
 
-/// @nodoc
-class __$$DimensionsImplCopyWithImpl<$Res>
-    extends _$DimensionsCopyWithImpl<$Res, _$DimensionsImpl>
-    implements _$$DimensionsImplCopyWith<$Res> {
-  __$$DimensionsImplCopyWithImpl(
-      _$DimensionsImpl _value, $Res Function(_$DimensionsImpl) _then)
-      : super(_value, _then);
+class _Dimensions with DiagnosticableTreeMixin implements Dimensions {
+  const _Dimensions({required this.width, required this.height, required this.length});
+  
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? width = null,
-    Object? height = null,
-    Object? length = null,
-  }) {
-    return _then(_$DimensionsImpl(
-      width: null == width
-          ? _value.width
-          : width // ignore: cast_nullable_to_non_nullable
-              as UnitOfMeasurement,
-      height: null == height
-          ? _value.height
-          : height // ignore: cast_nullable_to_non_nullable
-              as UnitOfMeasurement,
-      length: null == length
-          ? _value.length
-          : length // ignore: cast_nullable_to_non_nullable
-              as UnitOfMeasurement,
-    ));
-  }
-}
+@override final  UnitOfMeasurement width;
+@override final  UnitOfMeasurement height;
+@override final  UnitOfMeasurement length;
 
-/// @nodoc
+/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DimensionsCopyWith<_Dimensions> get copyWith => __$DimensionsCopyWithImpl<_Dimensions>(this, _$identity);
 
-class _$DimensionsImpl with DiagnosticableTreeMixin implements _Dimensions {
-  const _$DimensionsImpl(
-      {required this.width, required this.height, required this.length});
 
-  @override
-  final UnitOfMeasurement width;
-  @override
-  final UnitOfMeasurement height;
-  @override
-  final UnitOfMeasurement length;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
-    return 'Dimensions(width: $width, height: $height, length: $length)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'Dimensions'))
-      ..add(DiagnosticsProperty('width', width))
-      ..add(DiagnosticsProperty('height', height))
-      ..add(DiagnosticsProperty('length', length));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DimensionsImpl &&
-            (identical(other.width, width) || other.width == width) &&
-            (identical(other.height, height) || other.height == height) &&
-            (identical(other.length, length) || other.length == length));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, width, height, length);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DimensionsImplCopyWith<_$DimensionsImpl> get copyWith =>
-      __$$DimensionsImplCopyWithImpl<_$DimensionsImpl>(this, _$identity);
+    ..add(DiagnosticsProperty('type', 'Dimensions'))
+    ..add(DiagnosticsProperty('width', width))..add(DiagnosticsProperty('height', height))..add(DiagnosticsProperty('length', length));
 }
 
-abstract class _Dimensions implements Dimensions {
-  const factory _Dimensions(
-      {required final UnitOfMeasurement width,
-      required final UnitOfMeasurement height,
-      required final UnitOfMeasurement length}) = _$DimensionsImpl;
-
-  @override
-  UnitOfMeasurement get width;
-  @override
-  UnitOfMeasurement get height;
-  @override
-  UnitOfMeasurement get length;
-  @override
-  @JsonKey(ignore: true)
-  _$$DimensionsImplCopyWith<_$DimensionsImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Dimensions&&(identical(other.width, width) || other.width == width)&&(identical(other.height, height) || other.height == height)&&(identical(other.length, length) || other.length == length));
 }
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,width,height,length);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'Dimensions(width: $width, height: $height, length: $length)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DimensionsCopyWith<$Res> implements $DimensionsCopyWith<$Res> {
+  factory _$DimensionsCopyWith(_Dimensions value, $Res Function(_Dimensions) _then) = __$DimensionsCopyWithImpl;
+@override @useResult
+$Res call({
+ UnitOfMeasurement width, UnitOfMeasurement height, UnitOfMeasurement length
+});
+
+
+@override $UnitOfMeasurementCopyWith<$Res> get width;@override $UnitOfMeasurementCopyWith<$Res> get height;@override $UnitOfMeasurementCopyWith<$Res> get length;
+
+}
+/// @nodoc
+class __$DimensionsCopyWithImpl<$Res>
+    implements _$DimensionsCopyWith<$Res> {
+  __$DimensionsCopyWithImpl(this._self, this._then);
+
+  final _Dimensions _self;
+  final $Res Function(_Dimensions) _then;
+
+/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? width = null,Object? height = null,Object? length = null,}) {
+  return _then(_Dimensions(
+width: null == width ? _self.width : width // ignore: cast_nullable_to_non_nullable
+as UnitOfMeasurement,height: null == height ? _self.height : height // ignore: cast_nullable_to_non_nullable
+as UnitOfMeasurement,length: null == length ? _self.length : length // ignore: cast_nullable_to_non_nullable
+as UnitOfMeasurement,
+  ));
+}
+
+/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnitOfMeasurementCopyWith<$Res> get width {
+  
+  return $UnitOfMeasurementCopyWith<$Res>(_self.width, (value) {
+    return _then(_self.copyWith(width: value));
+  });
+}/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnitOfMeasurementCopyWith<$Res> get height {
+  
+  return $UnitOfMeasurementCopyWith<$Res>(_self.height, (value) {
+    return _then(_self.copyWith(height: value));
+  });
+}/// Create a copy of Dimensions
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$UnitOfMeasurementCopyWith<$Res> get length {
+  
+  return $UnitOfMeasurementCopyWith<$Res>(_self.length, (value) {
+    return _then(_self.copyWith(length: value));
+  });
+}
+}
+
+// dart format on

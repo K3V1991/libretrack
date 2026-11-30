@@ -26,7 +26,7 @@ import 'parcel_info.dart';
 part 'parcel_details_state.freezed.dart';
 
 @freezed
-class ParcelDetailsState with _$ParcelDetailsState {
+abstract class ParcelDetailsState with _$ParcelDetailsState {
   const factory ParcelDetailsState.initial() = ParcelDetailsStateInitial;
 
   const factory ParcelDetailsState.notFound({

@@ -22,7 +22,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'currency.freezed.dart';
 
 @freezed
-class Currency with _$Currency {
+abstract class Currency with _$Currency {
   const factory Currency(
     double value,
     String currencyCode,

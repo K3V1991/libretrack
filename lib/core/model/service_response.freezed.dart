@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'service_response.dart';
@@ -9,178 +9,290 @@ part of 'service_response.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$ServiceResponse {
-  TransactionId get transactionId => throw _privateConstructorUsedError;
-  int get statusCode => throw _privateConstructorUsedError;
-  String get payload => throw _privateConstructorUsedError;
+mixin _$ServiceResponse implements DiagnosticableTreeMixin {
 
-  @JsonKey(ignore: true)
-  $ServiceResponseCopyWith<ServiceResponse> get copyWith =>
-      throw _privateConstructorUsedError;
+ TransactionId get transactionId; int get statusCode; String get payload;
+/// Create a copy of ServiceResponse
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ServiceResponseCopyWith<ServiceResponse> get copyWith => _$ServiceResponseCopyWithImpl<ServiceResponse>(this as ServiceResponse, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as ServiceResponse;
+  properties
+    ..add(DiagnosticsProperty('type', 'ServiceResponse'))
+    ..add(DiagnosticsProperty('transactionId', _this.transactionId))..add(DiagnosticsProperty('statusCode', _this.statusCode))..add(DiagnosticsProperty('payload', _this.payload));
+}
+
+@override
+bool operator ==(Object other) {
+  final _this = this as ServiceResponse;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ServiceResponse&&(identical(other.transactionId, _this.transactionId) || other.transactionId == _this.transactionId)&&(identical(other.statusCode, _this.statusCode) || other.statusCode == _this.statusCode)&&(identical(other.payload, _this.payload) || other.payload == _this.payload));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as ServiceResponse;
+  return Object.hash(runtimeType,_this.transactionId,_this.statusCode,_this.payload);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+  final _this = this as ServiceResponse;
+  return 'ServiceResponse(transactionId: ${_this.transactionId}, statusCode: ${_this.statusCode}, payload: ${_this.payload})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ServiceResponseCopyWith<$Res> {
-  factory $ServiceResponseCopyWith(
-          ServiceResponse value, $Res Function(ServiceResponse) then) =
-      _$ServiceResponseCopyWithImpl<$Res, ServiceResponse>;
-  @useResult
-  $Res call({TransactionId transactionId, int statusCode, String payload});
-}
+abstract mixin class $ServiceResponseCopyWith<$Res>  {
+  factory $ServiceResponseCopyWith(ServiceResponse value, $Res Function(ServiceResponse) _then) = _$ServiceResponseCopyWithImpl;
+@useResult
+$Res call({
+ TransactionId transactionId, int statusCode, String payload
+});
 
+
+
+
+}
 /// @nodoc
-class _$ServiceResponseCopyWithImpl<$Res, $Val extends ServiceResponse>
+class _$ServiceResponseCopyWithImpl<$Res>
     implements $ServiceResponseCopyWith<$Res> {
-  _$ServiceResponseCopyWithImpl(this._value, this._then);
+  _$ServiceResponseCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ServiceResponse _self;
+  final $Res Function(ServiceResponse) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? transactionId = null,
-    Object? statusCode = null,
-    Object? payload = null,
-  }) {
-    return _then(_value.copyWith(
-      transactionId: null == transactionId
-          ? _value.transactionId
-          : transactionId // ignore: cast_nullable_to_non_nullable
-              as TransactionId,
-      statusCode: null == statusCode
-          ? _value.statusCode
-          : statusCode // ignore: cast_nullable_to_non_nullable
-              as int,
-      payload: null == payload
-          ? _value.payload
-          : payload // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of ServiceResponse
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? transactionId = null,Object? statusCode = null,Object? payload = null,}) {
+  return _then(ServiceResponse(
+transactionId: null == transactionId ? _self.transactionId : transactionId // ignore: cast_nullable_to_non_nullable
+as TransactionId,statusCode: null == statusCode ? _self.statusCode : statusCode // ignore: cast_nullable_to_non_nullable
+as int,payload: null == payload ? _self.payload : payload // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ServiceResponse].
+extension ServiceResponsePatterns on ServiceResponse {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ServiceResponse value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ServiceResponse() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ServiceResponse value)  $default,){
+final _that = this;
+switch (_that) {
+case _ServiceResponse():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ServiceResponse value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ServiceResponse() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( TransactionId transactionId,  int statusCode,  String payload)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ServiceResponse() when $default != null:
+return $default(_that.transactionId,_that.statusCode,_that.payload);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( TransactionId transactionId,  int statusCode,  String payload)  $default,) {final _that = this;
+switch (_that) {
+case _ServiceResponse():
+return $default(_that.transactionId,_that.statusCode,_that.payload);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( TransactionId transactionId,  int statusCode,  String payload)?  $default,) {final _that = this;
+switch (_that) {
+case _ServiceResponse() when $default != null:
+return $default(_that.transactionId,_that.statusCode,_that.payload);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ServiceResponseImplCopyWith<$Res>
-    implements $ServiceResponseCopyWith<$Res> {
-  factory _$$ServiceResponseImplCopyWith(_$ServiceResponseImpl value,
-          $Res Function(_$ServiceResponseImpl) then) =
-      __$$ServiceResponseImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({TransactionId transactionId, int statusCode, String payload});
-}
 
-/// @nodoc
-class __$$ServiceResponseImplCopyWithImpl<$Res>
-    extends _$ServiceResponseCopyWithImpl<$Res, _$ServiceResponseImpl>
-    implements _$$ServiceResponseImplCopyWith<$Res> {
-  __$$ServiceResponseImplCopyWithImpl(
-      _$ServiceResponseImpl _value, $Res Function(_$ServiceResponseImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? transactionId = null,
-    Object? statusCode = null,
-    Object? payload = null,
-  }) {
-    return _then(_$ServiceResponseImpl(
-      transactionId: null == transactionId
-          ? _value.transactionId
-          : transactionId // ignore: cast_nullable_to_non_nullable
-              as TransactionId,
-      statusCode: null == statusCode
-          ? _value.statusCode
-          : statusCode // ignore: cast_nullable_to_non_nullable
-              as int,
-      payload: null == payload
-          ? _value.payload
-          : payload // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
-}
+class _ServiceResponse with DiagnosticableTreeMixin implements ServiceResponse {
+  const _ServiceResponse({required this.transactionId, required this.statusCode, required this.payload});
+  
 
-/// @nodoc
+@override final  TransactionId transactionId;
+@override final  int statusCode;
+@override final  String payload;
 
-class _$ServiceResponseImpl
-    with DiagnosticableTreeMixin
-    implements _ServiceResponse {
-  const _$ServiceResponseImpl(
-      {required this.transactionId,
-      required this.statusCode,
-      required this.payload});
+/// Create a copy of ServiceResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ServiceResponseCopyWith<_ServiceResponse> get copyWith => __$ServiceResponseCopyWithImpl<_ServiceResponse>(this, _$identity);
 
-  @override
-  final TransactionId transactionId;
-  @override
-  final int statusCode;
-  @override
-  final String payload;
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
-    return 'ServiceResponse(transactionId: $transactionId, statusCode: $statusCode, payload: $payload)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'ServiceResponse'))
-      ..add(DiagnosticsProperty('transactionId', transactionId))
-      ..add(DiagnosticsProperty('statusCode', statusCode))
-      ..add(DiagnosticsProperty('payload', payload));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ServiceResponseImpl &&
-            (identical(other.transactionId, transactionId) ||
-                other.transactionId == transactionId) &&
-            (identical(other.statusCode, statusCode) ||
-                other.statusCode == statusCode) &&
-            (identical(other.payload, payload) || other.payload == payload));
-  }
-
-  @override
-  int get hashCode =>
-      Object.hash(runtimeType, transactionId, statusCode, payload);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ServiceResponseImplCopyWith<_$ServiceResponseImpl> get copyWith =>
-      __$$ServiceResponseImplCopyWithImpl<_$ServiceResponseImpl>(
-          this, _$identity);
+    ..add(DiagnosticsProperty('type', 'ServiceResponse'))
+    ..add(DiagnosticsProperty('transactionId', transactionId))..add(DiagnosticsProperty('statusCode', statusCode))..add(DiagnosticsProperty('payload', payload));
 }
 
-abstract class _ServiceResponse implements ServiceResponse {
-  const factory _ServiceResponse(
-      {required final TransactionId transactionId,
-      required final int statusCode,
-      required final String payload}) = _$ServiceResponseImpl;
-
-  @override
-  TransactionId get transactionId;
-  @override
-  int get statusCode;
-  @override
-  String get payload;
-  @override
-  @JsonKey(ignore: true)
-  _$$ServiceResponseImplCopyWith<_$ServiceResponseImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ServiceResponse&&(identical(other.transactionId, transactionId) || other.transactionId == transactionId)&&(identical(other.statusCode, statusCode) || other.statusCode == statusCode)&&(identical(other.payload, payload) || other.payload == payload));
 }
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,transactionId,statusCode,payload);
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'ServiceResponse(transactionId: $transactionId, statusCode: $statusCode, payload: $payload)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ServiceResponseCopyWith<$Res> implements $ServiceResponseCopyWith<$Res> {
+  factory _$ServiceResponseCopyWith(_ServiceResponse value, $Res Function(_ServiceResponse) _then) = __$ServiceResponseCopyWithImpl;
+@override @useResult
+$Res call({
+ TransactionId transactionId, int statusCode, String payload
+});
+
+
+
+
+}
+/// @nodoc
+class __$ServiceResponseCopyWithImpl<$Res>
+    implements _$ServiceResponseCopyWith<$Res> {
+  __$ServiceResponseCopyWithImpl(this._self, this._then);
+
+  final _ServiceResponse _self;
+  final $Res Function(_ServiceResponse) _then;
+
+/// Create a copy of ServiceResponse
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? transactionId = null,Object? statusCode = null,Object? payload = null,}) {
+  return _then(_ServiceResponse(
+transactionId: null == transactionId ? _self.transactionId : transactionId // ignore: cast_nullable_to_non_nullable
+as TransactionId,statusCode: null == statusCode ? _self.statusCode : statusCode // ignore: cast_nullable_to_non_nullable
+as int,payload: null == payload ? _self.payload : payload // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on

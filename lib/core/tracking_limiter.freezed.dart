@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'tracking_limiter.dart';
@@ -9,811 +9,714 @@ part of 'tracking_limiter.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$TrackingLimiterState {
-  String get trackNumber => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String trackNumber) allowed,
-    required TResult Function(String trackNumber, Duration remainingTime)
-        dissalowed,
-    required TResult Function(String trackNumber, TrackingLimiterError error)
-        error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String trackNumber)? allowed,
-    TResult? Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult? Function(String trackNumber, TrackingLimiterError error)? error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String trackNumber)? allowed,
-    TResult Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult Function(String trackNumber, TrackingLimiterError error)? error,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(TrackingLimiterStateAllowed value) allowed,
-    required TResult Function(TrackingLimiterStateDissalowed value) dissalowed,
-    required TResult Function(TrackingLimiterStateError value) error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult? Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult? Function(TrackingLimiterStateError value)? error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult Function(TrackingLimiterStateError value)? error,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $TrackingLimiterStateCopyWith<TrackingLimiterState> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get trackNumber;
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingLimiterStateCopyWith<TrackingLimiterState> get copyWith => _$TrackingLimiterStateCopyWithImpl<TrackingLimiterState>(this as TrackingLimiterState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as TrackingLimiterState;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingLimiterState&&(identical(other.trackNumber, _this.trackNumber) || other.trackNumber == _this.trackNumber));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as TrackingLimiterState;
+  return Object.hash(runtimeType,_this.trackNumber);
+}
+
+@override
+String toString() {
+  final _this = this as TrackingLimiterState;
+  return 'TrackingLimiterState(trackNumber: ${_this.trackNumber})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TrackingLimiterStateCopyWith<$Res> {
-  factory $TrackingLimiterStateCopyWith(TrackingLimiterState value,
-          $Res Function(TrackingLimiterState) then) =
-      _$TrackingLimiterStateCopyWithImpl<$Res, TrackingLimiterState>;
-  @useResult
-  $Res call({String trackNumber});
-}
+abstract mixin class $TrackingLimiterStateCopyWith<$Res>  {
+  factory $TrackingLimiterStateCopyWith(TrackingLimiterState value, $Res Function(TrackingLimiterState) _then) = _$TrackingLimiterStateCopyWithImpl;
+@useResult
+$Res call({
+ String trackNumber
+});
 
+
+
+
+}
 /// @nodoc
-class _$TrackingLimiterStateCopyWithImpl<$Res,
-        $Val extends TrackingLimiterState>
+class _$TrackingLimiterStateCopyWithImpl<$Res>
     implements $TrackingLimiterStateCopyWith<$Res> {
-  _$TrackingLimiterStateCopyWithImpl(this._value, this._then);
+  _$TrackingLimiterStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TrackingLimiterState _self;
+  final $Res Function(TrackingLimiterState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-  }) {
-    return _then(_value.copyWith(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? trackNumber = null,}) {
+  return _then(_self.copyWith(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [TrackingLimiterState].
+extension TrackingLimiterStatePatterns on TrackingLimiterState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( TrackingLimiterStateAllowed value)?  allowed,TResult Function( TrackingLimiterStateDissalowed value)?  dissalowed,TResult Function( TrackingLimiterStateError value)?  error,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case TrackingLimiterStateAllowed() when allowed != null:
+return allowed(_that);case TrackingLimiterStateDissalowed() when dissalowed != null:
+return dissalowed(_that);case TrackingLimiterStateError() when error != null:
+return error(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( TrackingLimiterStateAllowed value)  allowed,required TResult Function( TrackingLimiterStateDissalowed value)  dissalowed,required TResult Function( TrackingLimiterStateError value)  error,}){
+final _that = this;
+switch (_that) {
+case TrackingLimiterStateAllowed():
+return allowed(_that);case TrackingLimiterStateDissalowed():
+return dissalowed(_that);case TrackingLimiterStateError():
+return error(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( TrackingLimiterStateAllowed value)?  allowed,TResult? Function( TrackingLimiterStateDissalowed value)?  dissalowed,TResult? Function( TrackingLimiterStateError value)?  error,}){
+final _that = this;
+switch (_that) {
+case TrackingLimiterStateAllowed() when allowed != null:
+return allowed(_that);case TrackingLimiterStateDissalowed() when dissalowed != null:
+return dissalowed(_that);case TrackingLimiterStateError() when error != null:
+return error(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String trackNumber)?  allowed,TResult Function( String trackNumber,  Duration remainingTime)?  dissalowed,TResult Function( String trackNumber,  TrackingLimiterError error)?  error,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case TrackingLimiterStateAllowed() when allowed != null:
+return allowed(_that.trackNumber);case TrackingLimiterStateDissalowed() when dissalowed != null:
+return dissalowed(_that.trackNumber,_that.remainingTime);case TrackingLimiterStateError() when error != null:
+return error(_that.trackNumber,_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String trackNumber)  allowed,required TResult Function( String trackNumber,  Duration remainingTime)  dissalowed,required TResult Function( String trackNumber,  TrackingLimiterError error)  error,}) {final _that = this;
+switch (_that) {
+case TrackingLimiterStateAllowed():
+return allowed(_that.trackNumber);case TrackingLimiterStateDissalowed():
+return dissalowed(_that.trackNumber,_that.remainingTime);case TrackingLimiterStateError():
+return error(_that.trackNumber,_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String trackNumber)?  allowed,TResult? Function( String trackNumber,  Duration remainingTime)?  dissalowed,TResult? Function( String trackNumber,  TrackingLimiterError error)?  error,}) {final _that = this;
+switch (_that) {
+case TrackingLimiterStateAllowed() when allowed != null:
+return allowed(_that.trackNumber);case TrackingLimiterStateDissalowed() when dissalowed != null:
+return dissalowed(_that.trackNumber,_that.remainingTime);case TrackingLimiterStateError() when error != null:
+return error(_that.trackNumber,_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$TrackingLimiterStateAllowedImplCopyWith<$Res>
-    implements $TrackingLimiterStateCopyWith<$Res> {
-  factory _$$TrackingLimiterStateAllowedImplCopyWith(
-          _$TrackingLimiterStateAllowedImpl value,
-          $Res Function(_$TrackingLimiterStateAllowedImpl) then) =
-      __$$TrackingLimiterStateAllowedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String trackNumber});
+
+
+class TrackingLimiterStateAllowed implements TrackingLimiterState {
+  const TrackingLimiterStateAllowed({required this.trackNumber});
+  
+
+@override final  String trackNumber;
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingLimiterStateAllowedCopyWith<TrackingLimiterStateAllowed> get copyWith => _$TrackingLimiterStateAllowedCopyWithImpl<TrackingLimiterStateAllowed>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingLimiterStateAllowed&&(identical(other.trackNumber, trackNumber) || other.trackNumber == trackNumber));
 }
 
-/// @nodoc
-class __$$TrackingLimiterStateAllowedImplCopyWithImpl<$Res>
-    extends _$TrackingLimiterStateCopyWithImpl<$Res,
-        _$TrackingLimiterStateAllowedImpl>
-    implements _$$TrackingLimiterStateAllowedImplCopyWith<$Res> {
-  __$$TrackingLimiterStateAllowedImplCopyWithImpl(
-      _$TrackingLimiterStateAllowedImpl _value,
-      $Res Function(_$TrackingLimiterStateAllowedImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-  }) {
-    return _then(_$TrackingLimiterStateAllowedImpl(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,trackNumber);
 }
 
-/// @nodoc
-
-class _$TrackingLimiterStateAllowedImpl implements TrackingLimiterStateAllowed {
-  const _$TrackingLimiterStateAllowedImpl({required this.trackNumber});
-
-  @override
-  final String trackNumber;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'TrackingLimiterState.allowed(trackNumber: $trackNumber)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TrackingLimiterStateAllowedImpl &&
-            (identical(other.trackNumber, trackNumber) ||
-                other.trackNumber == trackNumber));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, trackNumber);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TrackingLimiterStateAllowedImplCopyWith<_$TrackingLimiterStateAllowedImpl>
-      get copyWith => __$$TrackingLimiterStateAllowedImplCopyWithImpl<
-          _$TrackingLimiterStateAllowedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String trackNumber) allowed,
-    required TResult Function(String trackNumber, Duration remainingTime)
-        dissalowed,
-    required TResult Function(String trackNumber, TrackingLimiterError error)
-        error,
-  }) {
-    return allowed(trackNumber);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String trackNumber)? allowed,
-    TResult? Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult? Function(String trackNumber, TrackingLimiterError error)? error,
-  }) {
-    return allowed?.call(trackNumber);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String trackNumber)? allowed,
-    TResult Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult Function(String trackNumber, TrackingLimiterError error)? error,
-    required TResult orElse(),
-  }) {
-    if (allowed != null) {
-      return allowed(trackNumber);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(TrackingLimiterStateAllowed value) allowed,
-    required TResult Function(TrackingLimiterStateDissalowed value) dissalowed,
-    required TResult Function(TrackingLimiterStateError value) error,
-  }) {
-    return allowed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult? Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult? Function(TrackingLimiterStateError value)? error,
-  }) {
-    return allowed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult Function(TrackingLimiterStateError value)? error,
-    required TResult orElse(),
-  }) {
-    if (allowed != null) {
-      return allowed(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class TrackingLimiterStateAllowed implements TrackingLimiterState {
-  const factory TrackingLimiterStateAllowed(
-      {required final String trackNumber}) = _$TrackingLimiterStateAllowedImpl;
 
-  @override
-  String get trackNumber;
-  @override
-  @JsonKey(ignore: true)
-  _$$TrackingLimiterStateAllowedImplCopyWith<_$TrackingLimiterStateAllowedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$TrackingLimiterStateDissalowedImplCopyWith<$Res>
-    implements $TrackingLimiterStateCopyWith<$Res> {
-  factory _$$TrackingLimiterStateDissalowedImplCopyWith(
-          _$TrackingLimiterStateDissalowedImpl value,
-          $Res Function(_$TrackingLimiterStateDissalowedImpl) then) =
-      __$$TrackingLimiterStateDissalowedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String trackNumber, Duration remainingTime});
+abstract mixin class $TrackingLimiterStateAllowedCopyWith<$Res> implements $TrackingLimiterStateCopyWith<$Res> {
+  factory $TrackingLimiterStateAllowedCopyWith(TrackingLimiterStateAllowed value, $Res Function(TrackingLimiterStateAllowed) _then) = _$TrackingLimiterStateAllowedCopyWithImpl;
+@override @useResult
+$Res call({
+ String trackNumber
+});
+
+
+
+
+}
+/// @nodoc
+class _$TrackingLimiterStateAllowedCopyWithImpl<$Res>
+    implements $TrackingLimiterStateAllowedCopyWith<$Res> {
+  _$TrackingLimiterStateAllowedCopyWithImpl(this._self, this._then);
+
+  final TrackingLimiterStateAllowed _self;
+  final $Res Function(TrackingLimiterStateAllowed) _then;
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? trackNumber = null,}) {
+  return _then(TrackingLimiterStateAllowed(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-class __$$TrackingLimiterStateDissalowedImplCopyWithImpl<$Res>
-    extends _$TrackingLimiterStateCopyWithImpl<$Res,
-        _$TrackingLimiterStateDissalowedImpl>
-    implements _$$TrackingLimiterStateDissalowedImplCopyWith<$Res> {
-  __$$TrackingLimiterStateDissalowedImplCopyWithImpl(
-      _$TrackingLimiterStateDissalowedImpl _value,
-      $Res Function(_$TrackingLimiterStateDissalowedImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-    Object? remainingTime = null,
-  }) {
-    return _then(_$TrackingLimiterStateDissalowedImpl(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-      remainingTime: null == remainingTime
-          ? _value.remainingTime
-          : remainingTime // ignore: cast_nullable_to_non_nullable
-              as Duration,
-    ));
-  }
 }
 
 /// @nodoc
 
-class _$TrackingLimiterStateDissalowedImpl
-    implements TrackingLimiterStateDissalowed {
-  const _$TrackingLimiterStateDissalowedImpl(
-      {required this.trackNumber, required this.remainingTime});
 
-  @override
-  final String trackNumber;
-  @override
-  final Duration remainingTime;
+class TrackingLimiterStateDissalowed implements TrackingLimiterState {
+  const TrackingLimiterStateDissalowed({required this.trackNumber, required this.remainingTime});
+  
 
-  @override
-  String toString() {
+@override final  String trackNumber;
+ final  Duration remainingTime;
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingLimiterStateDissalowedCopyWith<TrackingLimiterStateDissalowed> get copyWith => _$TrackingLimiterStateDissalowedCopyWithImpl<TrackingLimiterStateDissalowed>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingLimiterStateDissalowed&&(identical(other.trackNumber, trackNumber) || other.trackNumber == trackNumber)&&(identical(other.remainingTime, remainingTime) || other.remainingTime == remainingTime));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,trackNumber,remainingTime);
+}
+
+@override
+String toString() {
     return 'TrackingLimiterState.dissalowed(trackNumber: $trackNumber, remainingTime: $remainingTime)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TrackingLimiterStateDissalowedImpl &&
-            (identical(other.trackNumber, trackNumber) ||
-                other.trackNumber == trackNumber) &&
-            (identical(other.remainingTime, remainingTime) ||
-                other.remainingTime == remainingTime));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, trackNumber, remainingTime);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TrackingLimiterStateDissalowedImplCopyWith<
-          _$TrackingLimiterStateDissalowedImpl>
-      get copyWith => __$$TrackingLimiterStateDissalowedImplCopyWithImpl<
-          _$TrackingLimiterStateDissalowedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String trackNumber) allowed,
-    required TResult Function(String trackNumber, Duration remainingTime)
-        dissalowed,
-    required TResult Function(String trackNumber, TrackingLimiterError error)
-        error,
-  }) {
-    return dissalowed(trackNumber, remainingTime);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String trackNumber)? allowed,
-    TResult? Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult? Function(String trackNumber, TrackingLimiterError error)? error,
-  }) {
-    return dissalowed?.call(trackNumber, remainingTime);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String trackNumber)? allowed,
-    TResult Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult Function(String trackNumber, TrackingLimiterError error)? error,
-    required TResult orElse(),
-  }) {
-    if (dissalowed != null) {
-      return dissalowed(trackNumber, remainingTime);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(TrackingLimiterStateAllowed value) allowed,
-    required TResult Function(TrackingLimiterStateDissalowed value) dissalowed,
-    required TResult Function(TrackingLimiterStateError value) error,
-  }) {
-    return dissalowed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult? Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult? Function(TrackingLimiterStateError value)? error,
-  }) {
-    return dissalowed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult Function(TrackingLimiterStateError value)? error,
-    required TResult orElse(),
-  }) {
-    if (dissalowed != null) {
-      return dissalowed(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class TrackingLimiterStateDissalowed implements TrackingLimiterState {
-  const factory TrackingLimiterStateDissalowed(
-          {required final String trackNumber,
-          required final Duration remainingTime}) =
-      _$TrackingLimiterStateDissalowedImpl;
 
-  @override
-  String get trackNumber;
-  Duration get remainingTime;
-  @override
-  @JsonKey(ignore: true)
-  _$$TrackingLimiterStateDissalowedImplCopyWith<
-          _$TrackingLimiterStateDissalowedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$TrackingLimiterStateErrorImplCopyWith<$Res>
-    implements $TrackingLimiterStateCopyWith<$Res> {
-  factory _$$TrackingLimiterStateErrorImplCopyWith(
-          _$TrackingLimiterStateErrorImpl value,
-          $Res Function(_$TrackingLimiterStateErrorImpl) then) =
-      __$$TrackingLimiterStateErrorImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String trackNumber, TrackingLimiterError error});
+abstract mixin class $TrackingLimiterStateDissalowedCopyWith<$Res> implements $TrackingLimiterStateCopyWith<$Res> {
+  factory $TrackingLimiterStateDissalowedCopyWith(TrackingLimiterStateDissalowed value, $Res Function(TrackingLimiterStateDissalowed) _then) = _$TrackingLimiterStateDissalowedCopyWithImpl;
+@override @useResult
+$Res call({
+ String trackNumber, Duration remainingTime
+});
 
-  $TrackingLimiterErrorCopyWith<$Res> get error;
+
+
+
+}
+/// @nodoc
+class _$TrackingLimiterStateDissalowedCopyWithImpl<$Res>
+    implements $TrackingLimiterStateDissalowedCopyWith<$Res> {
+  _$TrackingLimiterStateDissalowedCopyWithImpl(this._self, this._then);
+
+  final TrackingLimiterStateDissalowed _self;
+  final $Res Function(TrackingLimiterStateDissalowed) _then;
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? trackNumber = null,Object? remainingTime = null,}) {
+  return _then(TrackingLimiterStateDissalowed(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,remainingTime: null == remainingTime ? _self.remainingTime : remainingTime // ignore: cast_nullable_to_non_nullable
+as Duration,
+  ));
 }
 
-/// @nodoc
-class __$$TrackingLimiterStateErrorImplCopyWithImpl<$Res>
-    extends _$TrackingLimiterStateCopyWithImpl<$Res,
-        _$TrackingLimiterStateErrorImpl>
-    implements _$$TrackingLimiterStateErrorImplCopyWith<$Res> {
-  __$$TrackingLimiterStateErrorImplCopyWithImpl(
-      _$TrackingLimiterStateErrorImpl _value,
-      $Res Function(_$TrackingLimiterStateErrorImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? trackNumber = null,
-    Object? error = null,
-  }) {
-    return _then(_$TrackingLimiterStateErrorImpl(
-      trackNumber: null == trackNumber
-          ? _value.trackNumber
-          : trackNumber // ignore: cast_nullable_to_non_nullable
-              as String,
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as TrackingLimiterError,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $TrackingLimiterErrorCopyWith<$Res> get error {
-    return $TrackingLimiterErrorCopyWith<$Res>(_value.error, (value) {
-      return _then(_value.copyWith(error: value));
-    });
-  }
 }
 
 /// @nodoc
 
-class _$TrackingLimiterStateErrorImpl implements TrackingLimiterStateError {
-  const _$TrackingLimiterStateErrorImpl(
-      {required this.trackNumber, required this.error});
 
-  @override
-  final String trackNumber;
-  @override
-  final TrackingLimiterError error;
+class TrackingLimiterStateError implements TrackingLimiterState {
+  const TrackingLimiterStateError({required this.trackNumber, required this.error});
+  
 
-  @override
-  String toString() {
+@override final  String trackNumber;
+ final  TrackingLimiterError error;
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingLimiterStateErrorCopyWith<TrackingLimiterStateError> get copyWith => _$TrackingLimiterStateErrorCopyWithImpl<TrackingLimiterStateError>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingLimiterStateError&&(identical(other.trackNumber, trackNumber) || other.trackNumber == trackNumber)&&(identical(other.error, error) || other.error == error));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,trackNumber,error);
+}
+
+@override
+String toString() {
     return 'TrackingLimiterState.error(trackNumber: $trackNumber, error: $error)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TrackingLimiterStateErrorImpl &&
-            (identical(other.trackNumber, trackNumber) ||
-                other.trackNumber == trackNumber) &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, trackNumber, error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TrackingLimiterStateErrorImplCopyWith<_$TrackingLimiterStateErrorImpl>
-      get copyWith => __$$TrackingLimiterStateErrorImplCopyWithImpl<
-          _$TrackingLimiterStateErrorImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String trackNumber) allowed,
-    required TResult Function(String trackNumber, Duration remainingTime)
-        dissalowed,
-    required TResult Function(String trackNumber, TrackingLimiterError error)
-        error,
-  }) {
-    return error(trackNumber, this.error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String trackNumber)? allowed,
-    TResult? Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult? Function(String trackNumber, TrackingLimiterError error)? error,
-  }) {
-    return error?.call(trackNumber, this.error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String trackNumber)? allowed,
-    TResult Function(String trackNumber, Duration remainingTime)? dissalowed,
-    TResult Function(String trackNumber, TrackingLimiterError error)? error,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error(trackNumber, this.error);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(TrackingLimiterStateAllowed value) allowed,
-    required TResult Function(TrackingLimiterStateDissalowed value) dissalowed,
-    required TResult Function(TrackingLimiterStateError value) error,
-  }) {
-    return error(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult? Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult? Function(TrackingLimiterStateError value)? error,
-  }) {
-    return error?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(TrackingLimiterStateAllowed value)? allowed,
-    TResult Function(TrackingLimiterStateDissalowed value)? dissalowed,
-    TResult Function(TrackingLimiterStateError value)? error,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class TrackingLimiterStateError implements TrackingLimiterState {
-  const factory TrackingLimiterStateError(
-          {required final String trackNumber,
-          required final TrackingLimiterError error}) =
-      _$TrackingLimiterStateErrorImpl;
 
-  @override
-  String get trackNumber;
-  TrackingLimiterError get error;
-  @override
-  @JsonKey(ignore: true)
-  _$$TrackingLimiterStateErrorImplCopyWith<_$TrackingLimiterStateErrorImpl>
-      get copyWith => throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract mixin class $TrackingLimiterStateErrorCopyWith<$Res> implements $TrackingLimiterStateCopyWith<$Res> {
+  factory $TrackingLimiterStateErrorCopyWith(TrackingLimiterStateError value, $Res Function(TrackingLimiterStateError) _then) = _$TrackingLimiterStateErrorCopyWithImpl;
+@override @useResult
+$Res call({
+ String trackNumber, TrackingLimiterError error
+});
+
+
+$TrackingLimiterErrorCopyWith<$Res> get error;
+
+}
+/// @nodoc
+class _$TrackingLimiterStateErrorCopyWithImpl<$Res>
+    implements $TrackingLimiterStateErrorCopyWith<$Res> {
+  _$TrackingLimiterStateErrorCopyWithImpl(this._self, this._then);
+
+  final TrackingLimiterStateError _self;
+  final $Res Function(TrackingLimiterStateError) _then;
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? trackNumber = null,Object? error = null,}) {
+  return _then(TrackingLimiterStateError(
+trackNumber: null == trackNumber ? _self.trackNumber : trackNumber // ignore: cast_nullable_to_non_nullable
+as String,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as TrackingLimiterError,
+  ));
+}
+
+/// Create a copy of TrackingLimiterState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TrackingLimiterErrorCopyWith<$Res> get error {
+  
+  return $TrackingLimiterErrorCopyWith<$Res>(_self.error, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
 }
 
 /// @nodoc
 mixin _$TrackingLimiterError {
-  StorageError get error => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(StorageError error) storage,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(StorageError error)? storage,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(StorageError error)? storage,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(TrackingLimiterErrorStorage value) storage,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(TrackingLimiterErrorStorage value)? storage,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(TrackingLimiterErrorStorage value)? storage,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $TrackingLimiterErrorCopyWith<TrackingLimiterError> get copyWith =>
-      throw _privateConstructorUsedError;
+ StorageError get error;
+/// Create a copy of TrackingLimiterError
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingLimiterErrorCopyWith<TrackingLimiterError> get copyWith => _$TrackingLimiterErrorCopyWithImpl<TrackingLimiterError>(this as TrackingLimiterError, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  final _this = this as TrackingLimiterError;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingLimiterError&&(identical(other.error, _this.error) || other.error == _this.error));
+}
+
+
+@override
+int get hashCode {
+  final _this = this as TrackingLimiterError;
+  return Object.hash(runtimeType,_this.error);
+}
+
+@override
+String toString() {
+  final _this = this as TrackingLimiterError;
+  return 'TrackingLimiterError(error: ${_this.error})';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TrackingLimiterErrorCopyWith<$Res> {
-  factory $TrackingLimiterErrorCopyWith(TrackingLimiterError value,
-          $Res Function(TrackingLimiterError) then) =
-      _$TrackingLimiterErrorCopyWithImpl<$Res, TrackingLimiterError>;
-  @useResult
-  $Res call({StorageError error});
+abstract mixin class $TrackingLimiterErrorCopyWith<$Res>  {
+  factory $TrackingLimiterErrorCopyWith(TrackingLimiterError value, $Res Function(TrackingLimiterError) _then) = _$TrackingLimiterErrorCopyWithImpl;
+@useResult
+$Res call({
+ StorageError error
+});
 
-  $StorageErrorCopyWith<$Res> get error;
+
+$StorageErrorCopyWith<$Res> get error;
+
 }
-
 /// @nodoc
-class _$TrackingLimiterErrorCopyWithImpl<$Res,
-        $Val extends TrackingLimiterError>
+class _$TrackingLimiterErrorCopyWithImpl<$Res>
     implements $TrackingLimiterErrorCopyWith<$Res> {
-  _$TrackingLimiterErrorCopyWithImpl(this._value, this._then);
+  _$TrackingLimiterErrorCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TrackingLimiterError _self;
+  final $Res Function(TrackingLimiterError) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? error = null,
-  }) {
-    return _then(_value.copyWith(
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as StorageError,
-    ) as $Val);
-  }
+/// Create a copy of TrackingLimiterError
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? error = null,}) {
+  return _then(TrackingLimiterError.storage(
+null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as StorageError,
+  ));
+}
+/// Create a copy of TrackingLimiterError
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$StorageErrorCopyWith<$Res> get error {
+  
+  return $StorageErrorCopyWith<$Res>(_self.error, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
+}
 
-  @override
-  @pragma('vm:prefer-inline')
-  $StorageErrorCopyWith<$Res> get error {
-    return $StorageErrorCopyWith<$Res>(_value.error, (value) {
-      return _then(_value.copyWith(error: value) as $Val);
-    });
-  }
+
+/// Adds pattern-matching-related methods to [TrackingLimiterError].
+extension TrackingLimiterErrorPatterns on TrackingLimiterError {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( TrackingLimiterErrorStorage value)?  storage,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case TrackingLimiterErrorStorage() when storage != null:
+return storage(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( TrackingLimiterErrorStorage value)  storage,}){
+final _that = this;
+switch (_that) {
+case TrackingLimiterErrorStorage():
+return storage(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( TrackingLimiterErrorStorage value)?  storage,}){
+final _that = this;
+switch (_that) {
+case TrackingLimiterErrorStorage() when storage != null:
+return storage(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( StorageError error)?  storage,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case TrackingLimiterErrorStorage() when storage != null:
+return storage(_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( StorageError error)  storage,}) {final _that = this;
+switch (_that) {
+case TrackingLimiterErrorStorage():
+return storage(_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( StorageError error)?  storage,}) {final _that = this;
+switch (_that) {
+case TrackingLimiterErrorStorage() when storage != null:
+return storage(_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$TrackingLimiterErrorStorageImplCopyWith<$Res>
-    implements $TrackingLimiterErrorCopyWith<$Res> {
-  factory _$$TrackingLimiterErrorStorageImplCopyWith(
-          _$TrackingLimiterErrorStorageImpl value,
-          $Res Function(_$TrackingLimiterErrorStorageImpl) then) =
-      __$$TrackingLimiterErrorStorageImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({StorageError error});
 
-  @override
-  $StorageErrorCopyWith<$Res> get error;
+
+class TrackingLimiterErrorStorage implements TrackingLimiterError {
+  const TrackingLimiterErrorStorage(this.error);
+  
+
+@override final  StorageError error;
+
+/// Create a copy of TrackingLimiterError
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TrackingLimiterErrorStorageCopyWith<TrackingLimiterErrorStorage> get copyWith => _$TrackingLimiterErrorStorageCopyWithImpl<TrackingLimiterErrorStorage>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is TrackingLimiterErrorStorage&&(identical(other.error, error) || other.error == error));
 }
 
-/// @nodoc
-class __$$TrackingLimiterErrorStorageImplCopyWithImpl<$Res>
-    extends _$TrackingLimiterErrorCopyWithImpl<$Res,
-        _$TrackingLimiterErrorStorageImpl>
-    implements _$$TrackingLimiterErrorStorageImplCopyWith<$Res> {
-  __$$TrackingLimiterErrorStorageImplCopyWithImpl(
-      _$TrackingLimiterErrorStorageImpl _value,
-      $Res Function(_$TrackingLimiterErrorStorageImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? error = null,
-  }) {
-    return _then(_$TrackingLimiterErrorStorageImpl(
-      null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as StorageError,
-    ));
-  }
+@override
+int get hashCode {
+    return Object.hash(runtimeType,error);
 }
 
-/// @nodoc
-
-class _$TrackingLimiterErrorStorageImpl implements TrackingLimiterErrorStorage {
-  const _$TrackingLimiterErrorStorageImpl(this.error);
-
-  @override
-  final StorageError error;
-
-  @override
-  String toString() {
+@override
+String toString() {
     return 'TrackingLimiterError.storage(error: $error)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TrackingLimiterErrorStorageImpl &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TrackingLimiterErrorStorageImplCopyWith<_$TrackingLimiterErrorStorageImpl>
-      get copyWith => __$$TrackingLimiterErrorStorageImplCopyWithImpl<
-          _$TrackingLimiterErrorStorageImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(StorageError error) storage,
-  }) {
-    return storage(error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(StorageError error)? storage,
-  }) {
-    return storage?.call(error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(StorageError error)? storage,
-    required TResult orElse(),
-  }) {
-    if (storage != null) {
-      return storage(error);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(TrackingLimiterErrorStorage value) storage,
-  }) {
-    return storage(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(TrackingLimiterErrorStorage value)? storage,
-  }) {
-    return storage?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(TrackingLimiterErrorStorage value)? storage,
-    required TResult orElse(),
-  }) {
-    if (storage != null) {
-      return storage(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class TrackingLimiterErrorStorage implements TrackingLimiterError {
-  const factory TrackingLimiterErrorStorage(final StorageError error) =
-      _$TrackingLimiterErrorStorageImpl;
 
-  @override
-  StorageError get error;
-  @override
-  @JsonKey(ignore: true)
-  _$$TrackingLimiterErrorStorageImplCopyWith<_$TrackingLimiterErrorStorageImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $TrackingLimiterErrorStorageCopyWith<$Res> implements $TrackingLimiterErrorCopyWith<$Res> {
+  factory $TrackingLimiterErrorStorageCopyWith(TrackingLimiterErrorStorage value, $Res Function(TrackingLimiterErrorStorage) _then) = _$TrackingLimiterErrorStorageCopyWithImpl;
+@override @useResult
+$Res call({
+ StorageError error
+});
+
+
+@override $StorageErrorCopyWith<$Res> get error;
+
+}
+/// @nodoc
+class _$TrackingLimiterErrorStorageCopyWithImpl<$Res>
+    implements $TrackingLimiterErrorStorageCopyWith<$Res> {
+  _$TrackingLimiterErrorStorageCopyWithImpl(this._self, this._then);
+
+  final TrackingLimiterErrorStorage _self;
+  final $Res Function(TrackingLimiterErrorStorage) _then;
+
+/// Create a copy of TrackingLimiterError
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? error = null,}) {
+  return _then(TrackingLimiterErrorStorage(
+null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as StorageError,
+  ));
+}
+
+/// Create a copy of TrackingLimiterError
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$StorageErrorCopyWith<$Res> get error {
+  
+  return $StorageErrorCopyWith<$Res>(_self.error, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
+}
+
+// dart format on

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'settings_page.dart';
@@ -9,438 +9,299 @@ part of 'settings_page.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$SettingsRouterState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() home,
-    required TResult Function() appearance,
-    required TResult Function() behavior,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? home,
-    TResult? Function()? appearance,
-    TResult? Function()? behavior,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? home,
-    TResult Function()? appearance,
-    TResult Function()? behavior,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_SettingsRouterStateHome value) home,
-    required TResult Function(_SettingsRouterStateAppearance value) appearance,
-    required TResult Function(_SettingsRouterStateBehavior value) behavior,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_SettingsRouterStateHome value)? home,
-    TResult? Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult? Function(_SettingsRouterStateBehavior value)? behavior,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_SettingsRouterStateHome value)? home,
-    TResult Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult Function(_SettingsRouterStateBehavior value)? behavior,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+mixin _$SettingsRouterState implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', '_SettingsRouterState'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettingsRouterState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return '_SettingsRouterState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class _$SettingsRouterStateCopyWith<$Res> {
-  factory _$SettingsRouterStateCopyWith(_SettingsRouterState value,
-          $Res Function(_SettingsRouterState) then) =
-      __$SettingsRouterStateCopyWithImpl<$Res, _SettingsRouterState>;
+class _$SettingsRouterStateCopyWith<$Res>  {
+_$SettingsRouterStateCopyWith(_SettingsRouterState _, $Res Function(_SettingsRouterState) __);
+}
+
+
+/// Adds pattern-matching-related methods to [_SettingsRouterState].
+extension _SettingsRouterStatePatterns on _SettingsRouterState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _SettingsRouterStateHome value)?  home,TResult Function( _SettingsRouterStateAppearance value)?  appearance,TResult Function( _SettingsRouterStateBehavior value)?  behavior,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _SettingsRouterStateHome() when home != null:
+return home(_that);case _SettingsRouterStateAppearance() when appearance != null:
+return appearance(_that);case _SettingsRouterStateBehavior() when behavior != null:
+return behavior(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _SettingsRouterStateHome value)  home,required TResult Function( _SettingsRouterStateAppearance value)  appearance,required TResult Function( _SettingsRouterStateBehavior value)  behavior,}){
+final _that = this;
+switch (_that) {
+case _SettingsRouterStateHome():
+return home(_that);case _SettingsRouterStateAppearance():
+return appearance(_that);case _SettingsRouterStateBehavior():
+return behavior(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _SettingsRouterStateHome value)?  home,TResult? Function( _SettingsRouterStateAppearance value)?  appearance,TResult? Function( _SettingsRouterStateBehavior value)?  behavior,}){
+final _that = this;
+switch (_that) {
+case _SettingsRouterStateHome() when home != null:
+return home(_that);case _SettingsRouterStateAppearance() when appearance != null:
+return appearance(_that);case _SettingsRouterStateBehavior() when behavior != null:
+return behavior(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  home,TResult Function()?  appearance,TResult Function()?  behavior,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _SettingsRouterStateHome() when home != null:
+return home();case _SettingsRouterStateAppearance() when appearance != null:
+return appearance();case _SettingsRouterStateBehavior() when behavior != null:
+return behavior();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  home,required TResult Function()  appearance,required TResult Function()  behavior,}) {final _that = this;
+switch (_that) {
+case _SettingsRouterStateHome():
+return home();case _SettingsRouterStateAppearance():
+return appearance();case _SettingsRouterStateBehavior():
+return behavior();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  home,TResult? Function()?  appearance,TResult? Function()?  behavior,}) {final _that = this;
+switch (_that) {
+case _SettingsRouterStateHome() when home != null:
+return home();case _SettingsRouterStateAppearance() when appearance != null:
+return appearance();case _SettingsRouterStateBehavior() when behavior != null:
+return behavior();case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class __$SettingsRouterStateCopyWithImpl<$Res,
-        $Val extends _SettingsRouterState>
-    implements _$SettingsRouterStateCopyWith<$Res> {
-  __$SettingsRouterStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class _SettingsRouterStateHome with DiagnosticableTreeMixin implements _SettingsRouterState {
+  const _SettingsRouterStateHome();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', '_SettingsRouterState.home'))
+    ;
 }
 
-/// @nodoc
-abstract class _$$SettingsRouterStateHomeImplCopyWith<$Res> {
-  factory _$$SettingsRouterStateHomeImplCopyWith(
-          _$SettingsRouterStateHomeImpl value,
-          $Res Function(_$SettingsRouterStateHomeImpl) then) =
-      __$$SettingsRouterStateHomeImplCopyWithImpl<$Res>;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettingsRouterStateHome);
 }
 
-/// @nodoc
-class __$$SettingsRouterStateHomeImplCopyWithImpl<$Res>
-    extends __$SettingsRouterStateCopyWithImpl<$Res,
-        _$SettingsRouterStateHomeImpl>
-    implements _$$SettingsRouterStateHomeImplCopyWith<$Res> {
-  __$$SettingsRouterStateHomeImplCopyWithImpl(
-      _$SettingsRouterStateHomeImpl _value,
-      $Res Function(_$SettingsRouterStateHomeImpl) _then)
-      : super(_value, _then);
-}
 
-/// @nodoc
+@override
+int get hashCode => runtimeType.hashCode;
 
-class _$SettingsRouterStateHomeImpl
-    with DiagnosticableTreeMixin
-    implements _SettingsRouterStateHome {
-  const _$SettingsRouterStateHomeImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return '_SettingsRouterState.home()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties.add(DiagnosticsProperty('type', '_SettingsRouterState.home'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$SettingsRouterStateHomeImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() home,
-    required TResult Function() appearance,
-    required TResult Function() behavior,
-  }) {
-    return home();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? home,
-    TResult? Function()? appearance,
-    TResult? Function()? behavior,
-  }) {
-    return home?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? home,
-    TResult Function()? appearance,
-    TResult Function()? behavior,
-    required TResult orElse(),
-  }) {
-    if (home != null) {
-      return home();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_SettingsRouterStateHome value) home,
-    required TResult Function(_SettingsRouterStateAppearance value) appearance,
-    required TResult Function(_SettingsRouterStateBehavior value) behavior,
-  }) {
-    return home(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_SettingsRouterStateHome value)? home,
-    TResult? Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult? Function(_SettingsRouterStateBehavior value)? behavior,
-  }) {
-    return home?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_SettingsRouterStateHome value)? home,
-    TResult Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult Function(_SettingsRouterStateBehavior value)? behavior,
-    required TResult orElse(),
-  }) {
-    if (home != null) {
-      return home(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class _SettingsRouterStateHome implements _SettingsRouterState {
-  const factory _SettingsRouterStateHome() = _$SettingsRouterStateHomeImpl;
+
 }
 
-/// @nodoc
-abstract class _$$SettingsRouterStateAppearanceImplCopyWith<$Res> {
-  factory _$$SettingsRouterStateAppearanceImplCopyWith(
-          _$SettingsRouterStateAppearanceImpl value,
-          $Res Function(_$SettingsRouterStateAppearanceImpl) then) =
-      __$$SettingsRouterStateAppearanceImplCopyWithImpl<$Res>;
-}
 
-/// @nodoc
-class __$$SettingsRouterStateAppearanceImplCopyWithImpl<$Res>
-    extends __$SettingsRouterStateCopyWithImpl<$Res,
-        _$SettingsRouterStateAppearanceImpl>
-    implements _$$SettingsRouterStateAppearanceImplCopyWith<$Res> {
-  __$$SettingsRouterStateAppearanceImplCopyWithImpl(
-      _$SettingsRouterStateAppearanceImpl _value,
-      $Res Function(_$SettingsRouterStateAppearanceImpl) _then)
-      : super(_value, _then);
-}
+
 
 /// @nodoc
 
-class _$SettingsRouterStateAppearanceImpl
-    with DiagnosticableTreeMixin
-    implements _SettingsRouterStateAppearance {
-  const _$SettingsRouterStateAppearanceImpl();
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+class _SettingsRouterStateAppearance with DiagnosticableTreeMixin implements _SettingsRouterState {
+  const _SettingsRouterStateAppearance();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', '_SettingsRouterState.appearance'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettingsRouterStateAppearance);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return '_SettingsRouterState.appearance()';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _SettingsRouterStateBehavior with DiagnosticableTreeMixin implements _SettingsRouterState {
+  const _SettingsRouterStateBehavior();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-        .add(DiagnosticsProperty('type', '_SettingsRouterState.appearance'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$SettingsRouterStateAppearanceImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() home,
-    required TResult Function() appearance,
-    required TResult Function() behavior,
-  }) {
-    return appearance();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? home,
-    TResult? Function()? appearance,
-    TResult? Function()? behavior,
-  }) {
-    return appearance?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? home,
-    TResult Function()? appearance,
-    TResult Function()? behavior,
-    required TResult orElse(),
-  }) {
-    if (appearance != null) {
-      return appearance();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_SettingsRouterStateHome value) home,
-    required TResult Function(_SettingsRouterStateAppearance value) appearance,
-    required TResult Function(_SettingsRouterStateBehavior value) behavior,
-  }) {
-    return appearance(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_SettingsRouterStateHome value)? home,
-    TResult? Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult? Function(_SettingsRouterStateBehavior value)? behavior,
-  }) {
-    return appearance?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_SettingsRouterStateHome value)? home,
-    TResult Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult Function(_SettingsRouterStateBehavior value)? behavior,
-    required TResult orElse(),
-  }) {
-    if (appearance != null) {
-      return appearance(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', '_SettingsRouterState.behavior'))
+    ;
 }
 
-abstract class _SettingsRouterStateAppearance implements _SettingsRouterState {
-  const factory _SettingsRouterStateAppearance() =
-      _$SettingsRouterStateAppearanceImpl;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettingsRouterStateBehavior);
 }
 
-/// @nodoc
-abstract class _$$SettingsRouterStateBehaviorImplCopyWith<$Res> {
-  factory _$$SettingsRouterStateBehaviorImplCopyWith(
-          _$SettingsRouterStateBehaviorImpl value,
-          $Res Function(_$SettingsRouterStateBehaviorImpl) then) =
-      __$$SettingsRouterStateBehaviorImplCopyWithImpl<$Res>;
-}
 
-/// @nodoc
-class __$$SettingsRouterStateBehaviorImplCopyWithImpl<$Res>
-    extends __$SettingsRouterStateCopyWithImpl<$Res,
-        _$SettingsRouterStateBehaviorImpl>
-    implements _$$SettingsRouterStateBehaviorImplCopyWith<$Res> {
-  __$$SettingsRouterStateBehaviorImplCopyWithImpl(
-      _$SettingsRouterStateBehaviorImpl _value,
-      $Res Function(_$SettingsRouterStateBehaviorImpl) _then)
-      : super(_value, _then);
-}
+@override
+int get hashCode => runtimeType.hashCode;
 
-/// @nodoc
-
-class _$SettingsRouterStateBehaviorImpl
-    with DiagnosticableTreeMixin
-    implements _SettingsRouterStateBehavior {
-  const _$SettingsRouterStateBehaviorImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return '_SettingsRouterState.behavior()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties
-        .add(DiagnosticsProperty('type', '_SettingsRouterState.behavior'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$SettingsRouterStateBehaviorImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() home,
-    required TResult Function() appearance,
-    required TResult Function() behavior,
-  }) {
-    return behavior();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? home,
-    TResult? Function()? appearance,
-    TResult? Function()? behavior,
-  }) {
-    return behavior?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? home,
-    TResult Function()? appearance,
-    TResult Function()? behavior,
-    required TResult orElse(),
-  }) {
-    if (behavior != null) {
-      return behavior();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_SettingsRouterStateHome value) home,
-    required TResult Function(_SettingsRouterStateAppearance value) appearance,
-    required TResult Function(_SettingsRouterStateBehavior value) behavior,
-  }) {
-    return behavior(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_SettingsRouterStateHome value)? home,
-    TResult? Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult? Function(_SettingsRouterStateBehavior value)? behavior,
-  }) {
-    return behavior?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_SettingsRouterStateHome value)? home,
-    TResult Function(_SettingsRouterStateAppearance value)? appearance,
-    TResult Function(_SettingsRouterStateBehavior value)? behavior,
-    required TResult orElse(),
-  }) {
-    if (behavior != null) {
-      return behavior(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class _SettingsRouterStateBehavior implements _SettingsRouterState {
-  const factory _SettingsRouterStateBehavior() =
-      _$SettingsRouterStateBehaviorImpl;
+
 }
+
+
+
+
+// dart format on

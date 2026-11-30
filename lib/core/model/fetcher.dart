@@ -38,7 +38,7 @@ abstract class Fetcher {
 }
 
 @freezed
-class FetchResult with _$FetchResult {
+abstract class FetchResult with _$FetchResult {
   const factory FetchResult(ServiceResponse response) = FetchResultResponse;
 
   const factory FetchResult.error({
@@ -48,7 +48,7 @@ class FetchResult with _$FetchResult {
 }
 
 @freezed
-class FetchError with _$FetchError {
+abstract class FetchError with _$FetchError {
   const factory FetchError(String message) = FetchErrorBase;
 
   const factory FetchError.exception(

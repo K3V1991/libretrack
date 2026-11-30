@@ -21,6 +21,7 @@ import 'package:libretrack/core/entity/entity.dart';
 
 import 'database.dart';
 import 'storage_result.dart';
+export 'storage_result.dart';
 
 abstract class ShipmentRepository {
   Future<StorageResult<void>> addActivities(

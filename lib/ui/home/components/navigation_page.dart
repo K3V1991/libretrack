@@ -30,12 +30,12 @@ import '../../theme.dart';
 part 'navigation_page.freezed.dart';
 
 @freezed
-class PageId with _$PageId {
+abstract class PageId with _$PageId {
   const factory PageId(String id) = _PageId;
 }
 
 @freezed
-class PageInfo with _$PageInfo {
+abstract class PageInfo with _$PageInfo {
   const factory PageInfo({
     required PageId id,
     required Widget page,
@@ -49,7 +49,7 @@ class PageInfo with _$PageInfo {
 }
 
 @freezed
-class SheetInfo with _$SheetInfo {
+abstract class SheetInfo with _$SheetInfo {
   const factory SheetInfo({
     required String name,
     required Widget sheet,
@@ -59,7 +59,7 @@ class SheetInfo with _$SheetInfo {
 }
 
 @freezed
-class NavItem with _$NavItem {
+abstract class NavItem with _$NavItem {
   const factory NavItem.page({
     required String name,
     required Widget icon,
@@ -95,14 +95,14 @@ class NavigationPage extends StatefulWidget {
 }
 
 @freezed
-class _BackdropContentType with _$BackdropContentType {
+abstract class _BackdropContentType with _$BackdropContentType {
   const factory _BackdropContentType.drawer() = _BackdropContentTypeDrawer;
   const factory _BackdropContentType.sheet() = _BackdropContentTypeSheet;
   const factory _BackdropContentType.none() = _BackdropContentTypeNone;
 }
 
 @freezed
-class _BackLayerType with _$BackLayerType {
+abstract class _BackLayerType with _$BackLayerType {
   const factory _BackLayerType.top() = _BackLayerTypeTop;
   const factory _BackLayerType.start() = _BackLayerTypeStart;
   const factory _BackLayerType.end() = _BackLayerTypeEnd;
@@ -110,7 +110,7 @@ class _BackLayerType with _$BackLayerType {
 }
 
 @freezed
-class _AppBarState with _$AppBarState {
+abstract class _AppBarState with _$AppBarState {
   const factory _AppBarState.normal() = _AppBarStateNormal;
   const factory _AppBarState.contextual(int itemsCount) =
       _AppBarStateContextual;

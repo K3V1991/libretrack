@@ -28,7 +28,7 @@ part 'model.g.dart';
 part 'parcels_filter_batch.dart';
 
 @freezed
-class ParcelsSort with _$ParcelsSort {
+abstract class ParcelsSort with _$ParcelsSort {
   const factory ParcelsSort.alphabetically({
     @Default(false) bool isDesc,
   }) = ParcelsSortAlphabetically;
@@ -46,7 +46,7 @@ class ParcelsSort with _$ParcelsSort {
 }
 
 @freezed
-class ParcelsFilter with _$ParcelsFilter {
+abstract class ParcelsFilter with _$ParcelsFilter {
   const factory ParcelsFilter.search({
     String? query,
   }) = ParcelsFilterSearch;
@@ -74,7 +74,7 @@ class ParcelsFilter with _$ParcelsFilter {
 }
 
 @freezed
-class AppThemeType with _$AppThemeType {
+abstract class AppThemeType with _$AppThemeType {
   const factory AppThemeType.light() = AppThemeTypeLight;
   const factory AppThemeType.dark() = AppThemeTypeDark;
   const factory AppThemeType.system() = AppThemeTypeSystem;
@@ -84,7 +84,7 @@ class AppThemeType with _$AppThemeType {
 }
 
 @freezed
-class AppLocaleType with _$AppLocaleType {
+abstract class AppLocaleType with _$AppLocaleType {
   const factory AppLocaleType.system() = AppLocaleTypeSystem;
   const factory AppLocaleType.inner({
     required Locale locale,
@@ -95,7 +95,7 @@ class AppLocaleType with _$AppLocaleType {
 }
 
 @freezed
-class TrackingFreqLimit with _$TrackingFreqLimit {
+abstract class TrackingFreqLimit with _$TrackingFreqLimit {
   /// Once every 15 minutes
   const factory TrackingFreqLimit.fifteenMin() = TrackingFreqLimitFifteenMin;
 
@@ -117,7 +117,7 @@ class TrackingFreqLimit with _$TrackingFreqLimit {
 }
 
 @freezed
-class AutoTrackingFreq with _$AutoTrackingFreq {
+abstract class AutoTrackingFreq with _$AutoTrackingFreq {
   /// Every 6 hours
   const factory AutoTrackingFreq.sixHours() = AutoTrackingFreqSixHours;
 
@@ -158,7 +158,7 @@ extension AutoTrackingFreqExtension on AutoTrackingFreq {
 }
 
 @freezed
-class BarcodeGeneratorType with _$BarcodeGeneratorType {
+abstract class BarcodeGeneratorType with _$BarcodeGeneratorType {
   const factory BarcodeGeneratorType.code128() = BarcodeGeneratorTypeCode128;
 
   const factory BarcodeGeneratorType.qrCode() = BarcodeGeneratorTypeQrCode;

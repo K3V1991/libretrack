@@ -6,8 +6,8 @@ part of 'tracking_info.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$TrackingErrorImpl _$$TrackingErrorImplFromJson(Map<String, dynamic> json) =>
-    _$TrackingErrorImpl(
+_TrackingError _$TrackingErrorFromJson(Map<String, dynamic> json) =>
+    _TrackingError(
       type: $enumDecode(_$TrackingErrorTypeEnumMap, json['type']),
       isRetryable: json['isRetryable'] as bool,
       message: json['message'] as String?,
@@ -15,7 +15,7 @@ _$TrackingErrorImpl _$$TrackingErrorImplFromJson(Map<String, dynamic> json) =>
       stackTrace: json['stackTrace'] as String?,
     );
 
-Map<String, dynamic> _$$TrackingErrorImplToJson(_$TrackingErrorImpl instance) =>
+Map<String, dynamic> _$TrackingErrorToJson(_TrackingError instance) =>
     <String, dynamic>{
       'type': _$TrackingErrorTypeEnumMap[instance.type]!,
       'isRetryable': instance.isRetryable,

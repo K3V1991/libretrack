@@ -23,14 +23,14 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'parcel_error_banner_state.freezed.dart';
 
 @freezed
-class ParcelErrorBannerState with _$ParcelErrorBannerState {
+abstract class ParcelErrorBannerState with _$ParcelErrorBannerState {
   const factory ParcelErrorBannerState.show({
     required Set<ParcelErrorBanner> banners,
   }) = ParcelErrorBannerStateShow;
 }
 
 @freezed
-class ParcelErrorBanner with _$ParcelErrorBanner {
+abstract class ParcelErrorBanner with _$ParcelErrorBanner {
   const factory ParcelErrorBanner.hardError() = ParcelErrorBannerHardError;
 
   const factory ParcelErrorBanner.missingAuthData() =

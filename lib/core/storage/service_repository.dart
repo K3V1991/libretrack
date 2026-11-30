@@ -22,6 +22,7 @@ import 'package:libretrack/core/storage/service_auth_storage.dart';
 
 import 'database.dart';
 import 'storage_result.dart';
+export 'storage_result.dart';
 
 abstract class ServiceRepository {
   Future<StorageResult<void>> addService({

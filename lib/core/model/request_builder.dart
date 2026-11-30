@@ -33,7 +33,7 @@ abstract class RequestBuilder {
 }
 
 @freezed
-class ServiceRequest with _$ServiceRequest {
+abstract class ServiceRequest with _$ServiceRequest {
   const factory ServiceRequest({
     required TransactionId transactionId,
     required Uri url,

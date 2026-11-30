@@ -208,7 +208,7 @@ class ParcelDetailsCubit extends Cubit<ParcelDetailsState> {
 }
 
 @freezed
-class _BuildResult with _$BuildResult {
+abstract class _BuildResult with _$BuildResult {
   const factory _BuildResult({
     required ParcelInfo info,
   }) = _BuildResultData;

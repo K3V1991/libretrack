@@ -1,4 +1,5 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format width=80
 
 // **************************************************************************
 // InjectableConfigGenerator
@@ -59,22 +60,19 @@ const String _dev = 'dev';
 const String _prod = 'prod';
 
 extension GetItInjectableX on _i174.GetIt {
-// initializes the registration of main-scope dependencies inside of GetIt
+  // initializes the registration of main-scope dependencies inside of GetIt
   Future<_i174.GetIt> init({
     String? environment,
     _i526.EnvironmentFilter? environmentFilter,
   }) async {
-    final gh = _i526.GetItHelper(
-      this,
-      environment,
-      environmentFilter,
-    );
+    final gh = _i526.GetItHelper(this, environment, environmentFilter);
     final flutterSecureStorageModule = _$FlutterSecureStorageModule();
     final appDatabaseModule = _$AppDatabaseModule();
     final sharedPreferencesModule = _$SharedPreferencesModule();
     final clientModule = _$ClientModule();
     gh.factory<_i558.FlutterSecureStorage>(
-        () => flutterSecureStorageModule.storage);
+      () => flutterSecureStorageModule.storage,
+    );
     await gh.singletonAsync<_i93.AppDatabase>(
       () => appDatabaseModule.db,
       preResolve: true,
@@ -84,38 +82,82 @@ extension GetItInjectableX on _i174.GetIt {
       preResolve: true,
     );
     gh.factory<_i1024.CrashReportIdGenerator>(
-        () => _i1024.CrashReportIdGeneratorImpl());
-    gh.singleton<_i398.AppDatabaseIsolateBinder>(
-        () => _i398.AppDatabaseIsolateBinder(gh<_i93.AppDatabase>()));
+      () => _i1024.CrashReportIdGeneratorImpl(),
+    );
     gh.factory<_i324.RequestFactory>(
       () => _i324.DevRequestFactoryImpl(),
       registerFor: {_dev},
     );
-    gh.singleton<_i144.ShipmentRepository>(
-        () => _i144.ShipmentRepositoryImpl(gh<_i93.AppDatabase>()));
     gh.factory<_i132.TrackingIdGenerator>(
-        () => _i132.TrackingIdGeneratorImpl());
-    gh.singleton<_i819.TrackNumberRepository>(
-        () => _i819.TrackNumberRepositoryImpl(gh<_i93.AppDatabase>()));
-    gh.factory<_i519.Client>(
-      () => clientModule.clientDev,
+      () => _i132.TrackingIdGeneratorImpl(),
+    );
+    gh.factory<_i519.Client>(() => clientModule.clientDev, registerFor: {_dev});
+    gh.factory<_i253.PlatformInfo>(() => _i253.PlatformInfoImpl());
+    gh.factory<_i1014.WorkersProvider>(() => _i1014.WorkersProviderImpl());
+    gh.factory<_i97.CrashReportBuilder>(
+      () => _i97.DevCrashReportBuilder(
+        gh<_i253.PlatformInfo>(),
+        gh<_i1024.CrashReportIdGenerator>(),
+      ),
       registerFor: {_dev},
     );
-    gh.factory<_i581.HttpClient>(
-        () => _i581.HttpClientImpl(gh<_i519.Client>()));
-    gh.factory<_i253.PlatformInfo>(() => _i253.PlatformInfoImpl());
-    gh.singleton<_i36.WorkManagerRepository>(
-        () => _i36.WorkManagerRepositoryImpl(gh<_i93.AppDatabase>()));
-    gh.factory<_i1014.WorkersProvider>(() => _i1014.WorkersProviderImpl());
+    gh.factory<_i403.TransactionIdGenerator>(
+      () => _i403.TransactionIdGeneratorImpl(),
+    );
+    gh.factory<_i541.DateTimeProvider>(() => _i541.DateTimeProviderImpl());
+    gh.singleton<_i398.AppDatabaseIsolateBinder>(
+      () => _i398.AppDatabaseIsolateBinder(gh<_i93.AppDatabase>()),
+    );
+    gh.singleton<_i144.ShipmentRepository>(
+      () => _i144.ShipmentRepositoryImpl(gh<_i93.AppDatabase>()),
+    );
+    gh.factory<_i796.CrashReportSender>(
+      () => _i796.CrashReportSenderImpl(gh<_i253.PlatformInfo>()),
+    );
+    gh.factory<_i519.Client>(
+      () => clientModule.clientProd,
+      registerFor: {_prod},
+    );
+    gh.factory<_i131.HttpClientFactory>(
+      () => _i131.HttpClientFactoryImpl(gh<_i519.Client>()),
+    );
+    gh.factory<_i580.Fetcher>(
+      () => _i580.FetcherImpl(
+        gh<_i131.HttpClientFactory>(),
+        gh<_i541.DateTimeProvider>(),
+      ),
+    );
+    gh.singleton<_i819.TrackNumberRepository>(
+      () => _i819.TrackNumberRepositoryImpl(gh<_i93.AppDatabase>()),
+    );
     gh.singleton<_i1023.TrackingRepository>(
-        () => _i1023.TrackingRepositoryImpl(gh<_i93.AppDatabase>()));
+      () => _i1023.TrackingRepositoryImpl(gh<_i93.AppDatabase>()),
+    );
+    gh.singleton<_i36.WorkManagerRepository>(
+      () => _i36.WorkManagerRepositoryImpl(gh<_i93.AppDatabase>()),
+    );
     await gh.singletonAsync<_i460.SharedPreferencesAsync>(
       () => sharedPreferencesModule.pref(gh<_i460.SharedPreferences>()),
       preResolve: true,
     );
-    gh.factory<_i403.TransactionIdGenerator>(
-        () => _i403.TransactionIdGeneratorImpl());
-    gh.factory<_i541.DateTimeProvider>(() => _i541.DateTimeProviderImpl());
+    gh.factory<_i97.CrashReportBuilder>(
+      () => _i97.ProdCrashReportBuilder(
+        gh<_i253.PlatformInfo>(),
+        gh<_i1024.CrashReportIdGenerator>(),
+      ),
+      registerFor: {_prod},
+    );
+    gh.factory<_i324.RequestFactory>(
+      () => _i324.RequestFactoryImpl(),
+      registerFor: {_prod},
+    );
+    gh.factory<_i776.ServiceAuthStorage>(
+      () => _i776.ServiceAuthStorageImpl(
+        gh<_i93.AppDatabase>(),
+        gh<_i558.FlutterSecureStorage>(),
+        gh<_i253.PlatformInfo>(),
+      ),
+    );
     gh.singleton<_i94.WorkManager>(
       () => _i94.WorkManagerImpl(
         gh<_i36.WorkManagerRepository>(),
@@ -125,49 +167,36 @@ extension GetItInjectableX on _i174.GetIt {
       ),
       registerFor: {_prod},
     );
-    gh.factory<_i97.CrashReportBuilder>(
-      () => _i97.ProdCrashReportBuilder(
-        gh<_i253.PlatformInfo>(),
-        gh<_i1024.CrashReportIdGenerator>(),
+    gh.factory<_i761.ParserFactory>(
+      () => _i761.ParserFactoryImpl(gh<_i541.DateTimeProvider>()),
+    );
+    gh.factory<_i554.CrashReportManager>(
+      () => _i554.CrashReportManagerImpl(
+        gh<_i97.CrashReportBuilder>(),
+        gh<_i796.CrashReportSender>(),
       ),
-      registerFor: {_prod},
     );
-    gh.factory<_i519.Client>(
-      () => clientModule.clientProd,
-      registerFor: {_prod},
+    gh.factory<_i581.HttpClient>(
+      () => _i581.HttpClientImpl(gh<_i519.Client>()),
     );
-    gh.singleton<_i23.AppSettings>(() => _i23.AppSettingsImpl(
-          gh<_i460.SharedPreferencesAsync>(),
-          gh<_i460.SharedPreferences>(),
-        ));
-    gh.factory<_i796.CrashReportSender>(
-        () => _i796.CrashReportSenderImpl(gh<_i253.PlatformInfo>()));
-    gh.factory<_i776.ServiceAuthStorage>(() => _i776.ServiceAuthStorageImpl(
-          gh<_i93.AppDatabase>(),
-          gh<_i558.FlutterSecureStorage>(),
-          gh<_i253.PlatformInfo>(),
-        ));
-    gh.factory<_i324.RequestFactory>(
-      () => _i324.RequestFactoryImpl(),
-      registerFor: {_prod},
-    );
-    gh.factory<_i131.HttpClientFactory>(
-        () => _i131.HttpClientFactoryImpl(gh<_i519.Client>()));
-    gh.factory<_i580.Fetcher>(() => _i580.FetcherImpl(
-          gh<_i131.HttpClientFactory>(),
-          gh<_i541.DateTimeProvider>(),
-        ));
-    gh.factory<_i97.CrashReportBuilder>(
-      () => _i97.DevCrashReportBuilder(
-        gh<_i253.PlatformInfo>(),
-        gh<_i1024.CrashReportIdGenerator>(),
+    gh.singleton<_i23.AppSettings>(
+      () => _i23.AppSettingsImpl(
+        gh<_i460.SharedPreferencesAsync>(),
+        gh<_i460.SharedPreferences>(),
       ),
-      registerFor: {_dev},
     );
-    gh.singleton<_i710.NotificationManager>(() => _i710.NotificationManagerImpl(
-          gh<_i253.PlatformInfo>(),
-          gh<_i23.AppSettings>(),
-        ));
+    gh.singleton<_i35.ServiceRepository>(
+      () => _i35.ServiceRepositoryImpl(
+        gh<_i93.AppDatabase>(),
+        gh<_i776.ServiceAuthStorage>(),
+      ),
+    );
+    gh.singleton<_i710.NotificationManager>(
+      () => _i710.NotificationManagerImpl(
+        gh<_i253.PlatformInfo>(),
+        gh<_i23.AppSettings>(),
+      ),
+    );
     gh.singleton<_i94.WorkManager>(
       () => _i94.DebugWorkManagerImpl(
         gh<_i36.WorkManagerRepository>(),
@@ -177,76 +206,82 @@ extension GetItInjectableX on _i174.GetIt {
       ),
       registerFor: {_dev},
     );
+    gh.factory<_i728.SystemTray>(
+      () => _i728.SystemTray(gh<_i253.PlatformInfo>(), gh<_i23.AppSettings>()),
+    );
     gh.singleton<_i577.WorkerManager>(
-        () => _i577.WorkerManagerImpl(gh<_i94.WorkManager>()));
-    gh.factory<_i728.SystemTray>(() => _i728.SystemTray(
-          gh<_i253.PlatformInfo>(),
-          gh<_i23.AppSettings>(),
-        ));
-    gh.singleton<_i35.ServiceRepository>(() => _i35.ServiceRepositoryImpl(
-          gh<_i93.AppDatabase>(),
-          gh<_i776.ServiceAuthStorage>(),
-        ));
-    gh.factory<_i521.TrackingLimiter>(() => _i521.TrackingLimiterImpl(
-          gh<_i23.AppSettings>(),
-          gh<_i1023.TrackingRepository>(),
-          gh<_i541.DateTimeProvider>(),
-        ));
-    gh.factory<_i761.ParserFactory>(
-        () => _i761.ParserFactoryImpl(gh<_i541.DateTimeProvider>()));
-    gh.factory<_i514.TrackingNotifyTask>(() => _i514.TrackingNotifyTask(
-          gh<_i710.NotificationManager>(),
-          gh<_i819.TrackNumberRepository>(),
-          gh<_i23.AppSettings>(),
-        ));
-    gh.factory<_i554.CrashReportManager>(() => _i554.CrashReportManagerImpl(
-          gh<_i97.CrashReportBuilder>(),
-          gh<_i796.CrashReportSender>(),
-        ));
-    gh.singleton<_i268.TrackingScheduler>(() => _i268.TrackingSchedulerImpl(
-          gh<_i577.WorkerManager>(),
-          gh<_i819.TrackNumberRepository>(),
-          gh<_i521.TrackingLimiter>(),
-          gh<_i23.AppSettings>(),
-        ));
-    gh.factory<_i910.TrackingService>(() => _i910.TrackingServiceImpl(
-          gh<_i324.RequestFactory>(),
-          gh<_i580.Fetcher>(),
-          gh<_i761.ParserFactory>(),
-        ));
-    gh.factory<_i257.TrackingTask>(() => _i257.TrackingTask(
-          trackingService: gh<_i910.TrackingService>(),
-          serviceRepo: gh<_i35.ServiceRepository>(),
-          shipmentRepo: gh<_i144.ShipmentRepository>(),
-          transactionIdGenerator: gh<_i403.TransactionIdGenerator>(),
-          trackingIdGenerator: gh<_i132.TrackingIdGenerator>(),
-          dateTimeProvider: gh<_i541.DateTimeProvider>(),
-        ));
-    gh.factory<_i901.TrackingWorker>(() => _i901.TrackingWorker(
-          trackingTask: gh<_i257.TrackingTask>(),
-          trackNumberRepo: gh<_i819.TrackNumberRepository>(),
-          shipmentRepo: gh<_i144.ShipmentRepository>(),
-          trackingRepo: gh<_i1023.TrackingRepository>(),
-          notifyTask: gh<_i514.TrackingNotifyTask>(),
-          platformInfo: gh<_i253.PlatformInfo>(),
-          pref: gh<_i23.AppSettings>(),
-          trackingLimiter: gh<_i521.TrackingLimiter>(),
-        ));
-    gh.factory<_i506.TrackingAllWorker>(() => _i506.TrackingAllWorker(
-          gh<_i901.TrackingWorker>(),
-          gh<_i819.TrackNumberRepository>(),
-          gh<_i253.PlatformInfo>(),
-          gh<_i23.AppSettings>(),
-        ));
-    gh.factory<_i660.TrackingPeriodicWorker>(() => _i660.TrackingPeriodicWorker(
-          gh<_i901.TrackingWorker>(),
-          gh<_i577.WorkerManager>(),
-          gh<_i1023.TrackingRepository>(),
-          gh<_i819.TrackNumberRepository>(),
-          gh<_i23.AppSettings>(),
-          gh<_i253.PlatformInfo>(),
-          gh<_i541.DateTimeProvider>(),
-        ));
+      () => _i577.WorkerManagerImpl(gh<_i94.WorkManager>()),
+    );
+    gh.factory<_i910.TrackingService>(
+      () => _i910.TrackingServiceImpl(
+        gh<_i324.RequestFactory>(),
+        gh<_i580.Fetcher>(),
+        gh<_i761.ParserFactory>(),
+      ),
+    );
+    gh.factory<_i257.TrackingTask>(
+      () => _i257.TrackingTask(
+        trackingService: gh<_i910.TrackingService>(),
+        serviceRepo: gh<_i35.ServiceRepository>(),
+        shipmentRepo: gh<_i144.ShipmentRepository>(),
+        transactionIdGenerator: gh<_i403.TransactionIdGenerator>(),
+        trackingIdGenerator: gh<_i132.TrackingIdGenerator>(),
+        dateTimeProvider: gh<_i541.DateTimeProvider>(),
+      ),
+    );
+    gh.factory<_i521.TrackingLimiter>(
+      () => _i521.TrackingLimiterImpl(
+        gh<_i23.AppSettings>(),
+        gh<_i1023.TrackingRepository>(),
+        gh<_i541.DateTimeProvider>(),
+      ),
+    );
+    gh.singleton<_i268.TrackingScheduler>(
+      () => _i268.TrackingSchedulerImpl(
+        gh<_i577.WorkerManager>(),
+        gh<_i819.TrackNumberRepository>(),
+        gh<_i521.TrackingLimiter>(),
+        gh<_i23.AppSettings>(),
+      ),
+    );
+    gh.factory<_i514.TrackingNotifyTask>(
+      () => _i514.TrackingNotifyTask(
+        gh<_i710.NotificationManager>(),
+        gh<_i819.TrackNumberRepository>(),
+        gh<_i23.AppSettings>(),
+      ),
+    );
+    gh.factory<_i901.TrackingWorker>(
+      () => _i901.TrackingWorker(
+        trackingTask: gh<_i257.TrackingTask>(),
+        trackNumberRepo: gh<_i819.TrackNumberRepository>(),
+        shipmentRepo: gh<_i144.ShipmentRepository>(),
+        trackingRepo: gh<_i1023.TrackingRepository>(),
+        notifyTask: gh<_i514.TrackingNotifyTask>(),
+        platformInfo: gh<_i253.PlatformInfo>(),
+        pref: gh<_i23.AppSettings>(),
+        trackingLimiter: gh<_i521.TrackingLimiter>(),
+      ),
+    );
+    gh.factory<_i506.TrackingAllWorker>(
+      () => _i506.TrackingAllWorker(
+        gh<_i901.TrackingWorker>(),
+        gh<_i819.TrackNumberRepository>(),
+        gh<_i253.PlatformInfo>(),
+        gh<_i23.AppSettings>(),
+      ),
+    );
+    gh.factory<_i660.TrackingPeriodicWorker>(
+      () => _i660.TrackingPeriodicWorker(
+        gh<_i901.TrackingWorker>(),
+        gh<_i577.WorkerManager>(),
+        gh<_i1023.TrackingRepository>(),
+        gh<_i819.TrackNumberRepository>(),
+        gh<_i23.AppSettings>(),
+        gh<_i253.PlatformInfo>(),
+        gh<_i541.DateTimeProvider>(),
+      ),
+    );
     return this;
   }
 }

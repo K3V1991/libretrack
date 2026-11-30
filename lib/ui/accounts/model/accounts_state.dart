@@ -25,7 +25,7 @@ import 'package:libretrack/core/storage/storage_result.dart';
 part 'accounts_state.freezed.dart';
 
 @freezed
-class AccountsState with _$AccountsState {
+abstract class AccountsState with _$AccountsState {
   const factory AccountsState.initial() = AccountsStateInitial;
 
   const factory AccountsState.loaded(

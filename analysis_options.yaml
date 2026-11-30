@@ -6,3 +6,6 @@ analyzer:
     - lib/**.freezed.dart
     - lib/**.config.dart
     - lib/generated/**.dart
+  errors:
+    experimental_member_use: ignore
+    unnecessary_import: ignore

@@ -46,7 +46,7 @@ abstract class PostNordFormFieldId {
 }
 
 @freezed
-class AuthFormField with _$AuthFormField {
+abstract class AuthFormField with _$AuthFormField {
   const factory AuthFormField({
     required FormFieldId id,
     required String name,
@@ -56,7 +56,7 @@ class AuthFormField with _$AuthFormField {
 }
 
 @freezed
-class FormFieldId with _$FormFieldId {
+abstract class FormFieldId with _$FormFieldId {
   const factory FormFieldId(String value) = _FormFieldIdData;
 }
 

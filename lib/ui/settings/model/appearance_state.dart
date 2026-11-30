@@ -55,7 +55,7 @@ sealed class AppearanceState with _$AppearanceState {
 }
 
 @freezed
-class AppearanceInfo with _$AppearanceInfo {
+abstract class AppearanceInfo with _$AppearanceInfo {
   const factory AppearanceInfo({
     required AppThemeType theme,
     required bool trackingNotify,

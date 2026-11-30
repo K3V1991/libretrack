@@ -31,6 +31,7 @@ import 'package:libretrack/ui/model/error_report_cubit.dart';
 import 'package:libretrack/ui/model/error_report_state.dart';
 
 import '../model/service_metadata.dart';
+import 'package:libretrack/core/storage/storage_result.dart';
 
 class AddAccountPage extends StatefulWidget {
   const AddAccountPage({super.key});

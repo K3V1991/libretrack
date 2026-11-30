@@ -22,7 +22,7 @@ import 'package:libretrack/core/entity/unit_of_measurement.dart';
 part 'dimensions.freezed.dart';
 
 @freezed
-class Dimensions with _$Dimensions {
+abstract class Dimensions with _$Dimensions {
   const factory Dimensions({
     required UnitOfMeasurement width,
     required UnitOfMeasurement height,

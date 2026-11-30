@@ -25,7 +25,7 @@ part 'model.freezed.dart';
 part 'model.g.dart';
 
 @freezed
-class CrashInfo with _$CrashInfo {
+abstract class CrashInfo with _$CrashInfo {
   const factory CrashInfo({
     @ErrorConverter() required Object error,
     @StackTraceConverter() StackTrace? stackTrace,
@@ -64,7 +64,7 @@ class ErrorConverter implements JsonConverter<Object, String> {
 }
 
 @freezed
-class CrashReport with _$CrashReport {
+abstract class CrashReport with _$CrashReport {
   const factory CrashReport({
     required String email,
     required String subject,
@@ -73,7 +73,7 @@ class CrashReport with _$CrashReport {
 }
 
 @freezed
-class CrashReportData with _$CrashReportData {
+abstract class CrashReportData with _$CrashReportData {
   const factory CrashReportData({
     @CrashReportIdConverter() required CrashReportId reportId,
     required String packageName,
@@ -115,7 +115,7 @@ class CrashReportIdConverter implements JsonConverter<CrashReportId, String> {
 }
 
 @freezed
-class CrashReportSendResult with _$CrashReportSendResult {
+abstract class CrashReportSendResult with _$CrashReportSendResult {
   const factory CrashReportSendResult.success() = CrashReportSendResultSuccess;
 
   const factory CrashReportSendResult.emailUnsupported() =
@@ -123,7 +123,7 @@ class CrashReportSendResult with _$CrashReportSendResult {
 }
 
 @freezed
-class ReportableInfo with _$ReportableInfo {
+abstract class ReportableInfo with _$ReportableInfo {
   const factory ReportableInfo.unknown() = UnknownReportableInfo;
 
   const factory ReportableInfo.android({

@@ -23,7 +23,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'add_account_state.freezed.dart';
 
 @freezed
-class AddAccountState with _$AddAccountState {
+abstract class AddAccountState with _$AddAccountState {
   const factory AddAccountState.initial() = AddAccountStateInitial;
 
   const factory AddAccountState.adding() = AddAccountStateAdding;

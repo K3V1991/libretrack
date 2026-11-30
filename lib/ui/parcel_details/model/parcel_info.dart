@@ -22,7 +22,7 @@ import 'package:libretrack/core/entity/entity.dart';
 part 'parcel_info.freezed.dart';
 
 @freezed
-class ParcelInfo with _$ParcelInfo {
+abstract class ParcelInfo with _$ParcelInfo {
   const factory ParcelInfo({
     required TrackNumberInfo trackInfo,
     @Default([]) List<TrackNumberService> trackServices,
@@ -33,7 +33,7 @@ class ParcelInfo with _$ParcelInfo {
 }
 
 @freezed
-class TrackingHistoryEntry with _$TrackingHistoryEntry {
+abstract class TrackingHistoryEntry with _$TrackingHistoryEntry {
   const factory TrackingHistoryEntry({
     required TrackingInfo trackingInfo,
     required List<TrackingResponseInfo> responseList,
@@ -41,7 +41,7 @@ class TrackingHistoryEntry with _$TrackingHistoryEntry {
 }
 
 @freezed
-class ShipmentInfoEntry with _$ShipmentInfoEntry {
+abstract class ShipmentInfoEntry with _$ShipmentInfoEntry {
   const factory ShipmentInfoEntry({
     required ShipmentInfo shipmentInfo,
     @Default([]) List<AlternateTrackNumber> alternateTrackNumbers,

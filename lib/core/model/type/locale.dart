@@ -25,7 +25,7 @@ part 'locale.g.dart';
 /// Identifier](https://www.unicode.org/reports/tr35/#Unicode_language_identifier)
 /// (i.e. without Locale extensions), except variants are not supported.
 @freezed
-class Locale with _$Locale {
+abstract class Locale with _$Locale {
   /// Creates a new Locale object. The first argument is the
   /// primary language subtag, the second is the region (also
   /// referred to as 'country') subtag.

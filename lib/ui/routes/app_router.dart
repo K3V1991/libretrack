@@ -51,7 +51,7 @@ import '../parcel_details/components/parcel_details.dart';
 part 'app_router.freezed.dart';
 
 @freezed
-class AppRoutePath with _$AppRoutePath {
+abstract class AppRoutePath with _$AppRoutePath {
   const factory AppRoutePath.unknown() = AppRoutePathUnknown;
 
   const factory AppRoutePath.home(
@@ -78,19 +78,19 @@ class AppRoutePath with _$AppRoutePath {
 }
 
 @freezed
-class HomeRoutePath with _$HomeRoutePath {
+abstract class HomeRoutePath with _$HomeRoutePath {
   const factory HomeRoutePath.parcels() = HomeRoutePathParcels;
   const factory HomeRoutePath.accounts() = HomeRoutePathAccounts;
 }
 
 @freezed
-class SettingsRoutePath with _$SettingsRoutePath {
+abstract class SettingsRoutePath with _$SettingsRoutePath {
   const factory SettingsRoutePath.appearance() = SettingsRoutePathAppearance;
   const factory SettingsRoutePath.behavior() = SettingsRoutePathBehavior;
 }
 
 @freezed
-class RouterState with _$RouterState {
+abstract class RouterState with _$RouterState {
   const RouterState._();
 
   ValueKey<String> get key {

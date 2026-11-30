@@ -322,7 +322,7 @@ Map<String, List<ShipmentInfo>> _mapTrackToShipmentInfoList(
 }
 
 @freezed
-class _BuildResult with _$BuildResult {
+abstract class _BuildResult with _$BuildResult {
   const factory _BuildResult({
     required List<ParcelInfo> infoList,
   }) = _BuildResultData;

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'accounts_state.dart';
@@ -9,512 +9,386 @@ part of 'accounts_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$AccountsState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceInfo> serviceList) loaded,
-    required TResult Function(StorageError error) loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult? Function(StorageError error)? loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult Function(StorageError error)? loadingFailed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AccountsStateInitial value) initial,
-    required TResult Function(AccountsStateLoaded value) loaded,
-    required TResult Function(AccountsStateLoadingFailed value) loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AccountsStateInitial value)? initial,
-    TResult? Function(AccountsStateLoaded value)? loaded,
-    TResult? Function(AccountsStateLoadingFailed value)? loadingFailed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AccountsStateInitial value)? initial,
-    TResult Function(AccountsStateLoaded value)? loaded,
-    TResult Function(AccountsStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+mixin _$AccountsState implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'AccountsState'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountsState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'AccountsState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AccountsStateCopyWith<$Res> {
-  factory $AccountsStateCopyWith(
-          AccountsState value, $Res Function(AccountsState) then) =
-      _$AccountsStateCopyWithImpl<$Res, AccountsState>;
+class $AccountsStateCopyWith<$Res>  {
+$AccountsStateCopyWith(AccountsState _, $Res Function(AccountsState) __);
+}
+
+
+/// Adds pattern-matching-related methods to [AccountsState].
+extension AccountsStatePatterns on AccountsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( AccountsStateInitial value)?  initial,TResult Function( AccountsStateLoaded value)?  loaded,TResult Function( AccountsStateLoadingFailed value)?  loadingFailed,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case AccountsStateInitial() when initial != null:
+return initial(_that);case AccountsStateLoaded() when loaded != null:
+return loaded(_that);case AccountsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( AccountsStateInitial value)  initial,required TResult Function( AccountsStateLoaded value)  loaded,required TResult Function( AccountsStateLoadingFailed value)  loadingFailed,}){
+final _that = this;
+switch (_that) {
+case AccountsStateInitial():
+return initial(_that);case AccountsStateLoaded():
+return loaded(_that);case AccountsStateLoadingFailed():
+return loadingFailed(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( AccountsStateInitial value)?  initial,TResult? Function( AccountsStateLoaded value)?  loaded,TResult? Function( AccountsStateLoadingFailed value)?  loadingFailed,}){
+final _that = this;
+switch (_that) {
+case AccountsStateInitial() when initial != null:
+return initial(_that);case AccountsStateLoaded() when loaded != null:
+return loaded(_that);case AccountsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function( List<TrackingServiceInfo> serviceList)?  loaded,TResult Function( StorageError error)?  loadingFailed,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case AccountsStateInitial() when initial != null:
+return initial();case AccountsStateLoaded() when loaded != null:
+return loaded(_that.serviceList);case AccountsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function( List<TrackingServiceInfo> serviceList)  loaded,required TResult Function( StorageError error)  loadingFailed,}) {final _that = this;
+switch (_that) {
+case AccountsStateInitial():
+return initial();case AccountsStateLoaded():
+return loaded(_that.serviceList);case AccountsStateLoadingFailed():
+return loadingFailed(_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function( List<TrackingServiceInfo> serviceList)?  loaded,TResult? Function( StorageError error)?  loadingFailed,}) {final _that = this;
+switch (_that) {
+case AccountsStateInitial() when initial != null:
+return initial();case AccountsStateLoaded() when loaded != null:
+return loaded(_that.serviceList);case AccountsStateLoadingFailed() when loadingFailed != null:
+return loadingFailed(_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$AccountsStateCopyWithImpl<$Res, $Val extends AccountsState>
-    implements $AccountsStateCopyWith<$Res> {
-  _$AccountsStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class AccountsStateInitial with DiagnosticableTreeMixin implements AccountsState {
+  const AccountsStateInitial();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'AccountsState.initial'))
+    ;
 }
 
-/// @nodoc
-abstract class _$$AccountsStateInitialImplCopyWith<$Res> {
-  factory _$$AccountsStateInitialImplCopyWith(_$AccountsStateInitialImpl value,
-          $Res Function(_$AccountsStateInitialImpl) then) =
-      __$$AccountsStateInitialImplCopyWithImpl<$Res>;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountsStateInitial);
 }
 
-/// @nodoc
-class __$$AccountsStateInitialImplCopyWithImpl<$Res>
-    extends _$AccountsStateCopyWithImpl<$Res, _$AccountsStateInitialImpl>
-    implements _$$AccountsStateInitialImplCopyWith<$Res> {
-  __$$AccountsStateInitialImplCopyWithImpl(_$AccountsStateInitialImpl _value,
-      $Res Function(_$AccountsStateInitialImpl) _then)
-      : super(_value, _then);
-}
 
-/// @nodoc
+@override
+int get hashCode => runtimeType.hashCode;
 
-class _$AccountsStateInitialImpl
-    with DiagnosticableTreeMixin
-    implements AccountsStateInitial {
-  const _$AccountsStateInitialImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'AccountsState.initial()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties.add(DiagnosticsProperty('type', 'AccountsState.initial'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AccountsStateInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceInfo> serviceList) loaded,
-    required TResult Function(StorageError error) loadingFailed,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult? Function(StorageError error)? loadingFailed,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult Function(StorageError error)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AccountsStateInitial value) initial,
-    required TResult Function(AccountsStateLoaded value) loaded,
-    required TResult Function(AccountsStateLoadingFailed value) loadingFailed,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AccountsStateInitial value)? initial,
-    TResult? Function(AccountsStateLoaded value)? loaded,
-    TResult? Function(AccountsStateLoadingFailed value)? loadingFailed,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AccountsStateInitial value)? initial,
-    TResult Function(AccountsStateLoaded value)? loaded,
-    TResult Function(AccountsStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class AccountsStateInitial implements AccountsState {
-  const factory AccountsStateInitial() = _$AccountsStateInitialImpl;
+
 }
 
-/// @nodoc
-abstract class _$$AccountsStateLoadedImplCopyWith<$Res> {
-  factory _$$AccountsStateLoadedImplCopyWith(_$AccountsStateLoadedImpl value,
-          $Res Function(_$AccountsStateLoadedImpl) then) =
-      __$$AccountsStateLoadedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({List<TrackingServiceInfo> serviceList});
-}
 
-/// @nodoc
-class __$$AccountsStateLoadedImplCopyWithImpl<$Res>
-    extends _$AccountsStateCopyWithImpl<$Res, _$AccountsStateLoadedImpl>
-    implements _$$AccountsStateLoadedImplCopyWith<$Res> {
-  __$$AccountsStateLoadedImplCopyWithImpl(_$AccountsStateLoadedImpl _value,
-      $Res Function(_$AccountsStateLoadedImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? serviceList = null,
-  }) {
-    return _then(_$AccountsStateLoadedImpl(
-      null == serviceList
-          ? _value._serviceList
-          : serviceList // ignore: cast_nullable_to_non_nullable
-              as List<TrackingServiceInfo>,
-    ));
-  }
-}
 
 /// @nodoc
 
-class _$AccountsStateLoadedImpl
-    with DiagnosticableTreeMixin
-    implements AccountsStateLoaded {
-  const _$AccountsStateLoadedImpl(final List<TrackingServiceInfo> serviceList)
-      : _serviceList = serviceList;
 
-  final List<TrackingServiceInfo> _serviceList;
-  @override
-  List<TrackingServiceInfo> get serviceList {
-    if (_serviceList is EqualUnmodifiableListView) return _serviceList;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_serviceList);
-  }
+class AccountsStateLoaded with DiagnosticableTreeMixin implements AccountsState {
+  const AccountsStateLoaded( List<TrackingServiceInfo> serviceList): _serviceList = serviceList;
+  
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+ final  List<TrackingServiceInfo> _serviceList;
+ List<TrackingServiceInfo> get serviceList {
+  if (_serviceList is EqualUnmodifiableListView) return _serviceList;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_serviceList);
+}
+
+
+/// Create a copy of AccountsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AccountsStateLoadedCopyWith<AccountsStateLoaded> get copyWith => _$AccountsStateLoadedCopyWithImpl<AccountsStateLoaded>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'AccountsState.loaded'))
+    ..add(DiagnosticsProperty('serviceList', serviceList));
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountsStateLoaded&&const DeepCollectionEquality().equals(other.serviceList, _serviceList));
+}
+
+
+@override
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_serviceList));
+}
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'AccountsState.loaded(serviceList: $serviceList)';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+/// @nodoc
+abstract mixin class $AccountsStateLoadedCopyWith<$Res> implements $AccountsStateCopyWith<$Res> {
+  factory $AccountsStateLoadedCopyWith(AccountsStateLoaded value, $Res Function(AccountsStateLoaded) _then) = _$AccountsStateLoadedCopyWithImpl;
+@useResult
+$Res call({
+ List<TrackingServiceInfo> serviceList
+});
+
+
+
+
+}
+/// @nodoc
+class _$AccountsStateLoadedCopyWithImpl<$Res>
+    implements $AccountsStateLoadedCopyWith<$Res> {
+  _$AccountsStateLoadedCopyWithImpl(this._self, this._then);
+
+  final AccountsStateLoaded _self;
+  final $Res Function(AccountsStateLoaded) _then;
+
+/// Create a copy of AccountsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? serviceList = null,}) {
+  return _then(AccountsStateLoaded(
+null == serviceList ? _self._serviceList : serviceList // ignore: cast_nullable_to_non_nullable
+as List<TrackingServiceInfo>,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class AccountsStateLoadingFailed with DiagnosticableTreeMixin implements AccountsState {
+  const AccountsStateLoadingFailed({required this.error});
+  
+
+ final  StorageError error;
+
+/// Create a copy of AccountsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AccountsStateLoadingFailedCopyWith<AccountsStateLoadingFailed> get copyWith => _$AccountsStateLoadingFailedCopyWithImpl<AccountsStateLoadingFailed>(this, _$identity);
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-      ..add(DiagnosticsProperty('type', 'AccountsState.loaded'))
-      ..add(DiagnosticsProperty('serviceList', serviceList));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AccountsStateLoadedImpl &&
-            const DeepCollectionEquality()
-                .equals(other._serviceList, _serviceList));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType, const DeepCollectionEquality().hash(_serviceList));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AccountsStateLoadedImplCopyWith<_$AccountsStateLoadedImpl> get copyWith =>
-      __$$AccountsStateLoadedImplCopyWithImpl<_$AccountsStateLoadedImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceInfo> serviceList) loaded,
-    required TResult Function(StorageError error) loadingFailed,
-  }) {
-    return loaded(serviceList);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult? Function(StorageError error)? loadingFailed,
-  }) {
-    return loaded?.call(serviceList);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult Function(StorageError error)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(serviceList);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AccountsStateInitial value) initial,
-    required TResult Function(AccountsStateLoaded value) loaded,
-    required TResult Function(AccountsStateLoadingFailed value) loadingFailed,
-  }) {
-    return loaded(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AccountsStateInitial value)? initial,
-    TResult? Function(AccountsStateLoaded value)? loaded,
-    TResult? Function(AccountsStateLoadingFailed value)? loadingFailed,
-  }) {
-    return loaded?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AccountsStateInitial value)? initial,
-    TResult Function(AccountsStateLoaded value)? loaded,
-    TResult Function(AccountsStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'AccountsState.loadingFailed'))
+    ..add(DiagnosticsProperty('error', error));
 }
 
-abstract class AccountsStateLoaded implements AccountsState {
-  const factory AccountsStateLoaded(
-      final List<TrackingServiceInfo> serviceList) = _$AccountsStateLoadedImpl;
-
-  List<TrackingServiceInfo> get serviceList;
-  @JsonKey(ignore: true)
-  _$$AccountsStateLoadedImplCopyWith<_$AccountsStateLoadedImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountsStateLoadingFailed&&(identical(other.error, error) || other.error == error));
 }
 
-/// @nodoc
-abstract class _$$AccountsStateLoadingFailedImplCopyWith<$Res> {
-  factory _$$AccountsStateLoadingFailedImplCopyWith(
-          _$AccountsStateLoadingFailedImpl value,
-          $Res Function(_$AccountsStateLoadingFailedImpl) then) =
-      __$$AccountsStateLoadingFailedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({StorageError error});
 
-  $StorageErrorCopyWith<$Res> get error;
+@override
+int get hashCode {
+    return Object.hash(runtimeType,error);
 }
 
-/// @nodoc
-class __$$AccountsStateLoadingFailedImplCopyWithImpl<$Res>
-    extends _$AccountsStateCopyWithImpl<$Res, _$AccountsStateLoadingFailedImpl>
-    implements _$$AccountsStateLoadingFailedImplCopyWith<$Res> {
-  __$$AccountsStateLoadingFailedImplCopyWithImpl(
-      _$AccountsStateLoadingFailedImpl _value,
-      $Res Function(_$AccountsStateLoadingFailedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? error = null,
-  }) {
-    return _then(_$AccountsStateLoadingFailedImpl(
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as StorageError,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $StorageErrorCopyWith<$Res> get error {
-    return $StorageErrorCopyWith<$Res>(_value.error, (value) {
-      return _then(_value.copyWith(error: value));
-    });
-  }
-}
-
-/// @nodoc
-
-class _$AccountsStateLoadingFailedImpl
-    with DiagnosticableTreeMixin
-    implements AccountsStateLoadingFailed {
-  const _$AccountsStateLoadingFailedImpl({required this.error});
-
-  @override
-  final StorageError error;
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'AccountsState.loadingFailed(error: $error)';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties
-      ..add(DiagnosticsProperty('type', 'AccountsState.loadingFailed'))
-      ..add(DiagnosticsProperty('error', error));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AccountsStateLoadingFailedImpl &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AccountsStateLoadingFailedImplCopyWith<_$AccountsStateLoadingFailedImpl>
-      get copyWith => __$$AccountsStateLoadingFailedImplCopyWithImpl<
-          _$AccountsStateLoadingFailedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function(List<TrackingServiceInfo> serviceList) loaded,
-    required TResult Function(StorageError error) loadingFailed,
-  }) {
-    return loadingFailed(error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult? Function(StorageError error)? loadingFailed,
-  }) {
-    return loadingFailed?.call(error);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function(List<TrackingServiceInfo> serviceList)? loaded,
-    TResult Function(StorageError error)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loadingFailed != null) {
-      return loadingFailed(error);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(AccountsStateInitial value) initial,
-    required TResult Function(AccountsStateLoaded value) loaded,
-    required TResult Function(AccountsStateLoadingFailed value) loadingFailed,
-  }) {
-    return loadingFailed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(AccountsStateInitial value)? initial,
-    TResult? Function(AccountsStateLoaded value)? loaded,
-    TResult? Function(AccountsStateLoadingFailed value)? loadingFailed,
-  }) {
-    return loadingFailed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(AccountsStateInitial value)? initial,
-    TResult Function(AccountsStateLoaded value)? loaded,
-    TResult Function(AccountsStateLoadingFailed value)? loadingFailed,
-    required TResult orElse(),
-  }) {
-    if (loadingFailed != null) {
-      return loadingFailed(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class AccountsStateLoadingFailed implements AccountsState {
-  const factory AccountsStateLoadingFailed(
-      {required final StorageError error}) = _$AccountsStateLoadingFailedImpl;
 
-  StorageError get error;
-  @JsonKey(ignore: true)
-  _$$AccountsStateLoadingFailedImplCopyWith<_$AccountsStateLoadingFailedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+/// @nodoc
+abstract mixin class $AccountsStateLoadingFailedCopyWith<$Res> implements $AccountsStateCopyWith<$Res> {
+  factory $AccountsStateLoadingFailedCopyWith(AccountsStateLoadingFailed value, $Res Function(AccountsStateLoadingFailed) _then) = _$AccountsStateLoadingFailedCopyWithImpl;
+@useResult
+$Res call({
+ StorageError error
+});
+
+
+$StorageErrorCopyWith<$Res> get error;
+
+}
+/// @nodoc
+class _$AccountsStateLoadingFailedCopyWithImpl<$Res>
+    implements $AccountsStateLoadingFailedCopyWith<$Res> {
+  _$AccountsStateLoadingFailedCopyWithImpl(this._self, this._then);
+
+  final AccountsStateLoadingFailed _self;
+  final $Res Function(AccountsStateLoadingFailed) _then;
+
+/// Create a copy of AccountsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? error = null,}) {
+  return _then(AccountsStateLoadingFailed(
+error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as StorageError,
+  ));
+}
+
+/// Create a copy of AccountsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$StorageErrorCopyWith<$Res> get error {
+  
+  return $StorageErrorCopyWith<$Res>(_self.error, (value) {
+    return _then(_self.copyWith(error: value));
+  });
+}
+}
+
+// dart format on

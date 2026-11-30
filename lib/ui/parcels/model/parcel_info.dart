@@ -22,7 +22,7 @@ import 'package:libretrack/core/entity/entity.dart';
 part 'parcel_info.freezed.dart';
 
 @freezed
-class ParcelInfo with _$ParcelInfo {
+abstract class ParcelInfo with _$ParcelInfo {
   const factory ParcelInfo({
     required TrackNumberInfo trackInfo,
     required ShipmentStatusType currentStatus,

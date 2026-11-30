@@ -29,13 +29,13 @@ abstract class Worker {
 }
 
 @freezed
-class WorkResult with _$WorkResult {
+abstract class WorkResult with _$WorkResult {
   const factory WorkResult.success() = WorkResultSuccess;
   const factory WorkResult.failure() = WorkResultFailure;
 }
 
 @freezed
-class WorkParams with _$WorkParams {
+abstract class WorkParams with _$WorkParams {
   const factory WorkParams({
     WorkConstraints? constraints,
     WorkData? inputData,
@@ -44,7 +44,7 @@ class WorkParams with _$WorkParams {
 }
 
 @freezed
-class WorkConstraints with _$WorkConstraints {
+abstract class WorkConstraints with _$WorkConstraints {
   const factory WorkConstraints({
     NetworkType? networkType,
   }) = _WorkConstraints;

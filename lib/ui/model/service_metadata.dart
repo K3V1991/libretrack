@@ -26,7 +26,7 @@ import '../../locale.dart';
 part 'service_metadata.freezed.dart';
 
 @freezed
-class TrackingServiceMetadata with _$TrackingServiceMetadata {
+abstract class TrackingServiceMetadata with _$TrackingServiceMetadata {
   const factory TrackingServiceMetadata({
     required TrackingServiceType type,
     required String localizedName,
@@ -36,7 +36,7 @@ class TrackingServiceMetadata with _$TrackingServiceMetadata {
 }
 
 @freezed
-class PostalServiceMetadata with _$PostalServiceMetadata {
+abstract class PostalServiceMetadata with _$PostalServiceMetadata {
   const factory PostalServiceMetadata({
     required PostalServiceType type,
     required String localizedName,

@@ -23,7 +23,7 @@ import 'package:libretrack/core/entity/entity.dart';
 part 'service_response.freezed.dart';
 
 @freezed
-class ServiceResponse with _$ServiceResponse {
+abstract class ServiceResponse with _$ServiceResponse {
   const factory ServiceResponse({
     required TransactionId transactionId,
     required int statusCode,

@@ -23,7 +23,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'edit_account_state.freezed.dart';
 
 @freezed
-class EditAccountState with _$EditAccountState {
+abstract class EditAccountState with _$EditAccountState {
   const factory EditAccountState.initial() = EditAccountStateInitial;
 
   const factory EditAccountState.applying() = EditAccountStateApplying;

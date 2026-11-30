@@ -21,7 +21,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'storage_result.freezed.dart';
 
 @freezed
-class StorageResult<T> with _$StorageResult<T> {
+abstract class StorageResult<T> with _$StorageResult<T> {
   const factory StorageResult(T value) = StorageResultValue;
   const factory StorageResult.error(
     StorageError value,
@@ -32,7 +32,7 @@ class StorageResult<T> with _$StorageResult<T> {
 }
 
 @freezed
-class StorageError with _$StorageError {
+abstract class StorageError with _$StorageError {
   const factory StorageError.database({
     Exception? exception,
     StackTrace? stackTrace,

@@ -23,7 +23,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'edit_parcel_state.freezed.dart';
 
 @freezed
-class EditParcelState with _$EditParcelState {
+abstract class EditParcelState with _$EditParcelState {
   const factory EditParcelState.initial({
     @Default(ParcelName()) ParcelName name,
   }) = EditParcelStateInitial;
@@ -46,7 +46,7 @@ class EditParcelState with _$EditParcelState {
 }
 
 @freezed
-class ParcelName with _$ParcelName {
+abstract class ParcelName with _$ParcelName {
   const factory ParcelName({
     String? value,
   }) = _ParcelName;

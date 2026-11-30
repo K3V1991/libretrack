@@ -277,7 +277,7 @@ enum TrackingErrorType {
 }
 
 @freezed
-class TrackingError with _$TrackingError {
+abstract class TrackingError with _$TrackingError {
   const factory TrackingError({
     required TrackingErrorType type,
     required bool isRetryable,

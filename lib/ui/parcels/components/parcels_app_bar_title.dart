@@ -24,6 +24,7 @@ import 'package:responsive_builder/responsive_builder.dart';
 
 import '../../theme.dart';
 import '../model/parcels_cubit.dart';
+import 'package:libretrack/core/settings/model.dart';
 
 class ParcelsAppBarTitle extends StatefulWidget {
   const ParcelsAppBarTitle({super.key});

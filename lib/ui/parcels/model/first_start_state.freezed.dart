@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'first_start_state.dart';
@@ -9,452 +9,299 @@ part of 'first_start_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
-mixin _$FirstStartState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() showAddAccountTip,
-    required TResult Function() hideAddAccountTip,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? showAddAccountTip,
-    TResult? Function()? hideAddAccountTip,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? showAddAccountTip,
-    TResult Function()? hideAddAccountTip,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(FirstStartStateInitial value) initial,
-    required TResult Function(FirstStartStateShowAddAccountTip value)
-        showAddAccountTip,
-    required TResult Function(FirstStartStateHideAddAccountTip value)
-        hideAddAccountTip,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(FirstStartStateInitial value)? initial,
-    TResult? Function(FirstStartStateShowAddAccountTip value)?
-        showAddAccountTip,
-    TResult? Function(FirstStartStateHideAddAccountTip value)?
-        hideAddAccountTip,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(FirstStartStateInitial value)? initial,
-    TResult Function(FirstStartStateShowAddAccountTip value)? showAddAccountTip,
-    TResult Function(FirstStartStateHideAddAccountTip value)? hideAddAccountTip,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+mixin _$FirstStartState implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'FirstStartState'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FirstStartState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'FirstStartState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $FirstStartStateCopyWith<$Res> {
-  factory $FirstStartStateCopyWith(
-          FirstStartState value, $Res Function(FirstStartState) then) =
-      _$FirstStartStateCopyWithImpl<$Res, FirstStartState>;
+class $FirstStartStateCopyWith<$Res>  {
+$FirstStartStateCopyWith(FirstStartState _, $Res Function(FirstStartState) __);
+}
+
+
+/// Adds pattern-matching-related methods to [FirstStartState].
+extension FirstStartStatePatterns on FirstStartState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( FirstStartStateInitial value)?  initial,TResult Function( FirstStartStateShowAddAccountTip value)?  showAddAccountTip,TResult Function( FirstStartStateHideAddAccountTip value)?  hideAddAccountTip,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case FirstStartStateInitial() when initial != null:
+return initial(_that);case FirstStartStateShowAddAccountTip() when showAddAccountTip != null:
+return showAddAccountTip(_that);case FirstStartStateHideAddAccountTip() when hideAddAccountTip != null:
+return hideAddAccountTip(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( FirstStartStateInitial value)  initial,required TResult Function( FirstStartStateShowAddAccountTip value)  showAddAccountTip,required TResult Function( FirstStartStateHideAddAccountTip value)  hideAddAccountTip,}){
+final _that = this;
+switch (_that) {
+case FirstStartStateInitial():
+return initial(_that);case FirstStartStateShowAddAccountTip():
+return showAddAccountTip(_that);case FirstStartStateHideAddAccountTip():
+return hideAddAccountTip(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( FirstStartStateInitial value)?  initial,TResult? Function( FirstStartStateShowAddAccountTip value)?  showAddAccountTip,TResult? Function( FirstStartStateHideAddAccountTip value)?  hideAddAccountTip,}){
+final _that = this;
+switch (_that) {
+case FirstStartStateInitial() when initial != null:
+return initial(_that);case FirstStartStateShowAddAccountTip() when showAddAccountTip != null:
+return showAddAccountTip(_that);case FirstStartStateHideAddAccountTip() when hideAddAccountTip != null:
+return hideAddAccountTip(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  showAddAccountTip,TResult Function()?  hideAddAccountTip,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case FirstStartStateInitial() when initial != null:
+return initial();case FirstStartStateShowAddAccountTip() when showAddAccountTip != null:
+return showAddAccountTip();case FirstStartStateHideAddAccountTip() when hideAddAccountTip != null:
+return hideAddAccountTip();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  showAddAccountTip,required TResult Function()  hideAddAccountTip,}) {final _that = this;
+switch (_that) {
+case FirstStartStateInitial():
+return initial();case FirstStartStateShowAddAccountTip():
+return showAddAccountTip();case FirstStartStateHideAddAccountTip():
+return hideAddAccountTip();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  showAddAccountTip,TResult? Function()?  hideAddAccountTip,}) {final _that = this;
+switch (_that) {
+case FirstStartStateInitial() when initial != null:
+return initial();case FirstStartStateShowAddAccountTip() when showAddAccountTip != null:
+return showAddAccountTip();case FirstStartStateHideAddAccountTip() when hideAddAccountTip != null:
+return hideAddAccountTip();case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$FirstStartStateCopyWithImpl<$Res, $Val extends FirstStartState>
-    implements $FirstStartStateCopyWith<$Res> {
-  _$FirstStartStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class FirstStartStateInitial with DiagnosticableTreeMixin implements FirstStartState {
+  const FirstStartStateInitial();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'FirstStartState.initial'))
+    ;
 }
 
-/// @nodoc
-abstract class _$$FirstStartStateInitialImplCopyWith<$Res> {
-  factory _$$FirstStartStateInitialImplCopyWith(
-          _$FirstStartStateInitialImpl value,
-          $Res Function(_$FirstStartStateInitialImpl) then) =
-      __$$FirstStartStateInitialImplCopyWithImpl<$Res>;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FirstStartStateInitial);
 }
 
-/// @nodoc
-class __$$FirstStartStateInitialImplCopyWithImpl<$Res>
-    extends _$FirstStartStateCopyWithImpl<$Res, _$FirstStartStateInitialImpl>
-    implements _$$FirstStartStateInitialImplCopyWith<$Res> {
-  __$$FirstStartStateInitialImplCopyWithImpl(
-      _$FirstStartStateInitialImpl _value,
-      $Res Function(_$FirstStartStateInitialImpl) _then)
-      : super(_value, _then);
-}
 
-/// @nodoc
+@override
+int get hashCode => runtimeType.hashCode;
 
-class _$FirstStartStateInitialImpl
-    with DiagnosticableTreeMixin
-    implements FirstStartStateInitial {
-  const _$FirstStartStateInitialImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FirstStartState.initial()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties.add(DiagnosticsProperty('type', 'FirstStartState.initial'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FirstStartStateInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() showAddAccountTip,
-    required TResult Function() hideAddAccountTip,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? showAddAccountTip,
-    TResult? Function()? hideAddAccountTip,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? showAddAccountTip,
-    TResult Function()? hideAddAccountTip,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(FirstStartStateInitial value) initial,
-    required TResult Function(FirstStartStateShowAddAccountTip value)
-        showAddAccountTip,
-    required TResult Function(FirstStartStateHideAddAccountTip value)
-        hideAddAccountTip,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(FirstStartStateInitial value)? initial,
-    TResult? Function(FirstStartStateShowAddAccountTip value)?
-        showAddAccountTip,
-    TResult? Function(FirstStartStateHideAddAccountTip value)?
-        hideAddAccountTip,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(FirstStartStateInitial value)? initial,
-    TResult Function(FirstStartStateShowAddAccountTip value)? showAddAccountTip,
-    TResult Function(FirstStartStateHideAddAccountTip value)? hideAddAccountTip,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class FirstStartStateInitial implements FirstStartState {
-  const factory FirstStartStateInitial() = _$FirstStartStateInitialImpl;
+
 }
 
-/// @nodoc
-abstract class _$$FirstStartStateShowAddAccountTipImplCopyWith<$Res> {
-  factory _$$FirstStartStateShowAddAccountTipImplCopyWith(
-          _$FirstStartStateShowAddAccountTipImpl value,
-          $Res Function(_$FirstStartStateShowAddAccountTipImpl) then) =
-      __$$FirstStartStateShowAddAccountTipImplCopyWithImpl<$Res>;
-}
 
-/// @nodoc
-class __$$FirstStartStateShowAddAccountTipImplCopyWithImpl<$Res>
-    extends _$FirstStartStateCopyWithImpl<$Res,
-        _$FirstStartStateShowAddAccountTipImpl>
-    implements _$$FirstStartStateShowAddAccountTipImplCopyWith<$Res> {
-  __$$FirstStartStateShowAddAccountTipImplCopyWithImpl(
-      _$FirstStartStateShowAddAccountTipImpl _value,
-      $Res Function(_$FirstStartStateShowAddAccountTipImpl) _then)
-      : super(_value, _then);
-}
+
 
 /// @nodoc
 
-class _$FirstStartStateShowAddAccountTipImpl
-    with DiagnosticableTreeMixin
-    implements FirstStartStateShowAddAccountTip {
-  const _$FirstStartStateShowAddAccountTipImpl();
 
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+class FirstStartStateShowAddAccountTip with DiagnosticableTreeMixin implements FirstStartState {
+  const FirstStartStateShowAddAccountTip();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'FirstStartState.showAddAccountTip'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FirstStartStateShowAddAccountTip);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FirstStartState.showAddAccountTip()';
-  }
+}
 
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
+
+}
+
+
+
+
+/// @nodoc
+
+
+class FirstStartStateHideAddAccountTip with DiagnosticableTreeMixin implements FirstStartState {
+  const FirstStartStateHideAddAccountTip();
+  
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
     properties
-        .add(DiagnosticsProperty('type', 'FirstStartState.showAddAccountTip'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FirstStartStateShowAddAccountTipImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() showAddAccountTip,
-    required TResult Function() hideAddAccountTip,
-  }) {
-    return showAddAccountTip();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? showAddAccountTip,
-    TResult? Function()? hideAddAccountTip,
-  }) {
-    return showAddAccountTip?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? showAddAccountTip,
-    TResult Function()? hideAddAccountTip,
-    required TResult orElse(),
-  }) {
-    if (showAddAccountTip != null) {
-      return showAddAccountTip();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(FirstStartStateInitial value) initial,
-    required TResult Function(FirstStartStateShowAddAccountTip value)
-        showAddAccountTip,
-    required TResult Function(FirstStartStateHideAddAccountTip value)
-        hideAddAccountTip,
-  }) {
-    return showAddAccountTip(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(FirstStartStateInitial value)? initial,
-    TResult? Function(FirstStartStateShowAddAccountTip value)?
-        showAddAccountTip,
-    TResult? Function(FirstStartStateHideAddAccountTip value)?
-        hideAddAccountTip,
-  }) {
-    return showAddAccountTip?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(FirstStartStateInitial value)? initial,
-    TResult Function(FirstStartStateShowAddAccountTip value)? showAddAccountTip,
-    TResult Function(FirstStartStateHideAddAccountTip value)? hideAddAccountTip,
-    required TResult orElse(),
-  }) {
-    if (showAddAccountTip != null) {
-      return showAddAccountTip(this);
-    }
-    return orElse();
-  }
+    ..add(DiagnosticsProperty('type', 'FirstStartState.hideAddAccountTip'))
+    ;
 }
 
-abstract class FirstStartStateShowAddAccountTip implements FirstStartState {
-  const factory FirstStartStateShowAddAccountTip() =
-      _$FirstStartStateShowAddAccountTipImpl;
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is FirstStartStateHideAddAccountTip);
 }
 
-/// @nodoc
-abstract class _$$FirstStartStateHideAddAccountTipImplCopyWith<$Res> {
-  factory _$$FirstStartStateHideAddAccountTipImplCopyWith(
-          _$FirstStartStateHideAddAccountTipImpl value,
-          $Res Function(_$FirstStartStateHideAddAccountTipImpl) then) =
-      __$$FirstStartStateHideAddAccountTipImplCopyWithImpl<$Res>;
-}
 
-/// @nodoc
-class __$$FirstStartStateHideAddAccountTipImplCopyWithImpl<$Res>
-    extends _$FirstStartStateCopyWithImpl<$Res,
-        _$FirstStartStateHideAddAccountTipImpl>
-    implements _$$FirstStartStateHideAddAccountTipImplCopyWith<$Res> {
-  __$$FirstStartStateHideAddAccountTipImplCopyWithImpl(
-      _$FirstStartStateHideAddAccountTipImpl _value,
-      $Res Function(_$FirstStartStateHideAddAccountTipImpl) _then)
-      : super(_value, _then);
-}
+@override
+int get hashCode => runtimeType.hashCode;
 
-/// @nodoc
-
-class _$FirstStartStateHideAddAccountTipImpl
-    with DiagnosticableTreeMixin
-    implements FirstStartStateHideAddAccountTip {
-  const _$FirstStartStateHideAddAccountTipImpl();
-
-  @override
-  String toString({DiagnosticLevel minLevel = DiagnosticLevel.info}) {
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
     return 'FirstStartState.hideAddAccountTip()';
-  }
-
-  @override
-  void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-    super.debugFillProperties(properties);
-    properties
-        .add(DiagnosticsProperty('type', 'FirstStartState.hideAddAccountTip'));
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FirstStartStateHideAddAccountTipImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() showAddAccountTip,
-    required TResult Function() hideAddAccountTip,
-  }) {
-    return hideAddAccountTip();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? showAddAccountTip,
-    TResult? Function()? hideAddAccountTip,
-  }) {
-    return hideAddAccountTip?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? showAddAccountTip,
-    TResult Function()? hideAddAccountTip,
-    required TResult orElse(),
-  }) {
-    if (hideAddAccountTip != null) {
-      return hideAddAccountTip();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(FirstStartStateInitial value) initial,
-    required TResult Function(FirstStartStateShowAddAccountTip value)
-        showAddAccountTip,
-    required TResult Function(FirstStartStateHideAddAccountTip value)
-        hideAddAccountTip,
-  }) {
-    return hideAddAccountTip(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(FirstStartStateInitial value)? initial,
-    TResult? Function(FirstStartStateShowAddAccountTip value)?
-        showAddAccountTip,
-    TResult? Function(FirstStartStateHideAddAccountTip value)?
-        hideAddAccountTip,
-  }) {
-    return hideAddAccountTip?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(FirstStartStateInitial value)? initial,
-    TResult Function(FirstStartStateShowAddAccountTip value)? showAddAccountTip,
-    TResult Function(FirstStartStateHideAddAccountTip value)? hideAddAccountTip,
-    required TResult orElse(),
-  }) {
-    if (hideAddAccountTip != null) {
-      return hideAddAccountTip(this);
-    }
-    return orElse();
-  }
 }
 
-abstract class FirstStartStateHideAddAccountTip implements FirstStartState {
-  const factory FirstStartStateHideAddAccountTip() =
-      _$FirstStartStateHideAddAccountTipImpl;
+
 }
+
+
+
+
+// dart format on
