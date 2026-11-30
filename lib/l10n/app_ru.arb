@@ -1,8 +1,8 @@
 {
   "@@locale": "ru",
-  "projectIssuesPage": "https://github.com/K3V1991/libretrack/issues",
-  "appChangelogUrl": "https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md",
-  "appDescription": "Приватное, кроссплатформенное приложение для отслеживания посылок.\nБольше информации, а также помочь проекту: https://github.com/K3V1991/libretrack",
+  "projectIssuesPage": "https://github.com/K3V1991/paketpilot/issues",
+  "appChangelogUrl": "https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md",
+  "appDescription": "Приватное, кроссплатформенное приложение для отслеживания посылок.\nБольше информации, а также помочь проекту: https://github.com/K3V1991/paketpilot",
   "appLicense": "PaketPilot является свободным программным обеспечением с открытым исходным кодом (FOSS), выпущенным в соответствии с условиями лицензии GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html",
   "yes": "Да",
   "no": "Нет",

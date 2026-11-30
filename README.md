@@ -10,12 +10,12 @@
 [<img alt="Get it on F-Droid" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/F-Droid/get-it-on.png">](https://f-droid.org/packages/de.k3v1991.paketpilot)
 [<img alt="Get it on Google Play" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Google%20Play/google-play-badge.png">](https://play.google.com/store/apps/details?id=de.k3v1991.paketpilot)
 [<img alt="Get it on OpenAPK" height="80" src="https://www.openapk.net/images/openapk-badge.png">](https://www.openapk.net/paketpilot/de.k3v1991.paketpilot/)
-[<img alt="Get it on GitHub" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/GitHub/get-it-on-github.png">](https://github.com/K3V1991/libretrack/releases)
-[<img alt="Direct APK Download" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Direct%20Download/direct-apk-download.png">](https://github.com/K3V1991/libretrack/releases)
+[<img alt="Get it on GitHub" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/GitHub/get-it-on-github.png">](https://github.com/K3V1991/paketpilot/releases)
+[<img alt="Direct APK Download" height="80" src="https://tachibanagenerallaboratories.github.io/images/badges/Direct%20Download/direct-apk-download.png">](https://github.com/K3V1991/paketpilot/releases)
 
-![Current version](https://img.shields.io/github/release/K3V1991/libretrack.svg?logo=github)
+![Current version](https://img.shields.io/github/release/K3V1991/paketpilot.svg?logo=github)
 ![Made with Flutter](https://img.shields.io/badge/Made%20with-Flutter-blue.svg)
-[![Releases](https://img.shields.io/github/downloads/K3V1991/libretrack/total.svg)](https://github.com/K3V1991/libretrack/releases)
+[![Releases](https://img.shields.io/github/downloads/K3V1991/paketpilot/total.svg)](https://github.com/K3V1991/paketpilot/releases)
 [![Matrix Room](https://img.shields.io/matrix/paketpilot:matrix.org?label=Matrix%20Room)](https://matrix.to/#paketpilot:matrix.org)
 [![Chat - Telegram](https://img.shields.io/badge/chat-Telegram-blue.svg)](https://t.me/PaketPilot)
 

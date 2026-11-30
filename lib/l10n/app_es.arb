@@ -1,8 +1,8 @@
 {
   "@@locale": "es",
-  "projectIssuesPage": "https://github.com/K3V1991/libretrack/issues",
-  "appChangelogUrl": "https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md",
-  "appDescription": "Una app para seguir paquetes multiplataforma y privada.\nMás información y consutas en el proyecto: https://github.com/K3V1991/libretrack",
+  "projectIssuesPage": "https://github.com/K3V1991/paketpilot/issues",
+  "appChangelogUrl": "https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md",
+  "appDescription": "Una app para seguir paquetes multiplataforma y privada.\nMás información y consutas en el proyecto: https://github.com/K3V1991/paketpilot",
   "appLicense": "PaketPilot es un software libre y de código abierto (FOSS), liberado bajo los términos de la GNU General Public License v3 (GPLv3) https://www.gnu.org/licenses/gpl-3.0.html",
   "yes": "Sí",
   "no": "No",

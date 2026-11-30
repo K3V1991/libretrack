@@ -1,3 +1,7 @@
+### Version 1.9.1 (2026-11-30)
+
+- Rename GitHub repository to K3V1991/paketpilot and the release keystore file to paketpilot-release.jks
+
 ### Version 1.9.0 (2026-11-30)
 
 - Rename the app to PaketPilot, including Dart package, Android/iOS/Linux IDs and platform channels

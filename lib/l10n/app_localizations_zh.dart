@@ -10,15 +10,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/K3V1991/libretrack/issues';
+      'https://github.com/K3V1991/paketpilot/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      '注重隐私，跨平台的包裹跟踪应用.\n更多信息以及为项目提供帮助: https://github.com/K3V1991/libretrack';
+      '注重隐私，跨平台的包裹跟踪应用.\n更多信息以及为项目提供帮助: https://github.com/K3V1991/paketpilot';
 
   @override
   String get appLicense =>

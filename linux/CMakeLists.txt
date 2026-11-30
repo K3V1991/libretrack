@@ -163,7 +163,7 @@ set_property (TARGET ${BINARY_NAME}
     APPEND PROPERTY COMPILE_DEFINITIONS GETTEXT_LOCALE_DIR="data/${LOCALE_INSTALL_DIR}")
 
 set(LOCALIZE_PROJECT_NAME "PaketPilot")
-set(LOCALIZE_MSGID_BUGS_ADDRESS "https://github.com/K3V1991/libretrack/issues")
+set(LOCALIZE_MSGID_BUGS_ADDRESS "https://github.com/K3V1991/paketpilot/issues")
 
 add_subdirectory(po)
 

@@ -72,4 +72,4 @@ PaketPilot is developed in good faith and for general use. The developer will no
 ## Contact
 
 Contributions to this project are welcomed. Contributions, suggestions or bug reports and fixes can be made by opening an issue or creating pull requests. Read our contributor's guidelines [here](CONTRIBUTING.md) to get started.
-If you have any questions about this Privacy Policy, or any other issue relating to the PaketPilot project, please contact us [here](https://github.com/K3V1991/libretrack) by opening an [issue](https://github.com/K3V1991/libretrack/issues/new).
+If you have any questions about this Privacy Policy, or any other issue relating to the PaketPilot project, please contact us [here](https://github.com/K3V1991/paketpilot) by opening an [issue](https://github.com/K3V1991/paketpilot/issues/new).

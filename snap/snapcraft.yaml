@@ -42,7 +42,7 @@ apps:
 parts:
   paketpilot:
     plugin: flutter
-    source: https://github.com/K3V1991/libretrack.git
+    source: https://github.com/K3V1991/paketpilot.git
     source-tag: 1.7.0
     flutter-target: lib/main.dart
     build-packages:

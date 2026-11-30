@@ -10,15 +10,15 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/K3V1991/libretrack/issues';
+      'https://github.com/K3V1991/paketpilot/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      'Una app para seguir paquetes multiplataforma y privada.\nMás información y consutas en el proyecto: https://github.com/K3V1991/libretrack';
+      'Una app para seguir paquetes multiplataforma y privada.\nMás información y consutas en el proyecto: https://github.com/K3V1991/paketpilot';
 
   @override
   String get appLicense =>

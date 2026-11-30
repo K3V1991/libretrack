@@ -10,15 +10,15 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/K3V1991/libretrack/issues';
+      'https://github.com/K3V1991/paketpilot/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      'Cross-platformová apka na sledovanie balíkov.\nTu nájdete viac informácii a môžete prispieť: https://github.com/K3V1991/libretrack';
+      'Cross-platformová apka na sledovanie balíkov.\nTu nájdete viac informácii a môžete prispieť: https://github.com/K3V1991/paketpilot';
 
   @override
   String get appLicense =>

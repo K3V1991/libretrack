@@ -10,15 +10,15 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get projectIssuesPage =>
-      'https://github.com/K3V1991/libretrack/issues';
+      'https://github.com/K3V1991/paketpilot/issues';
 
   @override
   String get appChangelogUrl =>
-      'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md';
+      'https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md';
 
   @override
   String get appDescription =>
-      'Simplifie la comparaison de photos de scellés inviolables et de motifs à l\'\'aide de vos yeux.\nPlus d\'\'informations et aussi pour aider le projet: https://github.com/K3V1991/libretrack';
+      'Simplifie la comparaison de photos de scellés inviolables et de motifs à l\'\'aide de vos yeux.\nPlus d\'\'informations et aussi pour aider le projet: https://github.com/K3V1991/paketpilot';
 
   @override
   String get appLicense =>

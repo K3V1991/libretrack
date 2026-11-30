@@ -111,19 +111,19 @@ abstract class AppLocalizations {
   /// No description provided for @projectIssuesPage.
   ///
   /// In en, this message translates to:
-  /// **'https://github.com/K3V1991/libretrack/issues'**
+  /// **'https://github.com/K3V1991/paketpilot/issues'**
   String get projectIssuesPage;
 
   /// No description provided for @appChangelogUrl.
   ///
   /// In en, this message translates to:
-  /// **'https://github.com/K3V1991/libretrack/blob/HEAD/NEWS.md'**
+  /// **'https://github.com/K3V1991/paketpilot/blob/HEAD/NEWS.md'**
   String get appChangelogUrl;
 
   /// No description provided for @appDescription.
   ///
   /// In en, this message translates to:
-  /// **'Private, cross-platform package tracking app.\nMore information and also to help the project: https://github.com/K3V1991/libretrack'**
+  /// **'Private, cross-platform package tracking app.\nMore information and also to help the project: https://github.com/K3V1991/paketpilot'**
   String get appDescription;
 
   /// No description provided for @appLicense.
