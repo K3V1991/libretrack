@@ -18,6 +18,10 @@
 
 export 'dhl/dhl_parser.dart';
 export 'dhl/dhl_request_builder.dart';
+export 'gls/gls_parser.dart';
+export 'gls/gls_request_builder.dart';
+export 'hermes/hermes_parser.dart';
+export 'hermes/hermes_request_builder.dart';
 export 'postnord/postnord_parser.dart';
 export 'postnord/postnord_request_builder.dart';
 export 'postnord/postnord_service_info.dart';

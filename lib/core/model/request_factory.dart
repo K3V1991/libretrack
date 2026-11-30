@@ -76,5 +76,9 @@ RequestBuilder _mapServiceToBuilder({
       return PostNordRequestBuilder(postNordAuthData);
     case TrackingServiceType.dhl:
       return DhlRequestBuilder();
+    case TrackingServiceType.gls:
+      return GlsRequestBuilder();
+    case TrackingServiceType.hermes:
+      return HermesRequestBuilder();
   }
 }

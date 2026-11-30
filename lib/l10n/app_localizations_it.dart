@@ -929,6 +929,20 @@ class AppLocalizationsIt extends AppLocalizations {
       'DHL tracking reads the public tracking page at dhl.de. No account or API key is needed. Tracking may stop working if DHL changes its website.';
 
   @override
+  String get gls => 'GLS';
+
+  @override
+  String get glsAddAccountDescription =>
+      'GLS tracking reads the anonymous overview from the GLS parcel tracking page. No account or API key is needed. A detailed event history requires the recipient postcode and is not requested here.';
+
+  @override
+  String get hermes => 'Hermes';
+
+  @override
+  String get hermesAddAccountDescription =>
+      'Hermes tracking reads the public recipient service at myhermes.de. No account or API key is needed.';
+
+  @override
   String get barcodeGeneratorShowQrCode => 'Show QR';
 
   @override

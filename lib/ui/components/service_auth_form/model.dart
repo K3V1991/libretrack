@@ -86,6 +86,8 @@ AuthData buildModelAuthData(
               apiKey: controllers[PostNordFormFieldId.apiKey]!.text)
           .toAuthData();
     case TrackingServiceType.dhl:
+    case TrackingServiceType.gls:
+    case TrackingServiceType.hermes:
       return const AuthData.empty();
   }
 }
@@ -164,7 +166,9 @@ List<AuthFormField> buildFormField({
         ),
       ];
     case TrackingServiceType.dhl:
-      // DHL's web tracking needs no account or API key.
+    case TrackingServiceType.gls:
+    case TrackingServiceType.hermes:
+      // These services are read from their public tracking pages.
       return const [];
   }
 }
@@ -184,5 +188,9 @@ String buildHelperDescriptionText(
       return S.of(context).postNordAddAccountDescription;
     case TrackingServiceType.dhl:
       return S.of(context).dhlAddAccountDescription;
+    case TrackingServiceType.gls:
+      return S.of(context).glsAddAccountDescription;
+    case TrackingServiceType.hermes:
+      return S.of(context).hermesAddAccountDescription;
   }
 }

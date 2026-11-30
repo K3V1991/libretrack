@@ -68,7 +68,7 @@ import 'app_localizations_zh.dart';
 /// property.
 abstract class AppLocalizations {
   AppLocalizations(String locale)
-      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -91,11 +91,11 @@ abstract class AppLocalizations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-    delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
-  ];
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -105,7 +105,7 @@ abstract class AppLocalizations {
     Locale('it'),
     Locale('ru'),
     Locale('sk'),
-    Locale('zh')
+    Locale('zh'),
   ];
 
   /// No description provided for @projectIssuesPage.
@@ -1638,6 +1638,30 @@ abstract class AppLocalizations {
   /// **'DHL tracking reads the public tracking page at dhl.de. No account or API key is needed. Tracking may stop working if DHL changes its website.'**
   String get dhlAddAccountDescription;
 
+  /// No description provided for @gls.
+  ///
+  /// In en, this message translates to:
+  /// **'GLS'**
+  String get gls;
+
+  /// No description provided for @glsAddAccountDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'GLS tracking reads the anonymous overview from the GLS parcel tracking page. No account or API key is needed. A detailed event history requires the recipient postcode and is not requested here.'**
+  String get glsAddAccountDescription;
+
+  /// No description provided for @hermes.
+  ///
+  /// In en, this message translates to:
+  /// **'Hermes'**
+  String get hermes;
+
+  /// No description provided for @hermesAddAccountDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Hermes tracking reads the public recipient service at myhermes.de. No account or API key is needed.'**
+  String get hermesAddAccountDescription;
+
   /// No description provided for @barcodeGeneratorShowQrCode.
   ///
   /// In en, this message translates to:
@@ -1668,14 +1692,14 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) => <String>[
-        'en',
-        'es',
-        'fr',
-        'it',
-        'ru',
-        'sk',
-        'zh'
-      ].contains(locale.languageCode);
+    'en',
+    'es',
+    'fr',
+    'it',
+    'ru',
+    'sk',
+    'zh',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -1701,8 +1725,9 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   }
 
   throw FlutterError(
-      'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
-      'an issue with the localizations generation tool. Please file an issue '
-      'on GitHub with a reproducible sample app and the gen-l10n configuration '
-      'that was used.');
+    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+    'an issue with the localizations generation tool. Please file an issue '
+    'on GitHub with a reproducible sample app and the gen-l10n configuration '
+    'that was used.',
+  );
 }

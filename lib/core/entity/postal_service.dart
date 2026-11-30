@@ -34,6 +34,10 @@ enum PostalServiceType {
   postNord,
   @JsonValue('dhl')
   dhl,
+  @JsonValue('gls')
+  gls,
+  @JsonValue('hermes')
+  hermes,
 }
 
 @TypeConverters([

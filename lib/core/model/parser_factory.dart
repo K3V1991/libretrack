@@ -45,6 +45,10 @@ class ParserFactoryImpl implements ParserFactory {
         return PostNordParser();
       case TrackingServiceType.dhl:
         return DhlParser();
+      case TrackingServiceType.gls:
+        return GlsParser();
+      case TrackingServiceType.hermes:
+        return HermesParser();
     }
   }
 }

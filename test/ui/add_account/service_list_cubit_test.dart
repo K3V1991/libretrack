@@ -65,6 +65,8 @@ void main() {
             TrackingServiceType.usps,
             TrackingServiceType.postNord,
             TrackingServiceType.dhl,
+            TrackingServiceType.gls,
+            TrackingServiceType.hermes,
           ],
           isAuthStorageSecured: true,
         ),

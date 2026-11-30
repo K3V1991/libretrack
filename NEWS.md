@@ -1,3 +1,7 @@
+### Version 1.8.4 (2026-11-30)
+
+- Added GLS and Hermes tracking via their public web endpoints (no account or API key required)
+
 ### Version 1.8.3 (2026-11-30)
 
 - Upgrade CI and generated code to Flutter 3.50.0 / Dart 3.13

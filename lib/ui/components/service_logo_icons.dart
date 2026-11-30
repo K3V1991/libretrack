@@ -46,4 +46,14 @@ class ServiceLogoIconsData {
     icon: Image.asset('assets/service_logo/dhl.png'),
     backgroundColor: const Color(0xffd40511),
   );
+
+  static RRectIconData gls = RRectIconData.widget(
+    icon: Image.asset('assets/service_logo/gls.png'),
+    backgroundColor: const Color(0xff00539f),
+  );
+
+  static RRectIconData hermes = RRectIconData.widget(
+    icon: Image.asset('assets/service_logo/hermes.png'),
+    backgroundColor: const Color(0xff004b8d),
+  );
 }

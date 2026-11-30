@@ -26,4 +26,6 @@ const _$PostalServiceTypeEnumMap = {
   PostalServiceType.usps: 'usps',
   PostalServiceType.postNord: 'postNord',
   PostalServiceType.dhl: 'dhl',
+  PostalServiceType.gls: 'gls',
+  PostalServiceType.hermes: 'hermes',
 };
