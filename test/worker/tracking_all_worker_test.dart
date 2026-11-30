@@ -65,11 +65,11 @@ void main() {
         ),
         TrackNumberService(
           trackNumber: trackInfoList[1].trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
         TrackNumberService(
           trackNumber: trackInfoList[2].trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
         TrackNumberService(
           trackNumber: trackInfoList[2].trackNumber,

@@ -26,12 +26,6 @@ import 'entity.dart';
 enum TrackingServiceType {
   @JsonValue('ups')
   ups,
-  @JsonValue('russianPost')
-  russianPost,
-  @JsonValue('usps')
-  usps,
-  @JsonValue('postNord')
-  postNord,
   @JsonValue('dhl')
   dhl,
   @JsonValue('gls')
@@ -47,12 +41,6 @@ extension PostalServiceTypeMapper on TrackingServiceType {
     switch (this) {
       case TrackingServiceType.ups:
         return {PostalServiceType.ups};
-      case TrackingServiceType.russianPost:
-        return {PostalServiceType.russianPost};
-      case TrackingServiceType.usps:
-        return {PostalServiceType.usps};
-      case TrackingServiceType.postNord:
-        return {PostalServiceType.postNord};
       case TrackingServiceType.dhl:
         return {PostalServiceType.dhl};
       case TrackingServiceType.gls:

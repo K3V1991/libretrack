@@ -85,7 +85,7 @@ void main() {
         (_) async => StorageResult([
           TrackNumberService(
             trackNumber: trackNumbersList[1],
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
         ]),
       );
@@ -99,7 +99,7 @@ void main() {
           ),
           TrackNumberService(
             trackNumber: trackNumbersList[2],
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
         ]),
       );
@@ -136,7 +136,7 @@ void main() {
             ),
             TrackNumberService(
               trackNumber: trackNumbersList[2],
-              serviceType: PostalServiceType.russianPost,
+              serviceType: PostalServiceType.dhl,
             ),
           ],
         ),

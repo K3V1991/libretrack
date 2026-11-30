@@ -114,12 +114,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get accessKey => '访问密钥';
 
   @override
-  String get username => '用户名';
-
-  @override
-  String get companyName => '公司名称';
-
-  @override
   String get fieldRequiredError => '此栏为必填项';
 
   @override
@@ -861,30 +855,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get ups => '联合包裹服务';
-
-  @override
-  String get russianPost => '俄罗斯邮政';
-
-  @override
-  String get russianPostAddAccountDescription =>
-      '1. 在俄罗斯邮政网站上注册: https://www.pochta.ru/\n2. 进入访问设置，启用跟踪 API 并同意服务条款: https://tracking.pochta.ru/access-settings\n3. 在访问设置中，复制登录名（自动生成）。密码将发送到注册时提供的电子邮件中。';
-
-  @override
-  String get usps => '美国邮政';
-
-  @override
-  String get uspsAddAccountDescription =>
-      '1. 在 USPS 网络工具 API 门户网站上注册: https://www.usps.com/business/web-tools-apis/web-tools-registration.htm\n2. 在注册时，遇到 \"How will you be using the USPS Web Tools?\" 请回答 \"Exclusively on my Web site\".\n3. 注册后，授权数据将发送到指定的电子邮箱。 复制 \"Username\" 和 \"Company\" (是在注册字符串时指定的。';
-
-  @override
-  String get postNord => '北欧邮政';
-
-  @override
-  String get apiKey => 'API 密钥';
-
-  @override
-  String get postNordAddAccountDescription =>
-      '需要 API 密钥才能授权。可以通过多种方式获取。选择现有的（例如，在 https://www.npmjs.com/ 上找到名为 «postnord» 并在源代码中搜索），或者注册（以法人名义）:\n\n1. 注册成为客户或合作伙伴 https://developer.postnord.com/\n2. 从此页面复制 API 密钥: https://atdeveloper.postnord.com/admin/applications. 如果没有密钥，请单击«Create new application»按钮。';
 
   @override
   String get dhl => 'DHL';

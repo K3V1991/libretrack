@@ -115,12 +115,6 @@ class AppLocalizationsRu extends AppLocalizations {
   String get accessKey => 'Ключ доступа';
 
   @override
-  String get username => 'Имя пользователя';
-
-  @override
-  String get companyName => 'Название организации';
-
-  @override
   String get fieldRequiredError => 'Это поле обязательно';
 
   @override
@@ -884,30 +878,6 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get ups => 'UPS';
-
-  @override
-  String get russianPost => 'Почта России';
-
-  @override
-  String get russianPostAddAccountDescription =>
-      '1) Зарегистрируйтесь на сайте Почты России: https://www.pochta.ru/\n2) Перейдите в Настройки доступа, включите API отслеживания и согласитесь с условиями сервиса: https://tracking.pochta.ru/access-settings\n3) Скопируйте в Настройках доступа логин (сгенерирован автоматически). Пароль будет отправлен на e-mail, указанный при регистрации.';
-
-  @override
-  String get usps => 'USPS';
-
-  @override
-  String get uspsAddAccountDescription =>
-      '1) Зарегистрируйтесь на сайте USPS Web Tools API Portal: https://www.usps.com/business/web-tools-apis/web-tools-registration.htm\n2) Во время регистрации, на вопрос «How will you be using the USPS Web Tools?» ответьте «Exclusively on my Web site».\n3) После регистрации данные для авторизации будут отправлены на указанный e-mail. Скопируйте строки «Username» и «Company» (которая была указана при регистрации).';
-
-  @override
-  String get postNord => 'PostNord';
-
-  @override
-  String get apiKey => 'Ключ API';
-
-  @override
-  String get postNordAddAccountDescription =>
-      'Для авторизации необходим API-ключ. Его можно получить несколькими способами. Возьмите существующий (например, найдите пакет с именем «postnord» на https://www.npmjs.com/ и поищите в исходном коде), или зарегистрируйте его (как юридическое лицо):\n\n1. Зарегистрируйтесь как клиент или партнер на https://developer.postnord.com/\n2. Скопируйте API-ключ с этой страницы: https://atdeveloper.postnord.com/admin/applications. Если ключа нет, нажмите кнопку «Create new application».';
 
   @override
   String get dhl => 'DHL';

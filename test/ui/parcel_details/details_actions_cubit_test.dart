@@ -324,7 +324,7 @@ void main() {
             ),
             TrackNumberService(
               trackNumber: trackInfo.trackNumber,
-              serviceType: PostalServiceType.russianPost,
+              serviceType: PostalServiceType.dhl,
               isActive: true,
             ),
           ],
@@ -336,7 +336,7 @@ void main() {
           ),
           TrackNumberService(
             trackNumber: trackInfo.trackNumber,
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
         ];
         when(

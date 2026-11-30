@@ -59,12 +59,12 @@ void main() {
         );
         when(
           () => mockServiceRepo.getServiceByType(
-            TrackingServiceType.russianPost,
+            TrackingServiceType.dhl,
           ),
         ).thenAnswer(
           (_) async => const StorageResult(
             TrackingServiceInfo(
-              type: TrackingServiceType.russianPost,
+              type: TrackingServiceType.dhl,
             ),
           ),
         );
@@ -78,7 +78,7 @@ void main() {
         );
         when(
           () => mockServiceRepo.getAuthDataByType(
-            TrackingServiceType.russianPost,
+            TrackingServiceType.dhl,
           ),
         ).thenAnswer(
           (_) async => const StorageResult(
@@ -89,7 +89,7 @@ void main() {
         );
         when(() => mockServiceRepo.isAuthStorageSecured).thenReturn(true);
         await cubit.loadService(TrackingServiceType.ups);
-        await cubit.loadService(TrackingServiceType.russianPost);
+        await cubit.loadService(TrackingServiceType.dhl);
       },
       expect: () => [
         const ServiceInfoState.initial(),
@@ -103,7 +103,7 @@ void main() {
         const ServiceInfoState.initial(),
         const ServiceInfoState.loaded(
           info: TrackingServiceInfo(
-            type: TrackingServiceType.russianPost,
+            type: TrackingServiceType.dhl,
           ),
           authData: AuthData({'login': 'foo', 'password': 'baz'}),
           isAuthStorageSecured: true,

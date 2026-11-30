@@ -152,9 +152,6 @@ Map<String, dynamic> _$ParcelsFilterPostalServiceToJson(
 
 const _$PostalServiceTypeEnumMap = {
   PostalServiceType.ups: 'ups',
-  PostalServiceType.russianPost: 'russianPost',
-  PostalServiceType.usps: 'usps',
-  PostalServiceType.postNord: 'postNord',
   PostalServiceType.dhl: 'dhl',
   PostalServiceType.gls: 'gls',
   PostalServiceType.hermes: 'hermes',

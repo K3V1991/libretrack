@@ -65,15 +65,6 @@ RequestBuilder _mapServiceToBuilder({
       return isProduction
           ? UPSRequestBuilder(upsAuthData)
           : DevUPSRequestBuilder(upsAuthData);
-    case TrackingServiceType.russianPost:
-      final rpAuthData = RussianPostAuthData.from(authData);
-      return RussianPostRequestBuilder(rpAuthData);
-    case TrackingServiceType.usps:
-      final uspsAuthData = USPSAuthData.from(authData);
-      return USPSRequestBuilder(uspsAuthData);
-    case TrackingServiceType.postNord:
-      final postNordAuthData = PostNordAuthData.from(authData);
-      return PostNordRequestBuilder(postNordAuthData);
     case TrackingServiceType.dhl:
       return DhlRequestBuilder();
     case TrackingServiceType.gls:

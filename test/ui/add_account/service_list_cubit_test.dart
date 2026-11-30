@@ -61,9 +61,6 @@ void main() {
         const ServiceListState.loaded(
           nonExistenServices: [
             TrackingServiceType.ups,
-            TrackingServiceType.russianPost,
-            TrackingServiceType.usps,
-            TrackingServiceType.postNord,
             TrackingServiceType.dhl,
             TrackingServiceType.gls,
             TrackingServiceType.hermes,

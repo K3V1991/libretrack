@@ -26,12 +26,6 @@ import 'entity.dart';
 enum PostalServiceType {
   @JsonValue('ups')
   ups,
-  @JsonValue('russianPost')
-  russianPost,
-  @JsonValue('usps')
-  usps,
-  @JsonValue('postNord')
-  postNord,
   @JsonValue('dhl')
   dhl,
   @JsonValue('gls')

@@ -306,18 +306,6 @@ abstract class AppLocalizations {
   /// **'Access Key'**
   String get accessKey;
 
-  /// No description provided for @username.
-  ///
-  /// In en, this message translates to:
-  /// **'Username'**
-  String get username;
-
-  /// No description provided for @companyName.
-  ///
-  /// In en, this message translates to:
-  /// **'Company name'**
-  String get companyName;
-
   /// No description provided for @fieldRequiredError.
   ///
   /// In en, this message translates to:
@@ -1583,48 +1571,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'UPS'**
   String get ups;
-
-  /// No description provided for @russianPost.
-  ///
-  /// In en, this message translates to:
-  /// **'Russian Post'**
-  String get russianPost;
-
-  /// No description provided for @russianPostAddAccountDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'1. Register on the Russian Post website: https://www.pochta.ru/\n2. Go to Access Settings, enable the tracking API and agree to the terms of service: https://tracking.pochta.ru/access-settings\n3. In the Access Settings, copy the login (generated automatically). The password will be sent to the e-mail, provided during registration.'**
-  String get russianPostAddAccountDescription;
-
-  /// No description provided for @usps.
-  ///
-  /// In en, this message translates to:
-  /// **'USPS'**
-  String get usps;
-
-  /// No description provided for @uspsAddAccountDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'1. Register on the USPS Web Tools API Portal website: https://www.usps.com/business/web-tools-apis/web-tools-registration.htm\n2. During registration, to the question \"How will you be using the USPS Web Tools?\" please answer \"Exclusively on my Web site\".\n3. After registration, the authorization data will be sent to the specified e-mail. Copy \"Username\" and \"Company\" (which was specified during registration strings.'**
-  String get uspsAddAccountDescription;
-
-  /// No description provided for @postNord.
-  ///
-  /// In en, this message translates to:
-  /// **'PostNord'**
-  String get postNord;
-
-  /// No description provided for @apiKey.
-  ///
-  /// In en, this message translates to:
-  /// **'API key'**
-  String get apiKey;
-
-  /// No description provided for @postNordAddAccountDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'API key is required for authorization. It can be obtained in several ways. Take an existing one (for example, find the package named «postnord» on https://www.npmjs.com/ and search in the source code), or register it (as a legal person):\n\n1. Register as a customer or partner on https://developer.postnord.com/\n2. Copy API key from this page: https://atdeveloper.postnord.com/admin/applications. If there is no key, click the «Create new application» button.'**
-  String get postNordAddAccountDescription;
 
   /// No description provided for @dhl.
   ///

@@ -60,7 +60,7 @@ void main() {
               type: TrackingServiceType.ups,
             ),
             TrackingServiceInfo(
-              type: TrackingServiceType.russianPost,
+              type: TrackingServiceType.dhl,
             ),
           ]),
         );
@@ -83,7 +83,7 @@ void main() {
               type: TrackingServiceType.ups,
             ),
             TrackingServiceInfo(
-              type: TrackingServiceType.russianPost,
+              type: TrackingServiceType.dhl,
             ),
           ]),
         );

@@ -76,7 +76,7 @@ void main() {
         final trackService = TrackNumberService(
           trackNumber: (i as int).isEven ? '$i' : '${i - 1}',
           serviceType:
-              i.isEven ? PostalServiceType.ups : PostalServiceType.russianPost,
+              i.isEven ? PostalServiceType.ups : PostalServiceType.dhl,
         );
 
         final request = TrackingRequest(

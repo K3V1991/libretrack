@@ -22,9 +22,6 @@ Map<String, dynamic> _$TrackNumberServiceToJson(TrackNumberService instance) =>
 
 const _$PostalServiceTypeEnumMap = {
   PostalServiceType.ups: 'ups',
-  PostalServiceType.russianPost: 'russianPost',
-  PostalServiceType.usps: 'usps',
-  PostalServiceType.postNord: 'postNord',
   PostalServiceType.dhl: 'dhl',
   PostalServiceType.gls: 'gls',
   PostalServiceType.hermes: 'hermes',

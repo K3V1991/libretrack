@@ -116,12 +116,6 @@ class AppLocalizationsIt extends AppLocalizations {
   String get accessKey => 'Chiave di accesso';
 
   @override
-  String get username => 'Username';
-
-  @override
-  String get companyName => 'Company name';
-
-  @override
   String get fieldRequiredError => 'Questo campo è obbligatorio';
 
   @override
@@ -896,30 +890,6 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get ups => 'UPS';
-
-  @override
-  String get russianPost => 'Posta russa';
-
-  @override
-  String get russianPostAddAccountDescription =>
-      '1. Registrati sul sito web delle Poste Russe: https://www.pochta.ru/\n2. Vai su Impostazioni di accesso, abilita l\'API di tracciamento e accetta i termini di servizio: https://tracking.pochta.ru/access-settings\n3. Nelle Impostazioni di accesso, copia il login (generato automaticamente). La password verrà inviata all\'e-mail, fornita durante la registrazione.';
-
-  @override
-  String get usps => 'USPS';
-
-  @override
-  String get uspsAddAccountDescription =>
-      '1. Register on the USPS Web Tools API Portal website: https://www.usps.com/business/web-tools-apis/web-tools-registration.htm\n2. During registration, to the question \"How will you be using the USPS Web Tools?\" please answer \"Exclusively on my Web site\".\n3. After registration, the authorization data will be sent to the specified e-mail. Copy \"Username\" and \"Company\" (which was specified during registration strings.';
-
-  @override
-  String get postNord => 'PostNord';
-
-  @override
-  String get apiKey => 'API key';
-
-  @override
-  String get postNordAddAccountDescription =>
-      'API key is required for authorization. It can be obtained in several ways. Take an existing one (for example, find the package named «postnord» on https://www.npmjs.com/ and search in the source code), or register it (as a legal person):\n\n1. Register as a customer or partner on https://developer.postnord.com/\n2. Copy API key from this page: https://atdeveloper.postnord.com/admin/applications. If there is no key, click the «Create new application» button.';
 
   @override
   String get dhl => 'DHL';

@@ -83,7 +83,7 @@ void main() {
       final info2 = ShipmentInfo.from(
         id: 2,
         trackNumber: trackInfo.trackNumber,
-        serviceType: PostalServiceType.russianPost,
+        serviceType: PostalServiceType.dhl,
       );
 
       expect(await trackRepo.addTrack(trackInfo), StorageResult.empty);

@@ -208,11 +208,11 @@ void main() {
           ),
           TrackNumberService(
             trackNumber: '2',
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
           TrackNumberService(
             trackNumber: '3',
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
           TrackNumberService(
             trackNumber: '3',
@@ -228,11 +228,11 @@ void main() {
           ),
           const TrackNumberService(
             trackNumber: '2',
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
           const TrackNumberService(
             trackNumber: '3',
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
           const TrackNumberService(
             trackNumber: '3',

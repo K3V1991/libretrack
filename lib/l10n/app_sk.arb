@@ -33,8 +33,6 @@
   "login": "Login",
   "password": "Heslo",
   "accessKey": "Prístupový kľúč",
-  "username": "Meno používateľa",
-  "companyName": "Názov firmy",
   "fieldRequiredError": "Toto pole je povinné",
   "addAccountFailed": "Pridanie účtu zlyhalo",
   "editAccountFailed": "Úprava účtu zlyhala",
@@ -232,9 +230,5 @@
   "openDetails": "Otvoriť detaily",
   "shareFailed": "Nie je možné zdieľať",
   "upsAddAccountDescription": "Musíte zadať autorizačné údaje vášho UPS účtu. Získate ich registráciou tu: https://www.ups.com/doapp/signup?loc=sk_SK\nPre získanie prístupového kľúča navštívte tento odkaz: https://www.ups.com/upsdeveloperkit/manageaccesskeys?loc=sk_SK",
-  "ups": "UPS",
-  "russianPost": "Ruská pošta",
-  "russianPostAddAccountDescription": "1. Registrujte sa na stránke Ruskej pošty: https://www.pochta.ru/\n2. Choďte do nastavení prístupu, povoľte sledovacie API a odsúhlaste podmienky: https://tracking.pochta.ru/access-settings\n3. Skopírujte login z nastavení prístupu (generovaný automaticky). Heslo dostanete na e-mail zadaný pri registrácii.",
-  "usps": "USPS",
-  "uspsAddAccountDescription": "1. Registujte sa na USPS Web Tools API Portal stránke: https://www.usps.com/business/web-tools-apis/web-tools-registration.htm\n2. Počas registrácie, na otázku \"How will you be using the USPS Web Tools?\" odpovedzte \"Exclusively on my Web site\".\n3. Po registrácii dostanete autorizačné údaje na e-mail."
+  "ups": "UPS"
 }

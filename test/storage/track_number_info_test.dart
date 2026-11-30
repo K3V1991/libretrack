@@ -146,7 +146,7 @@ void main() {
       );
       final trackService2 = TrackNumberService(
         trackNumber: trackInfo2.trackNumber,
-        serviceType: PostalServiceType.russianPost,
+        serviceType: PostalServiceType.dhl,
         isActive: false,
       );
 

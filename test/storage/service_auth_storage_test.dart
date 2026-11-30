@@ -61,7 +61,7 @@ void main() {
         authData: expectedData1,
       );
       await serviceRepo.addService(
-        info: const TrackingServiceInfo(type: TrackingServiceType.russianPost),
+        info: const TrackingServiceInfo(type: TrackingServiceType.dhl),
         authData: expectedData2,
       );
       expect(
@@ -69,7 +69,7 @@ void main() {
         expectedData1,
       );
       expect(
-        await authStorage.getByServiceType(TrackingServiceType.russianPost),
+        await authStorage.getByServiceType(TrackingServiceType.dhl),
         expectedData2,
       );
 

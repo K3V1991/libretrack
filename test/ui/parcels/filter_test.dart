@@ -506,7 +506,7 @@ void main() {
             trackServices: [
               TrackNumberService(
                 trackNumber: '1',
-                serviceType: PostalServiceType.russianPost,
+                serviceType: PostalServiceType.dhl,
               ),
             ],
           ),

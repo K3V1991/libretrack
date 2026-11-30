@@ -115,12 +115,6 @@ class AppLocalizationsSk extends AppLocalizations {
   String get accessKey => 'Prístupový kľúč';
 
   @override
-  String get username => 'Meno používateľa';
-
-  @override
-  String get companyName => 'Názov firmy';
-
-  @override
   String get fieldRequiredError => 'Toto pole je povinné';
 
   @override
@@ -882,30 +876,6 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get ups => 'UPS';
-
-  @override
-  String get russianPost => 'Ruská pošta';
-
-  @override
-  String get russianPostAddAccountDescription =>
-      '1. Registrujte sa na stránke Ruskej pošty: https://www.pochta.ru/\n2. Choďte do nastavení prístupu, povoľte sledovacie API a odsúhlaste podmienky: https://tracking.pochta.ru/access-settings\n3. Skopírujte login z nastavení prístupu (generovaný automaticky). Heslo dostanete na e-mail zadaný pri registrácii.';
-
-  @override
-  String get usps => 'USPS';
-
-  @override
-  String get uspsAddAccountDescription =>
-      '1. Registujte sa na USPS Web Tools API Portal stránke: https://www.usps.com/business/web-tools-apis/web-tools-registration.htm\n2. Počas registrácie, na otázku \"How will you be using the USPS Web Tools?\" odpovedzte \"Exclusively on my Web site\".\n3. Po registrácii dostanete autorizačné údaje na e-mail.';
-
-  @override
-  String get postNord => 'PostNord';
-
-  @override
-  String get apiKey => 'API key';
-
-  @override
-  String get postNordAddAccountDescription =>
-      'API key is required for authorization. It can be obtained in several ways. Take an existing one (for example, find the package named «postnord» on https://www.npmjs.com/ and search in the source code), or register it (as a legal person):\n\n1. Register as a customer or partner on https://developer.postnord.com/\n2. Copy API key from this page: https://atdeveloper.postnord.com/admin/applications. If there is no key, click the «Create new application» button.';
 
   @override
   String get dhl => 'DHL';

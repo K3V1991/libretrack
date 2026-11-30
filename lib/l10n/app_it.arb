@@ -230,7 +230,5 @@
   "openDetails": "Apri dettagli",
   "shareFailed": "Impossibile condividere",
   "upsAddAccountDescription": "Devi inserire le informazioni di autorizzazione del tuo account UPS. Puoi registrarlo qui: https://www.ups.com/doapp/signup?loc=en_US\nPer ottenere una chiave di accesso, vai al link e segui le istruzioni: https://www.ups.com/upsdeveloperkit/manageaccesskeys?loc=en_US",
-  "ups": "UPS",
-  "russianPost": "Posta russa",
-  "russianPostAddAccountDescription": "1. Registrati sul sito web delle Poste Russe: https://www.pochta.ru/\n2. Vai su Impostazioni di accesso, abilita l'API di tracciamento e accetta i termini di servizio: https://tracking.pochta.ru/access-settings\n3. Nelle Impostazioni di accesso, copia il login (generato automaticamente). La password verrà inviata all'e-mail, fornita durante la registrazione."
+  "ups": "UPS"
 }

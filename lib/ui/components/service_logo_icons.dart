@@ -27,38 +27,23 @@ class ServiceLogoIconsData {
     backgroundColor: const Color(0xff301406),
   );
 
-  static RRectIconData russianPost = RRectIconData.widget(
-    icon: Image.asset('assets/service_logo/russian_post.png'),
-    backgroundColor: const Color(0xff0055a5),
-  );
-
-  static RRectIconData usps = RRectIconData.widget(
-    icon: Image.asset('assets/service_logo/usps.png'),
-    backgroundColor: Colors.white,
-  );
-
-  static RRectIconData postNord = RRectIconData.widget(
-    icon: Image.asset('assets/service_logo/postnord.png'),
-    backgroundColor: const Color(0xff0498ba),
-  );
-
   static RRectIconData dhl = RRectIconData.widget(
     icon: Image.asset('assets/service_logo/dhl.png'),
-    backgroundColor: const Color(0xffd40511),
+    backgroundColor: const Color(0xffffcc00),
   );
 
   static RRectIconData gls = RRectIconData.widget(
     icon: Image.asset('assets/service_logo/gls.png'),
-    backgroundColor: const Color(0xff00539f),
+    backgroundColor: Colors.white,
   );
 
   static RRectIconData hermes = RRectIconData.widget(
     icon: Image.asset('assets/service_logo/hermes.png'),
-    backgroundColor: const Color(0xff004b8d),
+    backgroundColor: Colors.white,
   );
 
   static RRectIconData dpd = RRectIconData.widget(
     icon: Image.asset('assets/service_logo/dpd.png'),
-    backgroundColor: const Color(0xffe2001a),
+    backgroundColor: Colors.white,
   );
 }

@@ -55,7 +55,7 @@ void main() {
         type: TrackingServiceType.ups,
       );
       const expectedInfo2 = TrackingServiceInfo(
-        type: TrackingServiceType.russianPost,
+        type: TrackingServiceType.dhl,
       );
       const expectedAuthData1 = AuthData({
         'accessLicenseNumber': '12345',
@@ -204,7 +204,7 @@ void main() {
       expect(
         await repo.addService(
           info: const TrackingServiceInfo(
-            type: TrackingServiceType.russianPost,
+            type: TrackingServiceType.dhl,
           ),
           authData: const AuthData.empty(),
         ),

@@ -47,7 +47,7 @@ void main() {
       type: TrackingServiceType.ups,
     );
     const rpService = TrackingServiceInfo(
-      type: TrackingServiceType.russianPost,
+      type: TrackingServiceType.dhl,
     );
 
     late TrackingService mockTrackingService;
@@ -82,7 +82,7 @@ void main() {
       ).thenAnswer((_) async => const StorageResult(upsService));
       when(
         () => mockServiceRepo.getHighPriorityService(
-          PostalServiceType.russianPost,
+          PostalServiceType.dhl,
         ),
       ).thenAnswer((_) async => const StorageResult(rpService));
       when(
@@ -107,7 +107,7 @@ void main() {
         ),
         TrackNumberService(
           trackNumber: trackList[1].trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
         TrackNumberService(
           trackNumber: trackList[2].trackNumber,
@@ -115,7 +115,7 @@ void main() {
         ),
         TrackNumberService(
           trackNumber: trackList[2].trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
       ];
       final expectedRequestList = [
@@ -502,7 +502,7 @@ void main() {
         ),
         TrackNumberService(
           trackNumber: trackInfo.trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
       ];
       final expectedRequestList = [
@@ -616,11 +616,11 @@ void main() {
         ),
         TrackNumberService(
           trackNumber: trackList[0].trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
         TrackNumberService(
           trackNumber: trackList[1].trackNumber,
-          serviceType: PostalServiceType.russianPost,
+          serviceType: PostalServiceType.dhl,
         ),
       ];
       final expectedRequestList = [

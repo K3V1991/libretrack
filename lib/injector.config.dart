@@ -9,6 +9,7 @@
 // coverage:ignore-file
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
+
 import 'package:flutter_secure_storage/flutter_secure_storage.dart' as _i558;
 import 'package:get_it/get_it.dart' as _i174;
 import 'package:http/http.dart' as _i519;
@@ -84,6 +85,7 @@ extension GetItInjectableX on _i174.GetIt {
     gh.factory<_i1024.CrashReportIdGenerator>(
       () => _i1024.CrashReportIdGeneratorImpl(),
     );
+    gh.factory<_i761.ParserFactory>(() => _i761.ParserFactoryImpl());
     gh.factory<_i324.RequestFactory>(
       () => _i324.DevRequestFactoryImpl(),
       registerFor: {_dev},
@@ -167,8 +169,12 @@ extension GetItInjectableX on _i174.GetIt {
       ),
       registerFor: {_prod},
     );
-    gh.factory<_i761.ParserFactory>(
-      () => _i761.ParserFactoryImpl(gh<_i541.DateTimeProvider>()),
+    gh.factory<_i910.TrackingService>(
+      () => _i910.TrackingServiceImpl(
+        gh<_i324.RequestFactory>(),
+        gh<_i580.Fetcher>(),
+        gh<_i761.ParserFactory>(),
+      ),
     );
     gh.factory<_i554.CrashReportManager>(
       () => _i554.CrashReportManagerImpl(
@@ -211,13 +217,6 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.singleton<_i577.WorkerManager>(
       () => _i577.WorkerManagerImpl(gh<_i94.WorkManager>()),
-    );
-    gh.factory<_i910.TrackingService>(
-      () => _i910.TrackingServiceImpl(
-        gh<_i324.RequestFactory>(),
-        gh<_i580.Fetcher>(),
-        gh<_i761.ParserFactory>(),
-      ),
     );
     gh.factory<_i257.TrackingTask>(
       () => _i257.TrackingTask(

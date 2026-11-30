@@ -63,45 +63,6 @@ class TrackingServiceMetadataMapper {
             )
           },
         );
-      case TrackingServiceType.russianPost:
-        return TrackingServiceMetadata(
-          type: TrackingServiceType.russianPost,
-          localizedName: S.of(context).russianPost,
-          iconData: ServiceLogoIconsData.russianPost,
-          postalServices: {
-            PostalServiceMetadata(
-              type: PostalServiceType.russianPost,
-              localizedName: S.of(context).russianPost,
-              iconData: ServiceLogoIconsData.russianPost,
-            )
-          },
-        );
-      case TrackingServiceType.usps:
-        return TrackingServiceMetadata(
-          type: TrackingServiceType.usps,
-          localizedName: S.of(context).usps,
-          iconData: ServiceLogoIconsData.usps,
-          postalServices: {
-            PostalServiceMetadata(
-              type: PostalServiceType.usps,
-              localizedName: S.of(context).usps,
-              iconData: ServiceLogoIconsData.usps,
-            )
-          },
-        );
-      case TrackingServiceType.postNord:
-        return TrackingServiceMetadata(
-          type: TrackingServiceType.postNord,
-          localizedName: S.of(context).postNord,
-          iconData: ServiceLogoIconsData.postNord,
-          postalServices: {
-            PostalServiceMetadata(
-              type: PostalServiceType.postNord,
-              localizedName: S.of(context).postNord,
-              iconData: ServiceLogoIconsData.postNord,
-            )
-          },
-        );
       case TrackingServiceType.dhl:
         return TrackingServiceMetadata(
           type: TrackingServiceType.dhl,
@@ -169,24 +130,6 @@ class PostalServiceMetadataMapper {
           type: PostalServiceType.ups,
           localizedName: S.of(context).ups,
           iconData: ServiceLogoIconsData.ups,
-        );
-      case PostalServiceType.russianPost:
-        return PostalServiceMetadata(
-          type: PostalServiceType.russianPost,
-          localizedName: S.of(context).russianPost,
-          iconData: ServiceLogoIconsData.russianPost,
-        );
-      case PostalServiceType.usps:
-        return PostalServiceMetadata(
-          type: PostalServiceType.usps,
-          localizedName: S.of(context).usps,
-          iconData: ServiceLogoIconsData.usps,
-        );
-      case PostalServiceType.postNord:
-        return PostalServiceMetadata(
-          type: PostalServiceType.postNord,
-          localizedName: S.of(context).postNord,
-          iconData: ServiceLogoIconsData.postNord,
         );
       case PostalServiceType.dhl:
         return PostalServiceMetadata(

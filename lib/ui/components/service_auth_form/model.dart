@@ -31,20 +31,6 @@ abstract class UPSFormFieldId {
   static const accessKey = FormFieldId('access_key');
 }
 
-abstract class RussianPostFormFieldId {
-  static const login = FormFieldId('login');
-  static const password = FormFieldId('password');
-}
-
-abstract class USPSFormFieldId {
-  static const username = FormFieldId('username');
-  static const companyName = FormFieldId('companyName');
-}
-
-abstract class PostNordFormFieldId {
-  static const apiKey = FormFieldId('apiKey');
-}
-
 @freezed
 abstract class AuthFormField with _$AuthFormField {
   const factory AuthFormField({
@@ -71,20 +57,6 @@ AuthData buildModelAuthData(
         password: controllers[UPSFormFieldId.password]!.text,
         accessLicenseNumber: controllers[UPSFormFieldId.accessKey]!.text,
       ).toAuthData();
-    case TrackingServiceType.russianPost:
-      return RussianPostAuthData(
-        login: controllers[RussianPostFormFieldId.login]!.text,
-        password: controllers[RussianPostFormFieldId.password]!.text,
-      ).toAuthData();
-    case TrackingServiceType.usps:
-      return USPSAuthData(
-        username: controllers[USPSFormFieldId.username]!.text,
-        companyName: controllers[USPSFormFieldId.companyName]!.text,
-      ).toAuthData();
-    case TrackingServiceType.postNord:
-      return PostNordAuthData(
-              apiKey: controllers[PostNordFormFieldId.apiKey]!.text)
-          .toAuthData();
     case TrackingServiceType.dhl:
     case TrackingServiceType.gls:
     case TrackingServiceType.hermes:
@@ -121,51 +93,6 @@ List<AuthFormField> buildFormField({
           secured: false,
         ),
       ];
-    case TrackingServiceType.russianPost:
-      final rpAuthData =
-          authData == null ? null : RussianPostAuthData.from(authData);
-      return [
-        AuthFormField(
-          id: UPSFormFieldId.login,
-          name: S.of(context).login,
-          value: rpAuthData?.login,
-          secured: false,
-        ),
-        AuthFormField(
-          id: UPSFormFieldId.password,
-          name: S.of(context).password,
-          value: rpAuthData?.password,
-          secured: true,
-        ),
-      ];
-    case TrackingServiceType.usps:
-      final uspsAuthData =
-          authData == null ? null : USPSAuthData.from(authData);
-      return [
-        AuthFormField(
-          id: USPSFormFieldId.username,
-          name: S.of(context).username,
-          value: uspsAuthData?.username,
-          secured: true,
-        ),
-        AuthFormField(
-          id: USPSFormFieldId.companyName,
-          name: S.of(context).companyName,
-          value: uspsAuthData?.companyName,
-          secured: false,
-        ),
-      ];
-    case TrackingServiceType.postNord:
-      final postNordAuthData =
-          authData == null ? null : PostNordAuthData.from(authData);
-      return [
-        AuthFormField(
-          id: PostNordFormFieldId.apiKey,
-          name: S.of(context).apiKey,
-          value: postNordAuthData?.apiKey,
-          secured: false,
-        ),
-      ];
     case TrackingServiceType.dhl:
     case TrackingServiceType.gls:
     case TrackingServiceType.hermes:
@@ -182,12 +109,6 @@ String buildHelperDescriptionText(
   switch (type) {
     case TrackingServiceType.ups:
       return S.of(context).upsAddAccountDescription;
-    case TrackingServiceType.russianPost:
-      return S.of(context).russianPostAddAccountDescription;
-    case TrackingServiceType.usps:
-      return S.of(context).uspsAddAccountDescription;
-    case TrackingServiceType.postNord:
-      return S.of(context).postNordAddAccountDescription;
     case TrackingServiceType.dhl:
       return S.of(context).dhlAddAccountDescription;
     case TrackingServiceType.gls:

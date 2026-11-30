@@ -1,3 +1,8 @@
+### Version 1.8.12 (2026-11-30)
+
+- Remove PostNord, Russian Post and USPS; keep UPS, DHL, GLS, Hermes and DPD
+- Use the official carrier logos for DHL, GLS, Hermes and DPD
+
 ### Version 1.8.11 (2026-11-30)
 
 - Upgrade remaining plugins (secure storage 11, notifications 23, device info 13, package info 10, share 13, connectivity 7, device preview 3, XML 7) and raise compileSdk to 37

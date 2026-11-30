@@ -123,16 +123,16 @@ void main() {
         TrackingTaskResult(
           trackService: const TrackNumberService(
             trackNumber: '2',
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
           info: ShipmentInfo.from(
             trackNumber: '2',
-            serviceType: PostalServiceType.russianPost,
+            serviceType: PostalServiceType.dhl,
           ),
           activity: [
             ShipmentActivityInfo.from(
               trackNumber: '2',
-              serviceType: PostalServiceType.russianPost,
+              serviceType: PostalServiceType.dhl,
               statusType: ShipmentStatusType.delivered,
             ),
           ],
