@@ -1,3 +1,7 @@
+### Version 1.8.7 (2026-11-30)
+
+- Update Android toolchain to Gradle 9.9.3, AGP 9.5.3 and Kotlin 2.4.21
+
 ### Version 1.8.6 (2026-11-30)
 
 - Upgrade Gradle wrapper to 8.14.4 and Kotlin plugin to 2.2.20 for Flutter 3.50 builds
