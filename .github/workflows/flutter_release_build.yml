@@ -88,20 +88,19 @@ jobs:
             flutter pub get
             flutter config --enable-linux-desktop
             flutter build linux --release
-            echo "::set-output name=assets-path::${PWD}/artifacts"
             cd build/linux/arm64/release/bundle
             tar -czf /artifacts/${{ env.TARBALL_NAME }} *
       - name: Generate hashsum
         id: gen-hashsum
         run: |
-          cd ${{ steps.build.outputs.assets-path }}
-          echo "::set-output name=hashsum::$(sha256sum ${{ env.TARBALL_NAME }})"
+          cd "${{ github.workspace }}/artifacts"
+          echo "hashsum=$(sha256sum ${{ env.TARBALL_NAME }})" >> "$GITHUB_OUTPUT"
       - name: Upload assets
         uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/')
         with:
           prerelease: true
-          files: ${{ steps.build.outputs.assets-path }}/${{ env.TARBALL_NAME }}
+          files: ${{ github.workspace }}/artifacts/${{ env.TARBALL_NAME }}
 
   build-linux-snap:
     runs-on: ubuntu-latest

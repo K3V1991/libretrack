@@ -36,7 +36,7 @@ android {
         applicationId "org.proninyaroslav.libretrack"
         namespace "org.proninyaroslav.libretrack"
         minSdkVersion flutter.minSdkVersion
-        targetSdkVersion 35
+        targetSdkVersion 36
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
         vectorDrawables.useSupportLibrary = true

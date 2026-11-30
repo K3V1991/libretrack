@@ -1,3 +1,8 @@
+### Version 1.8.1 (2026-11-30)
+
+- Target Android 16 (API 36) for Google Play compatibility
+- Fix ARM64 release workflow: replaced removed `::set-output` with `$GITHUB_OUTPUT`
+
 ### Version 1.8.0 (2026-11-30)
 
 - Added DHL tracking via the public dhl.de tracking endpoint (no account or API key required)
