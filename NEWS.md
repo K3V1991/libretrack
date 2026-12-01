@@ -1,3 +1,7 @@
+### Version 1.9.5 (2026-12-01)
+
+- Redraw app icon after the submitted mockups: parcel, swoosh arrow and checkmark on blue
+
 ### Version 1.9.4 (2026-12-01)
 
 - New app icon: parcel with pilot arrow, adaptive Android layers monochrome notification icon
