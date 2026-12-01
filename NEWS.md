@@ -1,3 +1,7 @@
+### Version 1.9.3 (2026-12-01)
+
+- Add German translation (de) with all 257 strings
+
 ### Version 1.9.2 (2026-11-30)
 
 - Rename the signing key alias to paketpilot

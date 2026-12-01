@@ -81,10 +81,13 @@ DHL tracking reads the public tracking page at dhl.de, so no account or API key 
 ## 🌍 Translations
 
 - **English**
-- **Itialian** _(thanks albanobattistella)_
+- **German** _(thanks sascha-hemi)_
+- **Italian** _(thanks albanobattistella)_
 - **Russian**
 - **Spanish** _(thanks sguinetti)_
 - **French** _(thanks BNouailhac)_
+- **Slovak**
+- **Chinese**
 
 ## 💰 Donation
 
