@@ -1,3 +1,7 @@
+### Version 1.9.4 (2026-12-01)
+
+- New app icon: parcel with pilot arrow, adaptive Android layers monochrome notification icon
+
 ### Version 1.9.3 (2026-12-01)
 
 - Add German translation (de) with all 257 strings
